@@ -1,13 +1,13 @@
 {
  "season": 2026,
- "fetchedAt": "2026-11-28T19:48:28.102Z",
+ "fetchedAt": "2026-11-29T20:15:42.596Z",
  "data": {
   "players": [
    {
     "name": "Joey Aguilar",
     "team": "ARI",
     "pos": "QB",
-    "depth": 3
+    "depth": 4
    },
    {
     "name": "Tyler Allgeier",
@@ -30,13 +30,13 @@
     "name": "Jalen Brooks",
     "team": "ARI",
     "pos": "WR",
-    "depth": 5
+    "depth": 7
    },
    {
     "name": "Devin Duvernay",
     "team": "ARI",
     "pos": "WR",
-    "depth": 4
+    "depth": 6
    },
    {
     "name": "Simi Fehoko",
@@ -70,7 +70,8 @@
    {
     "name": "Zay Jones",
     "team": "ARI",
-    "pos": "WR"
+    "pos": "WR",
+    "depth": 3
    },
    {
     "name": "Bam Knight",
@@ -100,13 +101,13 @@
     "name": "Kedon Slovis",
     "team": "ARI",
     "pos": "QB",
-    "depth": 4
+    "depth": 3
    },
    {
     "name": "Reggie Virgil",
     "team": "ARI",
     "pos": "WR",
-    "depth": 3
+    "depth": 4
    },
    {
     "name": "Harrison Wallace III",
@@ -172,6 +173,12 @@
     "team": "ATL",
     "pos": "WR",
     "depth": 1
+   },
+   {
+    "name": "Jam Miller",
+    "team": "ATL",
+    "pos": "RB",
+    "depth": 3
    },
    {
     "name": "Nick Muse",
@@ -293,6 +300,12 @@
     "depth": 3
    },
    {
+    "name": "Gage Larvadain",
+    "team": "BAL",
+    "pos": "WR",
+    "depth": 6
+   },
+   {
     "name": "Chris Moore",
     "team": "BAL",
     "pos": "WR"
@@ -312,7 +325,8 @@
    {
     "name": "Nick Vannett",
     "team": "BAL",
-    "pos": "TE"
+    "pos": "TE",
+    "depth": 4
    },
    {
     "name": "Devontez Walker",
@@ -705,10 +719,16 @@
     "depth": 2
    },
    {
-    "name": "Dohnte Meyers",
+    "name": "Andrei Iosivas",
     "team": "CIN",
     "pos": "WR",
     "depth": 3
+   },
+   {
+    "name": "Dohnte Meyers",
+    "team": "CIN",
+    "pos": "WR",
+    "depth": 4
    },
    {
     "name": "Samaje Perine",
@@ -726,13 +746,13 @@
     "name": "Mitchell Tinsley",
     "team": "CIN",
     "pos": "WR",
-    "depth": 5
+    "depth": 6
    },
    {
     "name": "Colbie Young",
     "team": "CIN",
     "pos": "WR",
-    "depth": 4
+    "depth": 5
    },
    {
     "name": "Evan McPherson",
@@ -1037,12 +1057,6 @@
     "name": "Adam Prentice",
     "team": "DEN",
     "pos": "RB"
-   },
-   {
-    "name": "Cody Schrader",
-    "team": "DEN",
-    "pos": "RB",
-    "depth": 4
    },
    {
     "name": "Jarrett Stidham",
@@ -1402,6 +1416,12 @@
     "depth": 1
    },
    {
+    "name": "Davon Booth",
+    "team": "IND",
+    "pos": "RB",
+    "depth": 4
+   },
+   {
     "name": "Pharaoh Brown",
     "team": "IND",
     "pos": "TE",
@@ -1542,7 +1562,7 @@
     "name": "Travis Hunter",
     "team": "JAC",
     "pos": "WR",
-    "depth": 5
+    "depth": 6
    },
    {
     "name": "Tanner Koziol",
@@ -1592,6 +1612,12 @@
     "depth": 3
    },
    {
+    "name": "Austin Trammell",
+    "team": "JAC",
+    "pos": "WR",
+    "depth": 5
+   },
+   {
     "name": "Bhayshul Tuten",
     "team": "JAC",
     "pos": "RB",
@@ -1607,7 +1633,7 @@
     "name": "CJ Williams",
     "team": "JAC",
     "pos": "WR",
-    "depth": 6
+    "depth": 7
    },
    {
     "name": "Cam Little",
@@ -1736,7 +1762,7 @@
     "name": "Malik Benson",
     "team": "LV",
     "pos": "WR",
-    "depth": 5
+    "depth": 6
    },
    {
     "name": "Brock Bowers",
@@ -1798,7 +1824,8 @@
    {
     "name": "Carter Runyon",
     "team": "LV",
-    "pos": "TE"
+    "pos": "TE",
+    "depth": 4
    },
    {
     "name": "Ian Thomas",
@@ -1815,7 +1842,7 @@
     "name": "Dont'e Thornton Jr.",
     "team": "LV",
     "pos": "WR",
-    "depth": 7
+    "depth": 5
    },
    {
     "name": "Tre Tucker",
@@ -1828,12 +1855,6 @@
     "team": "LV",
     "pos": "RB",
     "depth": 2
-   },
-   {
-    "name": "Cody White",
-    "team": "LV",
-    "pos": "WR",
-    "depth": 6
    },
    {
     "name": "Dareke Young",
@@ -1964,12 +1985,6 @@
     "depth": 1
    },
    {
-    "name": "Davis Allen",
-    "team": "LAR",
-    "pos": "TE",
-    "depth": 4
-   },
-   {
     "name": "Tutu Atwell",
     "team": "LAR",
     "pos": "WR",
@@ -2018,6 +2033,12 @@
     "depth": 2
    },
    {
+    "name": "Brennan Presley",
+    "team": "LAR",
+    "pos": "WR",
+    "depth": 6
+   },
+   {
     "name": "Ronnie Rivers",
     "team": "LAR",
     "pos": "RB",
@@ -2040,6 +2061,12 @@
     "team": "LAR",
     "pos": "QB",
     "depth": 1
+   },
+   {
+    "name": "Jack Stoll",
+    "team": "LAR",
+    "pos": "TE",
+    "depth": 4
    },
    {
     "name": "Kyren Williams",
@@ -2296,16 +2323,10 @@
     "depth": 1
    },
    {
-    "name": "A.J. Brown",
-    "team": "NE",
-    "pos": "WR",
-    "depth": 1
-   },
-   {
     "name": "Efton Chism III",
     "team": "NE",
     "pos": "WR",
-    "depth": 4
+    "depth": 3
    },
    {
     "name": "Tommy DeVito",
@@ -2317,7 +2338,7 @@
     "name": "DeMario Douglas",
     "team": "NE",
     "pos": "WR",
-    "depth": 3
+    "depth": 2
    },
    {
     "name": "Reggie Gilliam",
@@ -2334,7 +2355,7 @@
     "name": "Mack Hollins",
     "team": "NE",
     "pos": "WR",
-    "depth": 2
+    "depth": 1
    },
    {
     "name": "Corey Kiner",
@@ -2382,7 +2403,7 @@
     "name": "Kyle Williams",
     "team": "NE",
     "pos": "WR",
-    "depth": 5
+    "depth": 4
    },
    {
     "name": "Andy Borregales",
@@ -2411,13 +2432,13 @@
     "name": "CJ Donaldson",
     "team": "NO",
     "pos": "RB",
-    "depth": 2
+    "depth": 4
    },
    {
     "name": "Audric Estime",
     "team": "NO",
     "pos": "RB",
-    "depth": 4
+    "depth": 3
    },
    {
     "name": "Travis Etienne Jr.",
@@ -2441,7 +2462,7 @@
     "name": "Alvin Kamara",
     "team": "NO",
     "pos": "RB",
-    "depth": 3
+    "depth": 2
    },
    {
     "name": "Bryce Lance",
@@ -2490,6 +2511,12 @@
     "depth": 3
    },
    {
+    "name": "Treyton Welch",
+    "team": "NO",
+    "pos": "TE",
+    "depth": 4
+   },
+   {
     "name": "Zamir White",
     "team": "NO",
     "pos": "RB"
@@ -2526,7 +2553,7 @@
     "name": "Thomas Fidone II",
     "team": "NYG",
     "pos": "TE",
-    "depth": 4
+    "depth": 2
    },
    {
     "name": "Malachi Fields",
@@ -2550,7 +2577,7 @@
     "name": "Theo Johnson",
     "team": "NYG",
     "pos": "TE",
-    "depth": 2
+    "depth": 4
    },
    {
     "name": "Isaiah Likely",
@@ -3079,11 +3106,6 @@
     "depth": 2
    },
    {
-    "name": "Jack Stoll",
-    "team": "SF",
-    "pos": "TE"
-   },
-   {
     "name": "Jordan Watkins",
     "team": "SF",
     "pos": "WR",
@@ -3139,6 +3161,12 @@
     "name": "Tory Horton",
     "team": "SEA",
     "pos": "WR",
+    "depth": 4
+   },
+   {
+    "name": "Velus Jones Jr.",
+    "team": "SEA",
+    "pos": "RB",
     "depth": 4
    },
    {
@@ -3418,6 +3446,11 @@
    },
    {
     "name": "Joey Slye",
+    "team": "TEN",
+    "pos": "K"
+   },
+   {
+    "name": "Matthew Wright",
     "team": "TEN",
     "pos": "K"
    },
