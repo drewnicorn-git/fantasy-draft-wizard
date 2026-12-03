@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetchedAt": "2026-12-02T10:33:24.299Z",
+ "fetchedAt": "2026-12-03T14:51:36.755Z",
  "data": {
   "players": [
    {
@@ -224,7 +224,7 @@
     "name": "Mike Evans",
     "pos": "WR",
     "team": "SF",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 12
    },
    {
@@ -232,7 +232,7 @@
     "name": "Jameis Winston",
     "pos": "QB",
     "team": "NYG",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 11
    },
    {
@@ -272,7 +272,7 @@
     "name": "Darren Waller",
     "pos": "TE",
     "team": "CAR",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 11
    },
    {
@@ -408,7 +408,7 @@
     "name": "Tyler Higbee",
     "pos": "TE",
     "team": "LAR",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 10
    },
    {
@@ -512,7 +512,7 @@
     "name": "David Njoku",
     "pos": "TE",
     "team": "LAC",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 9
    },
    {
@@ -735,7 +735,7 @@
     "id": "4464",
     "name": "Nick Mullens",
     "pos": "QB",
-    "team": "JAX",
+    "team": "SEA",
     "injuryStatus": null,
     "yearsExp": 9
    },
@@ -760,7 +760,7 @@
     "name": "Austin Ekeler",
     "pos": "RB",
     "team": "WAS",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 9
    },
    {
@@ -770,6 +770,14 @@
     "team": "BAL",
     "injuryStatus": null,
     "yearsExp": 1
+   },
+   {
+    "id": "4718",
+    "name": "Dare Ogunbowale",
+    "pos": "RB",
+    "team": "HOU",
+    "injuryStatus": null,
+    "yearsExp": 9
    },
    {
     "id": "4744",
@@ -960,7 +968,7 @@
     "name": "Dallas Goedert",
     "pos": "TE",
     "team": "PHI",
-    "injuryStatus": "Questionable",
+    "injuryStatus": "Doubtful",
     "yearsExp": 8
    },
    {
@@ -968,6 +976,14 @@
     "name": "Courtland Sutton",
     "pos": "WR",
     "team": "DEN",
+    "injuryStatus": null,
+    "yearsExp": 8
+   },
+   {
+    "id": "5086",
+    "name": "Marquez Valdes-Scantling",
+    "pos": "WR",
+    "team": "DAL",
     "injuryStatus": null,
     "yearsExp": 8
    },
@@ -1144,7 +1160,7 @@
     "name": "Noah Fant",
     "pos": "TE",
     "team": "NO",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 7
    },
    {
@@ -1176,7 +1192,7 @@
     "name": "David Montgomery",
     "pos": "RB",
     "team": "HOU",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 7
    },
    {
@@ -1216,7 +1232,7 @@
     "name": "Jakobi Meyers",
     "pos": "WR",
     "team": "JAX",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 7
    },
    {
@@ -1484,6 +1500,14 @@
     "yearsExp": 7
    },
    {
+    "id": "6659",
+    "name": "Craig Reynolds",
+    "pos": "RB",
+    "team": "TB",
+    "injuryStatus": null,
+    "yearsExp": 7
+   },
+   {
     "id": "6677",
     "name": "Joe Forson",
     "pos": "WR",
@@ -1512,7 +1536,7 @@
     "name": "Jerry Jeudy",
     "pos": "WR",
     "team": "CLE",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 6
    },
    {
@@ -1612,10 +1636,10 @@
     "yearsExp": 6
    },
    {
-    "id": "6847",
-    "name": "Devin Duvernay",
-    "pos": "WR",
-    "team": "ARI",
+    "id": "6828",
+    "name": "AJ Dillon",
+    "pos": "RB",
+    "team": "PHI",
     "injuryStatus": null,
     "yearsExp": 6
    },
@@ -1832,7 +1856,7 @@
     "name": "Reggie Gilliam",
     "pos": "RB",
     "team": "NE",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 6
    },
    {
@@ -1888,7 +1912,7 @@
     "name": "Mac Jones",
     "pos": "QB",
     "team": "SF",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 5
    },
    {
@@ -1912,7 +1936,7 @@
     "name": "Quintin Morris",
     "pos": "TE",
     "team": "JAX",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 5
    },
    {
@@ -1956,14 +1980,6 @@
     "yearsExp": 5
    },
    {
-    "id": "7561",
-    "name": "Elijah Mitchell",
-    "pos": "RB",
-    "team": "PHI",
-    "injuryStatus": null,
-    "yearsExp": 5
-   },
-   {
     "id": "7562",
     "name": "Tutu Atwell",
     "pos": "WR",
@@ -1984,7 +2000,7 @@
     "name": "Kenny Gainwell",
     "pos": "RB",
     "team": "TB",
-    "injuryStatus": "Questionable",
+    "injuryStatus": "IR",
     "yearsExp": 5
    },
    {
@@ -2084,11 +2100,11 @@
     "yearsExp": 5
    },
    {
-    "id": "7597",
-    "name": "Kenny Yeboah",
-    "pos": "TE",
+    "id": "7599",
+    "name": "Jermar Jefferson",
+    "pos": "RB",
     "team": "ARI",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 5
    },
    {
@@ -2568,7 +2584,7 @@
     "name": "Kyren Williams",
     "pos": "RB",
     "team": "LAR",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 4
    },
    {
@@ -2648,7 +2664,7 @@
     "name": "Greg Dulcich",
     "pos": "TE",
     "team": "MIA",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 4
    },
    {
@@ -3164,6 +3180,14 @@
     "yearsExp": 3
    },
    {
+    "id": "9489",
+    "name": "Justin Shorter",
+    "pos": "WR",
+    "team": "PHI",
+    "injuryStatus": null,
+    "yearsExp": 3
+   },
+   {
     "id": "9490",
     "name": "Tyler Scott",
     "pos": "WR",
@@ -3504,7 +3528,7 @@
     "name": "Roschon Johnson",
     "pos": "RB",
     "team": "CHI",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 3
    },
    {
@@ -3708,14 +3732,6 @@
     "yearsExp": 3
    },
    {
-    "id": "11257",
-    "name": "Shedrick Jackson",
-    "pos": "WR",
-    "team": "ARI",
-    "injuryStatus": null,
-    "yearsExp": 3
-   },
-   {
     "id": "11261",
     "name": "Andre Szmyt",
     "pos": "K",
@@ -3776,7 +3792,7 @@
     "name": "Nikko Remigio",
     "pos": "WR",
     "team": "HOU",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 3
    },
    {
@@ -3928,7 +3944,7 @@
     "name": "Caleb Williams",
     "pos": "QB",
     "team": "CHI",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 2
    },
    {
@@ -4024,7 +4040,7 @@
     "name": "Will Shipley",
     "pos": "RB",
     "team": "PHI",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 2
    },
    {
@@ -4048,7 +4064,7 @@
     "name": "Jonathon Brooks",
     "pos": "RB",
     "team": "CAR",
-    "injuryStatus": "IR",
+    "injuryStatus": null,
     "yearsExp": 2
    },
    {
@@ -4232,7 +4248,7 @@
     "name": "Xavier Legette",
     "pos": "WR",
     "team": "CAR",
-    "injuryStatus": null,
+    "injuryStatus": "IR",
     "yearsExp": 2
    },
    {
@@ -4248,7 +4264,7 @@
     "name": "Marvin Harrison Jr.",
     "pos": "WR",
     "team": "HOU",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 2
    },
    {
@@ -4280,7 +4296,7 @@
     "name": "Malik Nabers",
     "pos": "WR",
     "team": "NYG",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 2
    },
    {
@@ -4500,6 +4516,14 @@
     "yearsExp": 2
    },
    {
+    "id": "11851",
+    "name": "Carter Bradley",
+    "pos": "QB",
+    "team": "JAX",
+    "injuryStatus": null,
+    "yearsExp": 2
+   },
+   {
     "id": "11895",
     "name": "Mason Tipton",
     "pos": "WR",
@@ -4528,6 +4552,14 @@
     "name": "Bryce Oliver",
     "pos": "WR",
     "team": "HOU",
+    "injuryStatus": null,
+    "yearsExp": 2
+   },
+   {
+    "id": "11964",
+    "name": "Dayton Wade",
+    "pos": "WR",
+    "team": "MIN",
     "injuryStatus": null,
     "yearsExp": 2
    },
@@ -4665,14 +4697,6 @@
     "pos": "RB",
     "team": "KC",
     "injuryStatus": "IR",
-    "yearsExp": 1
-   },
-   {
-    "id": "12457",
-    "name": "Jaydon Blue",
-    "pos": "RB",
-    "team": "PHI",
-    "injuryStatus": null,
     "yearsExp": 1
    },
    {
@@ -4880,7 +4904,7 @@
     "name": "Ollie Gordon II",
     "pos": "RB",
     "team": "MIA",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 1
    },
    {
@@ -4928,7 +4952,7 @@
     "name": "Matthew Golden",
     "pos": "WR",
     "team": "GB",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 1
    },
    {
@@ -4960,7 +4984,7 @@
     "name": "Jalen Royals",
     "pos": "WR",
     "team": "KC",
-    "injuryStatus": "Questionable",
+    "injuryStatus": "IR",
     "yearsExp": 1
    },
    {
@@ -4968,7 +4992,7 @@
     "name": "Harold Fannin Jr.",
     "pos": "TE",
     "team": "CLE",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 1
    },
    {
@@ -4992,7 +5016,7 @@
     "name": "Tre' Harris",
     "pos": "WR",
     "team": "LAC",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 1
    },
    {
@@ -5184,7 +5208,7 @@
     "name": "Chimere Dike",
     "pos": "WR",
     "team": "TEN",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 1
    },
    {
@@ -5704,7 +5728,7 @@
     "name": "Myles Price",
     "pos": "WR",
     "team": "MIN",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 1
    },
    {
@@ -5848,7 +5872,7 @@
     "name": "Carson Beck",
     "pos": "QB",
     "team": "ARI",
-    "injuryStatus": "Questionable",
+    "injuryStatus": "Doubtful",
     "yearsExp": 0
    },
    {
@@ -5904,7 +5928,7 @@
     "name": "Carnell Tate",
     "pos": "WR",
     "team": "TEN",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 0
    },
    {
@@ -6016,7 +6040,7 @@
     "name": "KC Concepcion Jr.",
     "pos": "WR",
     "team": "CLE",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 0
    },
    {
@@ -6032,7 +6056,7 @@
     "name": "Antonio Williams",
     "pos": "WR",
     "team": "WAS",
-    "injuryStatus": "Doubtful",
+    "injuryStatus": "Out",
     "yearsExp": 0
    },
    {
@@ -6152,7 +6176,7 @@
     "name": "Zachariah Branch",
     "pos": "WR",
     "team": "ATL",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 0
    },
    {

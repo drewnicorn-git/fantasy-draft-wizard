@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetchedAt": "2026-12-02T10:33:28.617Z",
+ "fetchedAt": "2026-12-03T14:51:39.201Z",
  "data": {
   "players": [
    {
@@ -445,6 +445,12 @@
     "depth": 1
    },
    {
+    "name": "Jonathon Brooks",
+    "team": "CAR",
+    "pos": "RB",
+    "depth": 2
+   },
+   {
     "name": "Jalen Coker",
     "team": "CAR",
     "pos": "WR",
@@ -479,12 +485,6 @@
     "team": "CAR",
     "pos": "QB",
     "depth": 3
-   },
-   {
-    "name": "Xavier Legette",
-    "team": "CAR",
-    "pos": "WR",
-    "depth": 5
    },
    {
     "name": "Tetairoa McMillan",
@@ -555,6 +555,12 @@
     "team": "CAR",
     "pos": "DST",
     "depth": 1
+   },
+   {
+    "name": "Salvon Ahmed",
+    "team": "CHI",
+    "pos": "RB",
+    "depth": 4
    },
    {
     "name": "Tyson Bagent",
@@ -967,7 +973,7 @@
     "name": "Tyler Badie",
     "team": "DEN",
     "pos": "RB",
-    "depth": 3
+    "depth": 2
    },
    {
     "name": "Dallen Bentley",
@@ -980,12 +986,6 @@
     "team": "DEN",
     "pos": "RB",
     "depth": 1
-   },
-   {
-    "name": "J.K. Dobbins",
-    "team": "DEN",
-    "pos": "RB",
-    "depth": 2
    },
    {
     "name": "Sam Ehlinger",
@@ -1272,7 +1272,7 @@
     "name": "Kayshon Boutte",
     "team": "HOU",
     "pos": "WR",
-    "depth": 3
+    "depth": 4
    },
    {
     "name": "Nico Collins",
@@ -1290,7 +1290,7 @@
     "name": "Marvin Harrison Jr.",
     "team": "HOU",
     "pos": "WR",
-    "depth": 4
+    "depth": 3
    },
    {
     "name": "Xavier Hutchinson",
@@ -1613,13 +1613,13 @@
     "name": "Cyrus Allen",
     "team": "KC",
     "pos": "WR",
-    "depth": 6
+    "depth": 4
    },
    {
     "name": "Andrew Armstrong",
     "team": "KC",
     "pos": "WR",
-    "depth": 8
+    "depth": 6
    },
    {
     "name": "Jake Briningstool",
@@ -1638,6 +1638,12 @@
     "team": "KC",
     "pos": "QB",
     "depth": 2
+   },
+   {
+    "name": "John FitzPatrick",
+    "team": "KC",
+    "pos": "TE",
+    "depth": 4
    },
    {
     "name": "Noah Gray",
@@ -1682,12 +1688,6 @@
     "depth": 1
    },
    {
-    "name": "Jalen Royals",
-    "team": "KC",
-    "pos": "WR",
-    "depth": 4
-   },
-   {
     "name": "Kenneth Walker III",
     "team": "KC",
     "pos": "RB",
@@ -1725,7 +1725,7 @@
     "name": "Malik Benson",
     "team": "LV",
     "pos": "WR",
-    "depth": 6
+    "depth": 5
    },
    {
     "name": "Brock Bowers",
@@ -1805,7 +1805,7 @@
     "name": "Dont'e Thornton Jr.",
     "team": "LV",
     "pos": "WR",
-    "depth": 5
+    "depth": 6
    },
    {
     "name": "Tre Tucker",
@@ -2443,13 +2443,13 @@
     "name": "Spencer Rattler",
     "team": "NO",
     "pos": "QB",
-    "depth": 1
+    "depth": 2
    },
    {
     "name": "Tyler Shough",
     "team": "NO",
     "pos": "QB",
-    "depth": 3
+    "depth": 1
    },
    {
     "name": "Cedric Tillman",
@@ -2482,7 +2482,7 @@
     "name": "Zach Wilson",
     "team": "NO",
     "pos": "QB",
-    "depth": 2
+    "depth": 3
    },
    {
     "name": "Charlie Smyth",
@@ -2527,8 +2527,7 @@
    {
     "name": "Jake Haener",
     "team": "NYG",
-    "pos": "QB",
-    "depth": 3
+    "pos": "QB"
    },
    {
     "name": "Jalin Hyatt",
@@ -2593,12 +2592,6 @@
     "team": "NYG",
     "pos": "RB",
     "depth": 1
-   },
-   {
-    "name": "Tyrone Tracy Jr.",
-    "team": "NYG",
-    "pos": "RB",
-    "depth": 4
    },
    {
     "name": "Jameis Winston",
@@ -2746,12 +2739,6 @@
     "depth": 1
    },
    {
-    "name": "Tank Bigsby",
-    "team": "PHI",
-    "pos": "RB",
-    "depth": 3
-   },
-   {
     "name": "Grant Calcaterra",
     "team": "PHI",
     "pos": "TE",
@@ -2761,7 +2748,7 @@
     "name": "Darius Cooper",
     "team": "PHI",
     "pos": "WR",
-    "depth": 2
+    "depth": 3
    },
    {
     "name": "Britain Covey",
@@ -2785,7 +2772,7 @@
     "name": "Makai Lemon",
     "team": "PHI",
     "pos": "WR",
-    "depth": 3
+    "depth": 2
    },
    {
     "name": "Tanner McKee",
@@ -3113,7 +3100,8 @@
    {
     "name": "Velus Jones Jr.",
     "team": "SEA",
-    "pos": "RB"
+    "pos": "RB",
+    "depth": 4
    },
    {
     "name": "Nick Kallerup",
@@ -3198,12 +3186,6 @@
     "depth": 1
    },
    {
-    "name": "Kenny Gainwell",
-    "team": "TB",
-    "pos": "RB",
-    "depth": 2
-   },
-   {
     "name": "Chris Godwin Jr.",
     "team": "TB",
     "pos": "WR",
@@ -3267,7 +3249,7 @@
     "name": "Sean Tucker",
     "team": "TB",
     "pos": "RB",
-    "depth": 3
+    "depth": 2
    },
    {
     "name": "Josh Williams",
@@ -3407,6 +3389,12 @@
     "pos": "WR"
    },
    {
+    "name": "Dyami Brown",
+    "team": "WAS",
+    "pos": "WR",
+    "depth": 8
+   },
+   {
     "name": "Treylon Burks",
     "team": "WAS",
     "pos": "WR",
@@ -3453,6 +3441,11 @@
     "team": "WAS",
     "pos": "QB",
     "depth": 3
+   },
+   {
+    "name": "Billy Kilmer",
+    "team": "WAS",
+    "pos": "RB"
    },
    {
     "name": "Jaylin Lane",
