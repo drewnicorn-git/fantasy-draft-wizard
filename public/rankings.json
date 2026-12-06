@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "builtAt": "2026-12-05T20:12:35.823Z",
- "fetchedAt": "2026-12-05T20:12:35.501Z",
+ "builtAt": "2026-12-06T20:12:51.609Z",
+ "fetchedAt": "2026-12-06T20:12:51.325Z",
  "sources": [
   "fantasypros",
   "espn",
@@ -834,7 +834,7 @@
    "depth": 1,
    "bye": 11,
    "tier": 2,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 14
@@ -1851,7 +1851,7 @@
    "depth": 1,
    "bye": 10,
    "tier": 4,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 31,
@@ -1919,7 +1919,7 @@
    "depth": 1,
    "bye": 8,
    "tier": 4,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 39,
@@ -2395,7 +2395,7 @@
    "depth": 2,
    "bye": 6,
    "tier": 4,
-   "injuryStatus": "Questionable",
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 29,
@@ -3415,7 +3415,7 @@
    "depth": 2,
    "bye": 6,
    "tier": 6,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 47,
@@ -3483,7 +3483,7 @@
    "depth": 1,
    "bye": 6,
    "tier": 5,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 41,
@@ -3823,7 +3823,7 @@
    "depth": 1,
    "bye": 8,
    "tier": 5,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 51,
@@ -4027,7 +4027,7 @@
    "depth": 1,
    "bye": 7,
    "tier": 5,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 49,
@@ -4095,7 +4095,7 @@
    "depth": 1,
    "bye": 11,
    "tier": 6,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 50,
@@ -4160,10 +4160,10 @@
    "team": "SEA",
    "pos": "RB",
    "teamVerified": true,
-   "depth": 2,
+   "depth": 5,
    "bye": 11,
    "tier": 7,
-   "injuryStatus": "Questionable",
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 66,
@@ -4299,7 +4299,7 @@
    "depth": 1,
    "bye": 9,
    "tier": 6,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 72,
@@ -4435,7 +4435,7 @@
    "depth": 1,
    "bye": 11,
    "tier": 5,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 34,
@@ -5725,7 +5725,7 @@
    "depth": 1,
    "bye": 7,
    "tier": 6,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 68,
@@ -5861,7 +5861,7 @@
    "depth": 2,
    "bye": 10,
    "tier": 7,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 92,
@@ -6094,11 +6094,11 @@
    "name": "RJ Harvey",
    "team": "DEN",
    "pos": "RB",
-   "teamVerified": false,
-   "depth": null,
+   "teamVerified": true,
+   "depth": 2,
    "bye": 10,
    "tier": 7,
-   "injuryStatus": "IR",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 97,
@@ -6506,7 +6506,7 @@
    "depth": 1,
    "bye": 8,
    "tier": 7,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 91,
@@ -6709,7 +6709,7 @@
    "depth": null,
    "bye": 6,
    "tier": 8,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 94,
@@ -7321,7 +7321,7 @@
    "depth": 2,
    "bye": 11,
    "tier": 9,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 134,
@@ -7796,7 +7796,7 @@
    "depth": 1,
    "bye": 14,
    "tier": 8,
-   "injuryStatus": "Questionable",
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 126
@@ -8063,11 +8063,11 @@
    "name": "Romeo Doubs",
    "team": "NE",
    "pos": "WR",
-   "teamVerified": false,
-   "depth": null,
+   "teamVerified": true,
+   "depth": 1,
    "bye": 11,
    "tier": 8,
-   "injuryStatus": "IR",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 128,
@@ -8883,7 +8883,7 @@
    "depth": 4,
    "bye": 11,
    "tier": 11,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 215,
@@ -10229,11 +10229,11 @@
    "name": "Jalen McMillan",
    "team": "TB",
    "pos": "WR",
-   "teamVerified": false,
-   "depth": null,
+   "teamVerified": true,
+   "depth": 4,
    "bye": 10,
    "tier": 9,
-   "injuryStatus": "IR",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 160,
@@ -10301,7 +10301,7 @@
    "depth": 1,
    "bye": 11,
    "tier": 9,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 162
@@ -10586,7 +10586,7 @@
    },
    "adp": {
     "std": 169,
-    "ppr": 157.16
+    "ppr": 157.51
    },
    "posRank": {
     "std": 63,
@@ -12681,7 +12681,7 @@
    "depth": 3,
    "bye": 8,
    "tier": 12,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 291,
@@ -13196,7 +13196,7 @@
    },
    "adp": {
     "std": 152,
-    "ppr": 169.45
+    "ppr": 169.61
    },
    "posRank": {
     "std": 56,
@@ -13782,7 +13782,7 @@
    "depth": 3,
    "bye": 11,
    "tier": 11,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 238,
@@ -14117,7 +14117,7 @@
    "depth": 2,
    "bye": 7,
    "tier": 10,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 172
@@ -14706,7 +14706,7 @@
    "depth": 4,
    "bye": 11,
    "tier": 11,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 236
@@ -15695,8 +15695,8 @@
    "name": "Pat Bryant",
    "team": "DEN",
    "pos": "WR",
-   "teamVerified": false,
-   "depth": null,
+   "teamVerified": true,
+   "depth": 3,
    "bye": 10,
    "tier": 10,
    "injuryStatus": null,
@@ -16455,7 +16455,7 @@
    "depth": 3,
    "bye": 7,
    "tier": 11,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 244
@@ -16719,7 +16719,7 @@
    "depth": 2,
    "bye": 7,
    "tier": 11,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 239
@@ -16977,10 +16977,10 @@
   {
    "id": "jerome ford|RB",
    "name": "Jerome Ford",
-   "team": "WAS",
+   "team": "ARI",
    "pos": "RB",
-   "teamVerified": false,
-   "depth": null,
+   "teamVerified": true,
+   "depth": 4,
    "bye": 7,
    "tier": 12,
    "injuryStatus": null,
@@ -17304,7 +17304,7 @@
    "team": "SEA",
    "pos": "RB",
    "teamVerified": true,
-   "depth": 3,
+   "depth": 2,
    "bye": 11,
    "tier": 10,
    "injuryStatus": null,
@@ -17521,7 +17521,7 @@
    },
    "adp": {
     "std": 262,
-    "ppr": 169.8
+    "ppr": 169.89
    },
    "posRank": {
     "std": 75,
@@ -17965,7 +17965,7 @@
    "depth": 1,
    "bye": 11,
    "tier": 12,
-   "injuryStatus": "Questionable",
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 288
@@ -18614,7 +18614,7 @@
    "depth": 4,
    "bye": 8,
    "tier": 12,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 265
@@ -19880,7 +19880,7 @@
    },
    "adp": {
     "std": 345,
-    "ppr": 170.01
+    "ppr": 170.03
    },
    "posRank": {
     "std": 101,
@@ -19980,7 +19980,7 @@
    },
    "adp": {
     "std": 353,
-    "ppr": 170.05
+    "ppr": 170.06
    },
    "posRank": {
     "std": 104,
@@ -20078,7 +20078,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 170.08
+    "ppr": 170.13
    },
    "posRank": {
     "std": null,
@@ -21121,7 +21121,7 @@
    "team": "ATL",
    "pos": "RB",
    "teamVerified": true,
-   "depth": 2,
+   "depth": 3,
    "bye": null,
    "tier": 15,
    "injuryStatus": null,
@@ -21255,7 +21255,7 @@
    "depth": 3,
    "bye": 10,
    "tier": 15,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 484
@@ -21301,7 +21301,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.9
+    "ppr": 169.94
    },
    "posRank": {
     "std": null,
@@ -21583,7 +21583,7 @@
    "depth": 5,
    "bye": 9,
    "tier": 11,
-   "injuryStatus": "Out",
+   "injuryStatus": "IR",
    "ranks": {
     "std": {
      "fantasypros": 234
@@ -21646,7 +21646,7 @@
    "team": "NE",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 3,
+   "depth": 4,
    "bye": 11,
    "tier": 12,
    "injuryStatus": null,
@@ -22665,7 +22665,7 @@
    "team": "TEN",
    "pos": "WR",
    "teamVerified": true,
-   "depth": null,
+   "depth": 6,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -22808,7 +22808,7 @@
    },
    "adp": {
     "std": 397,
-    "ppr": 169.51
+    "ppr": 169.54
    },
    "posRank": {
     "std": 111,
@@ -23201,7 +23201,7 @@
    "depth": 3,
    "bye": 11,
    "tier": 15,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 428
@@ -23409,7 +23409,7 @@
    },
    "adp": {
     "std": 442,
-    "ppr": 169.74
+    "ppr": 169.76
    },
    "posRank": {
     "std": 125,
@@ -23570,7 +23570,7 @@
    },
    "adp": {
     "std": 159.4,
-    "ppr": 169.44
+    "ppr": 169.42
    },
    "posRank": {
     "std": 78,
@@ -23743,7 +23743,7 @@
    "depth": 4,
    "bye": 7,
    "tier": 15,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 449
@@ -24346,7 +24346,7 @@
    "depth": 4,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {},
     "ppr": {
@@ -25223,7 +25223,7 @@
    "depth": 6,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {},
     "ppr": {
@@ -25426,7 +25426,7 @@
    },
    "adp": {
     "std": 274,
-    "ppr": 167.84
+    "ppr": 167.91
    },
    "posRank": {
     "std": 80,
@@ -25683,7 +25683,7 @@
    },
    "adp": {
     "std": 254,
-    "ppr": 166.7
+    "ppr": 166.81
    },
    "posRank": {
     "std": 72,
@@ -25876,7 +25876,7 @@
    },
    "adp": {
     "std": 255,
-    "ppr": 169.9
+    "ppr": 169.91
    },
    "posRank": {
     "std": 91,
@@ -25942,7 +25942,7 @@
    },
    "adp": {
     "std": 267,
-    "ppr": 169.26
+    "ppr": 169.33
    },
    "posRank": {
     "std": 78,
@@ -26112,7 +26112,7 @@
    "team": "NE",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 2,
+   "depth": 3,
    "bye": 11,
    "tier": 13,
    "injuryStatus": null,
@@ -26132,7 +26132,7 @@
    },
    "adp": {
     "std": 347,
-    "ppr": 169.5
+    "ppr": 169.54
    },
    "posRank": {
     "std": 122,
@@ -26198,7 +26198,7 @@
    },
    "adp": {
     "std": 334,
-    "ppr": 169.86
+    "ppr": 169.88
    },
    "posRank": {
     "std": 117,
@@ -26264,7 +26264,7 @@
    },
    "adp": {
     "std": 336,
-    "ppr": 169.71
+    "ppr": 169.73
    },
    "posRank": {
     "std": 119,
@@ -26392,7 +26392,7 @@
    },
    "adp": {
     "std": 235,
-    "ppr": 169.11
+    "ppr": 169.19
    },
    "posRank": {
     "std": 29,
@@ -26458,7 +26458,7 @@
    },
    "adp": {
     "std": 229,
-    "ppr": 145.39
+    "ppr": 146.99
    },
    "posRank": {
     "std": 67,
@@ -26649,7 +26649,7 @@
    },
    "adp": {
     "std": 251,
-    "ppr": 169.68
+    "ppr": 169.71
    },
    "posRank": {
     "std": 32,
@@ -26715,7 +26715,7 @@
    },
    "adp": {
     "std": 293,
-    "ppr": 168.47
+    "ppr": 168.91
    },
    "posRank": {
     "std": 33,
@@ -26781,7 +26781,7 @@
    },
    "adp": {
     "std": 340,
-    "ppr": 168.61
+    "ppr": 168.46
    },
    "posRank": {
     "std": 44,
@@ -26847,7 +26847,7 @@
    },
    "adp": {
     "std": 299,
-    "ppr": 169.75
+    "ppr": 169.79
    },
    "posRank": {
     "std": 87,
@@ -26913,7 +26913,7 @@
    },
    "adp": {
     "std": 247,
-    "ppr": 169.92
+    "ppr": 169.99
    },
    "posRank": {
     "std": 69,
@@ -26979,7 +26979,7 @@
    },
    "adp": {
     "std": 301,
-    "ppr": 169.82
+    "ppr": 169.91
    },
    "posRank": {
     "std": 89,
@@ -27045,7 +27045,7 @@
    },
    "adp": {
     "std": 319,
-    "ppr": 169.05
+    "ppr": 169.21
    },
    "posRank": {
     "std": 39,
@@ -27111,7 +27111,7 @@
    },
    "adp": {
     "std": 284,
-    "ppr": 169.77
+    "ppr": 169.81
    },
    "posRank": {
     "std": 100,
@@ -27177,7 +27177,7 @@
    },
    "adp": {
     "std": 292,
-    "ppr": 167.25
+    "ppr": 167.43
    },
    "posRank": {
     "std": 37,
@@ -27305,7 +27305,7 @@
    },
    "adp": {
     "std": 259,
-    "ppr": 169.84
+    "ppr": 169.92
    },
    "posRank": {
     "std": 74,
@@ -27371,7 +27371,7 @@
    },
    "adp": {
     "std": 266,
-    "ppr": 169.68
+    "ppr": 169.64
    },
    "posRank": {
     "std": 77,
@@ -27417,7 +27417,7 @@
    "team": "NE",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 1,
+   "depth": 2,
    "bye": 11,
    "tier": 12,
    "injuryStatus": null,
@@ -27565,7 +27565,7 @@
    },
    "adp": {
     "std": 257,
-    "ppr": 169.42
+    "ppr": 169.5
    },
    "posRank": {
     "std": 73,
@@ -27631,7 +27631,7 @@
    },
    "adp": {
     "std": 382,
-    "ppr": 169.24
+    "ppr": 169.27
    },
    "posRank": {
     "std": 134,
@@ -27950,7 +27950,7 @@
    },
    "adp": {
     "std": 341,
-    "ppr": 169.77
+    "ppr": 169.83
    },
    "posRank": {
     "std": 45,
@@ -27999,7 +27999,7 @@
    "depth": 2,
    "bye": 8,
    "tier": 13,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 350
@@ -28016,7 +28016,7 @@
    },
    "adp": {
     "std": 350,
-    "ppr": 168.85
+    "ppr": 168.94
    },
    "posRank": {
     "std": 37,
@@ -28082,7 +28082,7 @@
    },
    "adp": {
     "std": 364,
-    "ppr": 169.7
+    "ppr": 169.71
    },
    "posRank": {
     "std": 39,
@@ -28148,7 +28148,7 @@
    },
    "adp": {
     "std": 370,
-    "ppr": 169.04
+    "ppr": 168.95
    },
    "posRank": {
     "std": 40,
@@ -28214,7 +28214,7 @@
    },
    "adp": {
     "std": 285,
-    "ppr": 169.88
+    "ppr": 169.93
    },
    "posRank": {
     "std": 84,
@@ -28280,7 +28280,7 @@
    },
    "adp": {
     "std": 314,
-    "ppr": 169.81
+    "ppr": 169.83
    },
    "posRank": {
     "std": 94,
@@ -28346,7 +28346,7 @@
    },
    "adp": {
     "std": 342,
-    "ppr": 169.85
+    "ppr": 169.83
    },
    "posRank": {
     "std": 46,
@@ -28412,7 +28412,7 @@
    },
    "adp": {
     "std": 323,
-    "ppr": 169.55
+    "ppr": 169.59
    },
    "posRank": {
     "std": 99,
@@ -28478,7 +28478,7 @@
    },
    "adp": {
     "std": 296,
-    "ppr": 170.07
+    "ppr": 170.1
    },
    "posRank": {
     "std": 86,
@@ -28544,7 +28544,7 @@
    },
    "adp": {
     "std": 348,
-    "ppr": 169.4
+    "ppr": 169.44
    },
    "posRank": {
     "std": 47,
@@ -28610,7 +28610,7 @@
    },
    "adp": {
     "std": 406,
-    "ppr": 169.03
+    "ppr": 169.01
    },
    "posRank": {
     "std": 56,
@@ -28676,7 +28676,7 @@
    },
    "adp": {
     "std": 381,
-    "ppr": 169.89
+    "ppr": 169.84
    },
    "posRank": {
     "std": 133,
@@ -28742,7 +28742,7 @@
    },
    "adp": {
     "std": 295,
-    "ppr": 160.93
+    "ppr": 161.73
    },
    "posRank": {
     "std": 34,
@@ -28808,7 +28808,7 @@
    },
    "adp": {
     "std": 330,
-    "ppr": 169.81
+    "ppr": 169.86
    },
    "posRank": {
     "std": 40,
@@ -28939,7 +28939,7 @@
    },
    "adp": {
     "std": 365,
-    "ppr": 169.58
+    "ppr": 169.62
    },
    "posRank": {
     "std": 127,
@@ -29005,7 +29005,7 @@
    },
    "adp": {
     "std": 317,
-    "ppr": 169.55
+    "ppr": 169.5
    },
    "posRank": {
     "std": 110,
@@ -29071,7 +29071,7 @@
    },
    "adp": {
     "std": 391,
-    "ppr": 168.21
+    "ppr": 168.23
    },
    "posRank": {
     "std": 28,
@@ -29386,7 +29386,7 @@
    },
    "adp": {
     "std": 355,
-    "ppr": 169.89
+    "ppr": 169.85
    },
    "posRank": {
     "std": 38,
@@ -29452,7 +29452,7 @@
    },
    "adp": {
     "std": 332,
-    "ppr": 169.93
+    "ppr": 169.95
    },
    "posRank": {
     "std": 42,
@@ -29518,7 +29518,7 @@
    },
    "adp": {
     "std": 368,
-    "ppr": 169.91
+    "ppr": 169.94
    },
    "posRank": {
     "std": 49,
@@ -29646,7 +29646,7 @@
    },
    "adp": {
     "std": 409,
-    "ppr": 169.8
+    "ppr": 169.77
    },
    "posRank": {
     "std": 30,
@@ -29758,7 +29758,7 @@
    "team": "ATL",
    "pos": "RB",
    "teamVerified": true,
-   "depth": null,
+   "depth": 2,
    "bye": 11,
    "tier": 14,
    "injuryStatus": null,
@@ -29844,7 +29844,7 @@
    },
    "adp": {
     "std": 478,
-    "ppr": 169.77
+    "ppr": 169.8
    },
    "posRank": {
     "std": 69,
@@ -29910,7 +29910,7 @@
    },
    "adp": {
     "std": 423,
-    "ppr": 169.98
+    "ppr": 170.03
    },
    "posRank": {
     "std": 43,
@@ -30041,7 +30041,7 @@
    },
    "adp": {
     "std": 443,
-    "ppr": 169.79
+    "ppr": 169.81
    },
    "posRank": {
     "std": 45,
@@ -30103,7 +30103,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.95
+    "ppr": 169.94
    },
    "posRank": {
     "std": null,
@@ -30204,7 +30204,7 @@
    },
    "adp": {
     "std": 421,
-    "ppr": 169.54
+    "ppr": 169.61
    },
    "posRank": {
     "std": 118,
@@ -30456,7 +30456,7 @@
    },
    "adp": {
     "std": 422,
-    "ppr": 170.01
+    "ppr": 169.99
    },
    "posRank": {
     "std": 119,
@@ -30564,8 +30564,8 @@
    "name": "Nick DeGennaro",
    "team": "WAS",
    "pos": "WR",
-   "teamVerified": false,
-   "depth": null,
+   "teamVerified": true,
+   "depth": 5,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -30876,11 +30876,11 @@
   },
   {
    "id": "phillip dorsett|WR",
-   "name": "Phillip Dorsett",
+   "name": "Phillip Dorsett II",
    "team": "ARI",
    "pos": "WR",
-   "teamVerified": false,
-   "depth": null,
+   "teamVerified": true,
+   "depth": 6,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -31024,7 +31024,7 @@
    },
    "adp": {
     "std": 388,
-    "ppr": 169.92
+    "ppr": 169.94
    },
    "posRank": {
     "std": 24,
@@ -31148,7 +31148,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.94
+    "ppr": 169.96
    },
    "posRank": {
     "std": null,
@@ -31179,7 +31179,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.99
+    "ppr": 170
    },
    "posRank": {
     "std": null,
@@ -31396,7 +31396,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.88
+    "ppr": 169.87
    },
    "posRank": {
     "std": null,
@@ -32119,7 +32119,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.77
+    "ppr": 169.74
    },
    "posRank": {
     "std": null,
@@ -32275,7 +32275,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.86
+    "ppr": 169.88
    },
    "posRank": {
     "std": null,
@@ -32564,7 +32564,7 @@
    },
    "adp": {
     "std": 343,
-    "ppr": 169.94
+    "ppr": 169.96
    },
    "posRank": {
     "std": 120,
@@ -32757,7 +32757,7 @@
    },
    "adp": {
     "std": 349,
-    "ppr": 169.81
+    "ppr": 169.82
    },
    "posRank": {
     "std": 123,
@@ -32888,7 +32888,7 @@
    },
    "adp": {
     "std": 356,
-    "ppr": 169.97
+    "ppr": 169.96
    },
    "posRank": {
     "std": 124,
@@ -33399,7 +33399,7 @@
    },
    "adp": {
     "std": 344,
-    "ppr": 169.81
+    "ppr": 169.77
    },
    "posRank": {
     "std": 121,
@@ -33445,10 +33445,10 @@
    "team": "WAS",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 8,
+   "depth": 4,
    "bye": 7,
    "tier": 14,
-   "injuryStatus": "IR",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 408
@@ -33465,7 +33465,7 @@
    },
    "adp": {
     "std": 408,
-    "ppr": 169.95
+    "ppr": 169.97
    },
    "posRank": {
     "std": 141,
@@ -33722,7 +33722,7 @@
    },
    "adp": {
     "std": 386,
-    "ppr": 169.55
+    "ppr": 169.57
    },
    "posRank": {
     "std": 135,
@@ -33788,7 +33788,7 @@
    },
    "adp": {
     "std": 377,
-    "ppr": 169.85
+    "ppr": 169.83
    },
    "posRank": {
     "std": 51,
@@ -34111,7 +34111,7 @@
    },
    "adp": {
     "std": 395,
-    "ppr": 169.91
+    "ppr": 169.94
    },
    "posRank": {
     "std": 53,
@@ -34177,7 +34177,7 @@
    },
    "adp": {
     "std": 374,
-    "ppr": 169.88
+    "ppr": 169.85
    },
    "posRank": {
     "std": 131,
@@ -34500,7 +34500,7 @@
    },
    "adp": {
     "std": 306,
-    "ppr": 169.84
+    "ppr": 169.8
    },
    "posRank": {
     "std": 107,
@@ -34693,7 +34693,7 @@
    },
    "adp": {
     "std": 448,
-    "ppr": 169.27
+    "ppr": 169.23
    },
    "posRank": {
     "std": 150,
@@ -34808,7 +34808,7 @@
    "depth": 3,
    "bye": null,
    "tier": 15,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 419
@@ -34825,7 +34825,7 @@
    },
    "adp": {
     "std": 419,
-    "ppr": 169.84
+    "ppr": 169.82
    },
    "posRank": {
     "std": 58,
@@ -35015,7 +35015,7 @@
    },
    "adp": {
     "std": 469,
-    "ppr": 169.95
+    "ppr": 169.96
    },
    "posRank": {
     "std": 67,
@@ -35206,7 +35206,7 @@
    },
    "adp": {
     "std": 460,
-    "ppr": 169.94
+    "ppr": 169.91
    },
    "posRank": {
     "std": 65,
@@ -35272,7 +35272,7 @@
    },
    "adp": {
     "std": 405,
-    "ppr": 169.56
+    "ppr": 169.54
    },
    "posRank": {
     "std": 139,
@@ -35511,11 +35511,11 @@
    "name": "Brenen Thompson",
    "team": "LAC",
    "pos": "WR",
-   "teamVerified": true,
-   "depth": 6,
+   "teamVerified": false,
+   "depth": null,
    "bye": 7,
    "tier": 14,
-   "injuryStatus": "Out",
+   "injuryStatus": "IR",
    "ranks": {
     "std": {
      "fantasypros": 366
@@ -35532,7 +35532,7 @@
    },
    "adp": {
     "std": 366,
-    "ppr": 169.89
+    "ppr": 169.88
    },
    "posRank": {
     "std": 128,
@@ -35598,7 +35598,7 @@
    },
    "adp": {
     "std": 389,
-    "ppr": 169.63
+    "ppr": 169.62
    },
    "posRank": {
     "std": 136,
@@ -35664,7 +35664,7 @@
    },
    "adp": {
     "std": 402,
-    "ppr": 169.85
+    "ppr": 169.83
    },
    "posRank": {
     "std": 138,
@@ -35836,7 +35836,7 @@
    "team": "WAS",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 7,
+   "depth": 9,
    "bye": 7,
    "tier": 14,
    "injuryStatus": "IR",
@@ -35856,7 +35856,7 @@
    },
    "adp": {
     "std": 379,
-    "ppr": 169.89
+    "ppr": 169.9
    },
    "posRank": {
     "std": 132,
@@ -35985,7 +35985,7 @@
    },
    "adp": {
     "std": 324,
-    "ppr": 169.53
+    "ppr": 169.56
    },
    "posRank": {
     "std": 112,
@@ -36051,7 +36051,7 @@
    },
    "adp": {
     "std": 455,
-    "ppr": 169.81
+    "ppr": 169.82
    },
    "posRank": {
     "std": 152,
@@ -36097,7 +36097,7 @@
    "team": "TB",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 4,
+   "depth": 5,
    "bye": 10,
    "tier": 13,
    "injuryStatus": null,
@@ -36117,7 +36117,7 @@
    },
    "adp": {
     "std": 328,
-    "ppr": 169.91
+    "ppr": 169.9
    },
    "posRank": {
     "std": 114,
@@ -36166,7 +36166,7 @@
    "depth": 3,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {},
     "ppr": {
@@ -36245,7 +36245,7 @@
    },
    "adp": {
     "std": 335,
-    "ppr": 169.87
+    "ppr": 169.8
    },
    "posRank": {
     "std": 118,
@@ -36290,8 +36290,8 @@
    "name": "Josh Kelly",
    "team": "HOU",
    "pos": "WR",
-   "teamVerified": false,
-   "depth": null,
+   "teamVerified": true,
+   "depth": 5,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -36353,7 +36353,7 @@
    "team": "WAS",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 6,
+   "depth": 8,
    "bye": 7,
    "tier": 13,
    "injuryStatus": "Out",
@@ -36373,7 +36373,7 @@
    },
    "adp": {
     "std": 322,
-    "ppr": 169.84
+    "ppr": 169.81
    },
    "posRank": {
     "std": 111,
@@ -36627,7 +36627,7 @@
    },
    "adp": {
     "std": 486,
-    "ppr": 169.85
+    "ppr": 169.86
    },
    "posRank": {
     "std": 72,
@@ -36693,7 +36693,7 @@
    },
    "adp": {
     "std": 400,
-    "ppr": 169.95
+    "ppr": 169.98
    },
    "posRank": {
     "std": 54,
@@ -36884,7 +36884,7 @@
    },
    "adp": {
     "std": 462,
-    "ppr": 169.7
+    "ppr": 169.72
    },
    "posRank": {
     "std": 156,
@@ -37015,7 +37015,7 @@
    },
    "adp": {
     "std": 407,
-    "ppr": 169.93
+    "ppr": 169.94
    },
    "posRank": {
     "std": 140,
@@ -37207,7 +37207,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.9
+    "ppr": 169.91
    },
    "posRank": {
     "std": null,
@@ -37273,7 +37273,7 @@
    },
    "adp": {
     "std": 480,
-    "ppr": 169.85
+    "ppr": 169.87
    },
    "posRank": {
     "std": 166,
@@ -37339,7 +37339,7 @@
    },
    "adp": {
     "std": 498,
-    "ppr": 169.74
+    "ppr": 169.77
    },
    "posRank": {
     "std": 73,
@@ -37656,7 +37656,7 @@
    },
    "adp": {
     "std": 482,
-    "ppr": 169.87
+    "ppr": 169.92
    },
    "posRank": {
     "std": 70,
@@ -37705,7 +37705,7 @@
    "depth": 7,
    "bye": 5,
    "tier": 16,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {},
     "ppr": {
@@ -37720,7 +37720,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.91
+    "ppr": 169.9
    },
    "posRank": {
     "std": null,
@@ -38101,7 +38101,7 @@
    },
    "adp": {
     "std": 431,
-    "ppr": 169.91
+    "ppr": 169.9
    },
    "posRank": {
     "std": 62,
@@ -38229,7 +38229,7 @@
    },
    "adp": {
     "std": 437,
-    "ppr": 169.79
+    "ppr": 169.8
    },
    "posRank": {
     "std": 147,
@@ -38550,7 +38550,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.34
+    "ppr": 169.32
    },
    "posRank": {
     "std": null,
@@ -38678,7 +38678,7 @@
    },
    "adp": {
     "std": 432,
-    "ppr": 169.94
+    "ppr": 169.93
    },
    "posRank": {
     "std": 44,
@@ -38806,7 +38806,7 @@
    },
    "adp": {
     "std": 501,
-    "ppr": 169.91
+    "ppr": 169.9
    },
    "posRank": {
     "std": 48,
@@ -38872,7 +38872,7 @@
    },
    "adp": {
     "std": 503,
-    "ppr": 169.91
+    "ppr": 169.89
    },
    "posRank": {
     "std": 172,
@@ -39001,7 +39001,7 @@
    },
    "adp": {
     "std": 505,
-    "ppr": 169.93
+    "ppr": 169.97
    },
    "posRank": {
     "std": 50,
@@ -39128,7 +39128,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.79
+    "ppr": 169.8
    },
    "posRank": {
     "std": null,
@@ -39363,7 +39363,7 @@
    "team": "DEN",
    "pos": "RB",
    "teamVerified": true,
-   "depth": 2,
+   "depth": 3,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -39380,7 +39380,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 170.01
+    "ppr": 170.04
    },
    "posRank": {
     "std": null,
@@ -39618,7 +39618,7 @@
    "team": "WAS",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 4,
+   "depth": 6,
    "bye": 7,
    "tier": 15,
    "injuryStatus": null,
@@ -39686,7 +39686,7 @@
    "depth": 4,
    "bye": 10,
    "tier": 14,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 359
@@ -40025,7 +40025,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.93
+    "ppr": 169.92
    },
    "posRank": {
     "std": null,
@@ -40139,7 +40139,7 @@
    "depth": 4,
    "bye": 10,
    "tier": 12,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 318
@@ -40265,8 +40265,8 @@
    "name": "Sean Clifford",
    "team": "CIN",
    "pos": "QB",
-   "teamVerified": false,
-   "depth": null,
+   "teamVerified": true,
+   "depth": 3,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -40455,7 +40455,7 @@
    "team": "NYG",
    "pos": "RB",
    "teamVerified": true,
-   "depth": null,
+   "depth": 4,
    "bye": 14,
    "tier": 14,
    "injuryStatus": null,
@@ -40727,7 +40727,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 170.02
+    "ppr": 170.04
    },
    "posRank": {
     "std": null,
@@ -42187,7 +42187,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.42
+    "ppr": 169.4
    },
    "posRank": {
     "std": null,
@@ -42312,7 +42312,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.93
+    "ppr": 169.95
    },
    "posRank": {
     "std": null,
@@ -42549,7 +42549,7 @@
    "depth": 6,
    "bye": null,
    "tier": null,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {},
     "ppr": {
@@ -44804,7 +44804,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.93
+    "ppr": 169.95
    },
    "posRank": {
     "std": null,
@@ -44975,7 +44975,7 @@
    "name": "Jake Haener",
    "team": "NYG",
    "pos": "QB",
-   "teamVerified": false,
+   "teamVerified": true,
    "depth": null,
    "bye": null,
    "tier": null,
@@ -45101,7 +45101,7 @@
    "team": "TB",
    "pos": "RB",
    "teamVerified": true,
-   "depth": null,
+   "depth": 3,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -45540,7 +45540,7 @@
    "depth": 5,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {},
     "ppr": {
@@ -45554,7 +45554,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.85
+    "ppr": 169.8
    },
    "posRank": {
     "std": null,
@@ -45665,7 +45665,7 @@
    "depth": 5,
    "bye": null,
    "tier": null,
-   "injuryStatus": "Questionable",
+   "injuryStatus": "Out",
    "ranks": {
     "std": {},
     "ppr": {
@@ -45742,7 +45742,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.84
+    "ppr": 169.9
    },
    "posRank": {
     "std": null,
@@ -45867,7 +45867,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.9
+    "ppr": 169.89
    },
    "posRank": {
     "std": null,
@@ -45930,7 +45930,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.94
+    "ppr": 169.93
    },
    "posRank": {
     "std": null,
@@ -46118,7 +46118,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.95
+    "ppr": 169.96
    },
    "posRank": {
     "std": null,
@@ -46164,7 +46164,7 @@
    "team": "LAC",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 5,
+   "depth": 6,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -46181,7 +46181,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.92
+    "ppr": 169.91
    },
    "posRank": {
     "std": null,
@@ -46306,7 +46306,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.93
+    "ppr": 169.92
    },
    "posRank": {
     "std": null,
@@ -46417,7 +46417,7 @@
    "depth": 3,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {},
     "ppr": {
@@ -46555,7 +46555,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.97
+    "ppr": 169.98
    },
    "posRank": {
     "std": null,
@@ -46805,7 +46805,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.97
+    "ppr": 169.95
    },
    "posRank": {
     "std": null,
@@ -46851,7 +46851,7 @@
    "team": "NE",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 4,
+   "depth": 5,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -46993,7 +46993,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.91
+    "ppr": 169.86
    },
    "posRank": {
     "std": null,
@@ -47180,7 +47180,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.7
+    "ppr": 169.72
    },
    "posRank": {
     "std": null,
@@ -47491,7 +47491,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.96
+    "ppr": 169.94
    },
    "posRank": {
     "std": null,
@@ -47554,7 +47554,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.6
+    "ppr": 169.65
    },
    "posRank": {
     "std": null,
@@ -47679,7 +47679,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.88
+    "ppr": 169.87
    },
    "posRank": {
     "std": null,
@@ -47978,7 +47978,7 @@
    "depth": 3,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {},
     "ppr": {
@@ -48161,7 +48161,7 @@
    "team": "TB",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 5,
+   "depth": 6,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -48178,7 +48178,7 @@
    },
    "adp": {
     "std": null,
-    "ppr": 169.91
+    "ppr": 169.87
    },
    "posRank": {
     "std": null,
@@ -48661,7 +48661,7 @@
    "depth": 3,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {},
     "ppr": {
@@ -49157,7 +49157,7 @@
    "depth": 3,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {},
     "ppr": {
@@ -49281,7 +49281,7 @@
    "depth": 4,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {},
     "ppr": {
@@ -50335,7 +50335,7 @@
    "depth": 4,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {},
     "ppr": {
@@ -51262,7 +51262,7 @@
    "team": "ARI",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 5,
+   "depth": 7,
    "bye": null,
    "tier": null,
    "injuryStatus": "IR",
@@ -52439,8 +52439,8 @@
    "name": "Amar Johnson",
    "team": "LAC",
    "pos": "RB",
-   "teamVerified": false,
-   "depth": null,
+   "teamVerified": true,
+   "depth": 5,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -53437,7 +53437,7 @@
    "depth": 6,
    "bye": 10,
    "tier": 15,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 489
@@ -53997,7 +53997,7 @@
    "depth": 3,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {},
     "ppr": {

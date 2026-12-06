@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetchedAt": "2026-12-05T20:12:35.501Z",
+ "fetchedAt": "2026-12-06T20:12:51.325Z",
  "data": {
   "players": [
    {
@@ -25,13 +25,25 @@
     "name": "Jalen Brooks",
     "team": "ARI",
     "pos": "WR",
-    "depth": 5
+    "depth": 7
+   },
+   {
+    "name": "Phillip Dorsett II",
+    "team": "ARI",
+    "pos": "WR",
+    "depth": 6
    },
    {
     "name": "Simi Fehoko",
     "team": "ARI",
     "pos": "WR",
     "depth": 1
+   },
+   {
+    "name": "Jerome Ford",
+    "team": "ARI",
+    "pos": "RB",
+    "depth": 4
    },
    {
     "name": "Elijah Higgins",
@@ -144,7 +156,7 @@
     "name": "Khalil Herbert",
     "team": "ATL",
     "pos": "RB",
-    "depth": 2
+    "depth": 3
    },
    {
     "name": "Austin Hooper",
@@ -161,7 +173,8 @@
    {
     "name": "Jam Miller",
     "team": "ATL",
-    "pos": "RB"
+    "pos": "RB",
+    "depth": 2
    },
    {
     "name": "Nick Muse",
@@ -566,6 +579,12 @@
     "depth": 3
    },
    {
+    "name": "Qadir Ismail",
+    "team": "CHI",
+    "pos": "TE",
+    "depth": 4
+   },
+   {
     "name": "Roschon Johnson",
     "team": "CHI",
     "pos": "RB",
@@ -665,6 +684,12 @@
     "team": "CIN",
     "pos": "WR",
     "depth": 1
+   },
+   {
+    "name": "Sean Clifford",
+    "team": "CIN",
+    "pos": "QB",
+    "depth": 3
    },
    {
     "name": "Jack Endries",
@@ -966,13 +991,19 @@
     "name": "Tyler Badie",
     "team": "DEN",
     "pos": "RB",
-    "depth": 2
+    "depth": 3
    },
    {
     "name": "Dallen Bentley",
     "team": "DEN",
     "pos": "TE",
     "depth": 4
+   },
+   {
+    "name": "Pat Bryant",
+    "team": "DEN",
+    "pos": "WR",
+    "depth": 3
    },
    {
     "name": "Jonah Coleman",
@@ -997,6 +1028,12 @@
     "team": "DEN",
     "pos": "WR",
     "depth": 4
+   },
+   {
+    "name": "RJ Harvey",
+    "team": "DEN",
+    "pos": "RB",
+    "depth": 2
    },
    {
     "name": "Lil'Jordan Humphrey",
@@ -1301,6 +1338,12 @@
     "name": "Jawhar Jordan",
     "team": "HOU",
     "pos": "RB"
+   },
+   {
+    "name": "Josh Kelly",
+    "team": "HOU",
+    "pos": "WR",
+    "depth": 5
    },
    {
     "name": "Marlin Klein",
@@ -1861,6 +1904,12 @@
     "pos": "TE"
    },
    {
+    "name": "Amar Johnson",
+    "team": "LAC",
+    "pos": "RB",
+    "depth": 5
+   },
+   {
     "name": "Quentin Johnston",
     "team": "LAC",
     "pos": "WR",
@@ -1876,7 +1925,7 @@
     "name": "KeAndre Lambert-Smith",
     "team": "LAC",
     "pos": "WR",
-    "depth": 5
+    "depth": 6
    },
    {
     "name": "Scott Matlock",
@@ -1906,12 +1955,6 @@
     "team": "LAC",
     "pos": "TE",
     "depth": 2
-   },
-   {
-    "name": "Brenen Thompson",
-    "team": "LAC",
-    "pos": "WR",
-    "depth": 6
    },
    {
     "name": "DJ Uiagalelei",
@@ -2268,7 +2311,7 @@
     "name": "Efton Chism III",
     "team": "NE",
     "pos": "WR",
-    "depth": 4
+    "depth": 5
    },
    {
     "name": "Tommy DeVito",
@@ -2277,10 +2320,16 @@
     "depth": 1
    },
    {
+    "name": "Romeo Doubs",
+    "team": "NE",
+    "pos": "WR",
+    "depth": 1
+   },
+   {
     "name": "DeMario Douglas",
     "team": "NE",
     "pos": "WR",
-    "depth": 2
+    "depth": 3
    },
    {
     "name": "Reggie Gilliam",
@@ -2297,7 +2346,7 @@
     "name": "Mack Hollins",
     "team": "NE",
     "pos": "WR",
-    "depth": 1
+    "depth": 2
    },
    {
     "name": "Corey Kiner",
@@ -2345,7 +2394,7 @@
     "name": "Kyle Williams",
     "team": "NE",
     "pos": "WR",
-    "depth": 3
+    "depth": 4
    },
    {
     "name": "Andy Borregales",
@@ -2509,6 +2558,11 @@
     "depth": 6
    },
    {
+    "name": "Jake Haener",
+    "team": "NYG",
+    "pos": "QB"
+   },
+   {
     "name": "Jalin Hyatt",
     "team": "NYG",
     "pos": "WR",
@@ -2529,7 +2583,8 @@
    {
     "name": "Phil Mafah",
     "team": "NYG",
-    "pos": "RB"
+    "pos": "RB",
+    "depth": 4
    },
    {
     "name": "Chris Manhertz",
@@ -2734,6 +2789,12 @@
     "team": "PHI",
     "pos": "WR",
     "depth": 6
+   },
+   {
+    "name": "AJ Dillon",
+    "team": "PHI",
+    "pos": "RB",
+    "depth": 3
    },
    {
     "name": "Zach Ertz",
@@ -3080,7 +3141,7 @@
     "name": "Velus Jones Jr.",
     "team": "SEA",
     "pos": "RB",
-    "depth": 4
+    "depth": 3
    },
    {
     "name": "Nick Kallerup",
@@ -3110,7 +3171,7 @@
     "name": "Jadarian Price",
     "team": "SEA",
     "pos": "RB",
-    "depth": 2
+    "depth": 5
    },
    {
     "name": "Brady Russell",
@@ -3139,7 +3200,7 @@
     "name": "Emanuel Wilson",
     "team": "SEA",
     "pos": "RB",
-    "depth": 3
+    "depth": 2
    },
    {
     "name": "Jason Myers",
@@ -3192,13 +3253,13 @@
     "name": "Kameron Johnson",
     "team": "TB",
     "pos": "WR",
-    "depth": 5
+    "depth": 6
    },
    {
     "name": "Tez Johnson",
     "team": "TB",
     "pos": "WR",
-    "depth": 4
+    "depth": 5
    },
    {
     "name": "Ko Kieft",
@@ -3211,6 +3272,12 @@
     "team": "TB",
     "pos": "QB",
     "depth": 1
+   },
+   {
+    "name": "Jalen McMillan",
+    "team": "TB",
+    "pos": "WR",
+    "depth": 4
    },
    {
     "name": "Cade Otton",
@@ -3239,7 +3306,8 @@
    {
     "name": "Josh Williams",
     "team": "TB",
-    "pos": "RB"
+    "pos": "RB",
+    "depth": 3
    },
    {
     "name": "Chase McLaughlin",
@@ -3307,7 +3375,8 @@
    {
     "name": "K.J. Osborn",
     "team": "TEN",
-    "pos": "WR"
+    "pos": "WR",
+    "depth": 6
    },
    {
     "name": "Tony Pollard",
@@ -3377,7 +3446,7 @@
     "name": "Dyami Brown",
     "team": "WAS",
     "pos": "WR",
-    "depth": 8
+    "depth": 4
    },
    {
     "name": "Treylon Burks",
@@ -3396,6 +3465,12 @@
     "team": "WAS",
     "pos": "QB",
     "depth": 1
+   },
+   {
+    "name": "Nick DeGennaro",
+    "team": "WAS",
+    "pos": "WR",
+    "depth": 5
    },
    {
     "name": "Stefon Diggs",
@@ -3419,7 +3494,7 @@
     "name": "Van Jefferson",
     "team": "WAS",
     "pos": "WR",
-    "depth": 4
+    "depth": 6
    },
    {
     "name": "Athan Kaliakmanis",
@@ -3436,7 +3511,7 @@
     "name": "Jaylin Lane",
     "team": "WAS",
     "pos": "WR",
-    "depth": 7
+    "depth": 9
    },
    {
     "name": "Marcus Mariota",
@@ -3448,7 +3523,7 @@
     "name": "Luke McCaffrey",
     "team": "WAS",
     "pos": "WR",
-    "depth": 6
+    "depth": 8
    },
    {
     "name": "Chig Okonkwo",
