@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetchedAt": "2026-12-06T20:12:46.762Z",
+ "fetchedAt": "2026-12-08T01:42:33.216Z",
  "data": {
   "players": [
    {
@@ -328,7 +328,7 @@
     "name": "Carson Wentz",
     "pos": "QB",
     "team": "MIN",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 10
    },
    {
@@ -736,7 +736,7 @@
     "name": "Nick Mullens",
     "pos": "QB",
     "team": "SEA",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 9
    },
    {
@@ -1604,6 +1604,14 @@
     "yearsExp": 6
    },
    {
+    "id": "6806",
+    "name": "J.K. Dobbins",
+    "pos": "RB",
+    "team": "JAX",
+    "injuryStatus": null,
+    "yearsExp": 6
+   },
+   {
     "id": "6813",
     "name": "Jonathan Taylor",
     "pos": "RB",
@@ -1616,7 +1624,7 @@
     "name": "Michael Pittman Jr.",
     "pos": "WR",
     "team": "PIT",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 6
    },
    {
@@ -1632,6 +1640,14 @@
     "name": "A.J. Dillon",
     "pos": "RB",
     "team": "PHI",
+    "injuryStatus": null,
+    "yearsExp": 6
+   },
+   {
+    "id": "6847",
+    "name": "Devin Duvernay",
+    "pos": "WR",
+    "team": "BAL",
     "injuryStatus": null,
     "yearsExp": 6
    },
@@ -1752,7 +1768,7 @@
     "name": "Rico Dowdle",
     "pos": "RB",
     "team": "PIT",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 6
    },
    {
@@ -1848,7 +1864,7 @@
     "name": "Reggie Gilliam",
     "pos": "RB",
     "team": "NE",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 6
    },
    {
@@ -1912,7 +1928,7 @@
     "name": "Feleipe Franks",
     "pos": "TE",
     "team": "CAR",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 5
    },
    {
@@ -2104,7 +2120,7 @@
     "name": "Pat Freiermuth",
     "pos": "TE",
     "team": "PIT",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 5
    },
    {
@@ -2576,7 +2592,7 @@
     "name": "Kyren Williams",
     "pos": "RB",
     "team": "LAR",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 4
    },
    {
@@ -3048,7 +3064,7 @@
     "name": "Jahmyr Gibbs",
     "pos": "RB",
     "team": "DET",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 3
    },
    {
@@ -3224,7 +3240,7 @@
     "name": "DeMario Douglas",
     "pos": "WR",
     "team": "NE",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 3
    },
    {
@@ -3304,7 +3320,7 @@
     "name": "Jordan Addison",
     "pos": "WR",
     "team": "MIN",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 3
    },
    {
@@ -3928,7 +3944,7 @@
     "name": "Caleb Williams",
     "pos": "QB",
     "team": "CHI",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 2
    },
    {
@@ -4136,7 +4152,7 @@
     "name": "Ja'Tavion Sanders",
     "pos": "TE",
     "team": "CAR",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 2
    },
    {
@@ -4248,7 +4264,7 @@
     "name": "Marvin Harrison Jr.",
     "pos": "WR",
     "team": "HOU",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 2
    },
    {
@@ -4520,6 +4536,14 @@
     "name": "Jeshaun Jones",
     "pos": "WR",
     "team": "MIN",
+    "injuryStatus": null,
+    "yearsExp": 2
+   },
+   {
+    "id": "11931",
+    "name": "Austin Reed",
+    "pos": "QB",
+    "team": "BAL",
     "injuryStatus": null,
     "yearsExp": 2
    },
@@ -4896,7 +4920,7 @@
     "name": "Ollie Gordon II",
     "pos": "RB",
     "team": "MIA",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 1
    },
    {
@@ -4944,7 +4968,7 @@
     "name": "Matthew Golden",
     "pos": "WR",
     "team": "GB",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 1
    },
    {
@@ -5032,7 +5056,7 @@
     "name": "Quinshon Judkins",
     "pos": "RB",
     "team": "CLE",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 1
    },
    {
@@ -5424,7 +5448,7 @@
     "name": "Max Brosmer",
     "pos": "QB",
     "team": "MIN",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 1
    },
    {
@@ -5720,7 +5744,7 @@
     "name": "Myles Price",
     "pos": "WR",
     "team": "MIN",
-    "injuryStatus": "Questionable",
+    "injuryStatus": "Out",
     "yearsExp": 1
    },
    {
@@ -5976,7 +6000,7 @@
     "name": "Drew Allar",
     "pos": "QB",
     "team": "PIT",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 0
    },
    {
@@ -6472,7 +6496,7 @@
     "name": "Haynes King",
     "pos": "QB",
     "team": "CAR",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 0
    },
    {
@@ -6536,7 +6560,7 @@
     "name": "Eli Heidenreich",
     "pos": "RB",
     "team": "PIT",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 0
    },
    {
@@ -6568,7 +6592,7 @@
     "name": "Seydou Traore",
     "pos": "TE",
     "team": "MIA",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 0
    },
    {
@@ -6648,7 +6672,7 @@
     "name": "Kaden Wetjen",
     "pos": "WR",
     "team": "PIT",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 0
    },
    {
