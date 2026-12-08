@@ -1,8 +1,16 @@
 {
  "season": 2026,
- "fetchedAt": "2026-12-08T01:42:34.072Z",
+ "fetchedAt": "2026-12-08T23:23:49.649Z",
  "data": {
   "players": [
+   {
+    "name": "Carson Beck",
+    "team": "",
+    "pos": "QB",
+    "status": "Out",
+    "summary": "out",
+    "updatedAt": "2026-12-08T12:18Z"
+   },
    {
     "name": "Jeremiyah Love",
     "team": "",
@@ -10,14 +18,6 @@
     "status": "Injured Reserve",
     "summary": "Head coach Mike LaFleur said Monday that Love is \"looking good\" to return from injured reserve following Arizona's Week 14 bye, Dani Sureck of the Cardinals' official site reports.",
     "updatedAt": "2026-12-07T22:02Z"
-   },
-   {
-    "name": "Carson Beck",
-    "team": "",
-    "pos": "QB",
-    "status": "Out",
-    "summary": "Cardinals coach Mike LaFleur reiterated Monday that Beck (back) should return to the lineup following the team's Week 14 bye, Dani Sureck of the Cardinals' official site reports.",
-    "updatedAt": "2026-12-07T22:00Z"
    },
    {
     "name": "Bam Knight",
@@ -28,20 +28,20 @@
     "updatedAt": "2026-12-07T16:06Z"
    },
    {
+    "name": "Jahan Dotson",
+    "team": "",
+    "pos": "WR",
+    "status": "Questionable",
+    "summary": "questionable",
+    "updatedAt": "2026-12-08T12:17Z"
+   },
+   {
     "name": "Michael Penix Jr.",
     "team": "",
     "pos": "QB",
     "status": "Out",
     "summary": "Falcons head coach Kevin Stefanski said that Penix (shoulder) will be ruled out for Sunday's game against the Browns but was unwilling to speculate if the quarterback will miss additional contests beyond that, Marc Raimondi of ESPN.com reports. \"I'll just wait until I hear from the smart people,\" Stefanski said Monday.",
     "updatedAt": "2026-12-07T17:50Z"
-   },
-   {
-    "name": "Jahan Dotson",
-    "team": "",
-    "pos": "WR",
-    "status": "Out",
-    "summary": "out",
-    "updatedAt": "2026-12-07T16:07Z"
    },
    {
     "name": "Beaux Collins",
@@ -111,7 +111,7 @@
     "name": "Tee Higgins",
     "team": "",
     "pos": "WR",
-    "status": "Out",
+    "status": "Questionable",
     "summary": "Bengals head coach Zac Taylor was non-committal Monday when asked if Higgins (hamstring) will be able to play Sunday against the Chiefs, Kelsey Conway of the Cincinnati Enquirer reports. \"We'll see,\" Taylor said.",
     "updatedAt": "2026-12-07T20:15Z"
    },
@@ -119,9 +119,9 @@
     "name": "Malachi Corley",
     "team": "",
     "pos": "WR",
-    "status": "Out",
-    "summary": "out",
-    "updatedAt": "2026-12-07T16:13Z"
+    "status": "Questionable",
+    "summary": "questionable",
+    "updatedAt": "2026-12-08T12:17Z"
    },
    {
     "name": "Deshaun Watson",
@@ -136,24 +136,24 @@
     "team": "",
     "pos": "WR",
     "status": "Out",
-    "summary": "inactive",
-    "updatedAt": "2026-12-07T23:49Z"
+    "summary": "out",
+    "updatedAt": "2026-12-08T12:19Z"
    },
    {
     "name": "Jonathan Mingo",
     "team": "",
     "pos": "WR",
     "status": "Out",
-    "summary": "inactive",
-    "updatedAt": "2026-12-07T23:49Z"
+    "summary": "out",
+    "updatedAt": "2026-12-08T12:19Z"
    },
    {
     "name": "Jake Ferguson",
     "team": "",
     "pos": "TE",
     "status": "Out",
-    "summary": "inactive",
-    "updatedAt": "2026-12-07T23:49Z"
+    "summary": "out",
+    "updatedAt": "2026-12-08T12:16Z"
    },
    {
     "name": "Malik Davis",
@@ -172,6 +172,14 @@
     "updatedAt": "2026-12-05T01:01Z"
    },
    {
+    "name": "Isiah Pacheco",
+    "team": "",
+    "pos": "RB",
+    "status": "Injured Reserve",
+    "summary": "Lions head coach Dan Campbell said Tuesday that Pacheco (back) is \"in line to be activated\" from injured reserve if Jahmyr Gibbs (ankle) can't play Sunday versus the Titans, Dave Birkett of the Detroit Free Press reports.",
+    "updatedAt": "2026-12-08T13:37Z"
+   },
+   {
     "name": "Jahmyr Gibbs",
     "team": "",
     "pos": "RB",
@@ -180,28 +188,36 @@
     "updatedAt": "2026-12-07T18:04Z"
    },
    {
-    "name": "Isiah Pacheco",
-    "team": "",
-    "pos": "RB",
-    "status": "Injured Reserve",
-    "summary": "The Lions didn't activate Pacheco (back) from injured reserve Saturday ahead of Sunday's game in Atlanta, Tim Twentyman of the Lions' official site reports.",
-    "updatedAt": "2026-12-05T21:21Z"
-   },
-   {
     "name": "Nikko Remigio",
     "team": "",
     "pos": "WR",
-    "status": "Out",
-    "summary": "out",
-    "updatedAt": "2026-12-07T16:21Z"
+    "status": "Questionable",
+    "summary": "questionable",
+    "updatedAt": "2026-12-08T12:17Z"
    },
    {
     "name": "Kayshon Boutte",
     "team": "",
     "pos": "WR",
-    "status": "Out",
-    "summary": "out",
-    "updatedAt": "2026-12-07T16:21Z"
+    "status": "Questionable",
+    "summary": "questionable",
+    "updatedAt": "2026-12-08T12:17Z"
+   },
+   {
+    "name": "Will Mallory",
+    "team": "",
+    "pos": "TE",
+    "status": "Questionable",
+    "summary": "questionable",
+    "updatedAt": "2026-12-08T12:17Z"
+   },
+   {
+    "name": "Seth McGowan",
+    "team": "",
+    "pos": "RB",
+    "status": "Questionable",
+    "summary": "questionable",
+    "updatedAt": "2026-12-08T12:17Z"
    },
    {
     "name": "Alec Pierce",
@@ -212,44 +228,28 @@
     "updatedAt": "2026-12-07T19:55Z"
    },
    {
-    "name": "Will Mallory",
-    "team": "",
-    "pos": "TE",
-    "status": "Out",
-    "summary": "out",
-    "updatedAt": "2026-12-01T12:37Z"
-   },
-   {
-    "name": "Seth McGowan",
-    "team": "",
-    "pos": "RB",
-    "status": "Out",
-    "summary": "out",
-    "updatedAt": "2026-12-01T12:37Z"
-   },
-   {
     "name": "Brenton Strange",
     "team": "",
     "pos": "TE",
-    "status": "Out",
-    "summary": "out",
-    "updatedAt": "2026-12-07T16:24Z"
+    "status": "Questionable",
+    "summary": "questionable",
+    "updatedAt": "2026-12-08T12:17Z"
    },
    {
     "name": "Bhayshul Tuten",
     "team": "",
     "pos": "RB",
-    "status": "Out",
-    "summary": "out",
-    "updatedAt": "2026-12-07T16:24Z"
+    "status": "Questionable",
+    "summary": "questionable",
+    "updatedAt": "2026-12-08T12:17Z"
    },
    {
     "name": "Parker Washington",
     "team": "",
     "pos": "WR",
-    "status": "Out",
-    "summary": "out",
-    "updatedAt": "2026-12-07T16:24Z"
+    "status": "Questionable",
+    "summary": "questionable",
+    "updatedAt": "2026-12-08T12:17Z"
    },
    {
     "name": "Tyquan Thornton",
@@ -271,9 +271,9 @@
     "name": "Brock Bowers",
     "team": "",
     "pos": "TE",
-    "status": "Out",
-    "summary": "out",
-    "updatedAt": "2026-12-01T12:34Z"
+    "status": "Questionable",
+    "summary": "questionable",
+    "updatedAt": "2026-12-08T12:17Z"
    },
    {
     "name": "Ian Thomas",
@@ -287,17 +287,17 @@
     "name": "Kimani Vidal",
     "team": "",
     "pos": "RB",
-    "status": "Out",
-    "summary": "out",
-    "updatedAt": "2026-12-07T16:28Z"
+    "status": "Doubtful",
+    "summary": "doubtful",
+    "updatedAt": "2026-12-08T12:17Z"
    },
    {
     "name": "Derius Davis",
     "team": "",
     "pos": "WR",
-    "status": "Out",
-    "summary": "out",
-    "updatedAt": "2026-12-07T16:28Z"
+    "status": "Questionable",
+    "summary": "questionable",
+    "updatedAt": "2026-12-08T12:17Z"
    },
    {
     "name": "Brenen Thompson",
@@ -312,7 +312,7 @@
     "team": "",
     "pos": "RB",
     "status": "Questionable",
-    "summary": "When asked whether Williams' toe injury is affecting the plays the Rams can call for him or how much the running back is is able to play, coach Sean McVay acknowledged Monday that the issue has \"limited the overall workload\" he's handled, Stu Jackson of the team's official site reports.",
+    "summary": "When asked whether Williams' toe injury is affecting the plays the Rams can call for him or how much the running back is able to play, head coach Sean McVay acknowledged Monday that the issue has \"limited the overall workload\" the running back has handled, Stu Jackson of the team's official site reports.",
     "updatedAt": "2026-12-07T18:28Z"
    },
    {
@@ -335,9 +335,17 @@
     "name": "Seydou Traore",
     "team": "",
     "pos": "TE",
-    "status": "Out",
-    "summary": "Traore (calf) has been ruled out for next Sunday's game against the Bears, C. Isaiah Smalls II of the Miami Herald reports.",
-    "updatedAt": "2026-12-07T20:33Z"
+    "status": "Injured Reserve",
+    "summary": "Traore (calf) was placed on injured reserve Tuesday.",
+    "updatedAt": "2026-12-08T22:37Z"
+   },
+   {
+    "name": "Jared Wayne",
+    "team": "",
+    "pos": "WR",
+    "status": "Questionable",
+    "summary": "questionable",
+    "updatedAt": "2026-12-08T12:17Z"
    },
    {
     "name": "Ollie Gordon II",
@@ -356,18 +364,10 @@
     "updatedAt": "2026-12-07T19:20Z"
    },
    {
-    "name": "Jared Wayne",
-    "team": "",
-    "pos": "WR",
-    "status": "Out",
-    "summary": "out",
-    "updatedAt": "2026-12-07T16:38Z"
-   },
-   {
     "name": "Myles Price",
     "team": "",
     "pos": "WR",
-    "status": "Out",
+    "status": "Questionable",
     "summary": "Price (groin) did not participate in Monday's estimated practice.",
     "updatedAt": "2026-12-08T00:10Z"
    },
@@ -384,7 +384,7 @@
     "team": "",
     "pos": "WR",
     "status": "Questionable",
-    "summary": "Douglas (ankle) was listed as 'limited' in Monday's walk-through, Chad Graff of The Athletic reports.",
+    "summary": "Douglas (ankle) was listed as limited in Monday's walkthrough, Chad Graff of The Athletic reports.",
     "updatedAt": "2026-12-07T23:54Z"
    },
    {
@@ -402,14 +402,6 @@
     "status": "Injured Reserve",
     "summary": "Patriots head coach Mike Vrabel was non-committal Wednesday when asked if Brown (hamstring) will return from injured reserve this season. \"We'll have to make decisions on that and see where he is and weigh who we feel can help us here down the stretch,\" Vrabel said.",
     "updatedAt": "2026-12-03T15:32Z"
-   },
-   {
-    "name": "TreVeyon Henderson",
-    "team": "",
-    "pos": "RB",
-    "status": "Injured Reserve",
-    "summary": "Patriots head coach Mike Vrabel said Wednesday that Henderson (illness) is \"doing good\" and has been in the Patriots facility attending meetings and working out, Mark Daniels of MassLive.com reports.",
-    "updatedAt": "2026-12-02T18:44Z"
    },
    {
     "name": "CJ Donaldson",
@@ -447,7 +439,7 @@
     "name": "Cam Skattebo",
     "team": "",
     "pos": "RB",
-    "status": "Out",
+    "status": "Questionable",
     "summary": "Giants head coach John Harbaugh said Monday that he's \"pretty optimistic\" about Skattebo's recovery from a calf injury and hopes he'll available to play Week 14 versus the Seahawks, Dan Duggan of The Athletic reports. \"Hopefully [Skattebo's return] will be [in Week 14],\" Harbaugh said. \"That's up in the air right now.\"",
     "updatedAt": "2026-12-07T20:54Z"
    },
@@ -463,9 +455,17 @@
     "name": "Omar Cooper Jr.",
     "team": "",
     "pos": "WR",
-    "status": "Out",
-    "summary": "out",
-    "updatedAt": "2026-12-01T12:34Z"
+    "status": "Questionable",
+    "summary": "Jets head coach Aaron Glenn said that Cooper (ankle/groin) will practice Tuesday, Zack Rosenblatt of The Athletic reports.",
+    "updatedAt": "2026-12-08T17:32Z"
+   },
+   {
+    "name": "Dallas Goedert",
+    "team": "",
+    "pos": "TE",
+    "status": "Questionable",
+    "summary": "questionable",
+    "updatedAt": "2026-12-08T12:17Z"
    },
    {
     "name": "Jalen Hurts",
@@ -474,14 +474,6 @@
     "status": "Injured Reserve",
     "summary": "Hurts' agent, Nicole Lynn, announced Monday via social media that the quarterback underwent additional routine testing last week that showed \"positive progress in his recovery,\" including a decrease in his number of blood clots.",
     "updatedAt": "2026-12-07T22:11Z"
-   },
-   {
-    "name": "Dallas Goedert",
-    "team": "",
-    "pos": "TE",
-    "status": "Out",
-    "summary": "out",
-    "updatedAt": "2026-12-07T16:44Z"
    },
    {
     "name": "Tank Bigsby",
@@ -503,8 +495,8 @@
     "name": "Deebo Samuel Sr.",
     "team": "",
     "pos": "WR",
-    "status": "Out",
-    "summary": "Head coach Kyle Shanahan said Monday that it's \"too early to tell\" if Samuel (shoulder) practices his week, Nick Wagoner of ESPN reports.",
+    "status": "Questionable",
+    "summary": "Head coach Kyle Shanahan said Monday that it's \"too early to tell\" if Samuel (shoulder) will practice this week, Nick Wagoner of ESPN reports.",
     "updatedAt": "2026-12-07T23:13Z"
    },
    {
@@ -516,20 +508,12 @@
     "updatedAt": "2026-12-02T19:36Z"
    },
    {
-    "name": "Nick Mullens",
-    "team": "",
-    "pos": "QB",
-    "status": "Out",
-    "summary": "Mullens (coach's decision) is inactive for Monday's game against Dallas but will serve as the emergency quarterback.",
-    "updatedAt": "2026-12-08T00:02Z"
-   },
-   {
     "name": "Jadarian Price",
     "team": "",
     "pos": "RB",
     "status": "Out",
-    "summary": "inactive",
-    "updatedAt": "2026-12-07T23:47Z"
+    "summary": "out",
+    "updatedAt": "2026-12-08T12:16Z"
    },
    {
     "name": "Drew Lock",
@@ -556,6 +540,14 @@
     "updatedAt": "2026-12-05T21:15Z"
    },
    {
+    "name": "Luke McCaffrey",
+    "team": "",
+    "pos": "WR",
+    "status": "Questionable",
+    "summary": "questionable",
+    "updatedAt": "2026-12-08T12:17Z"
+   },
+   {
     "name": "Jayden Daniels",
     "team": "",
     "pos": "QB",
@@ -565,14 +557,6 @@
    },
    {
     "name": "Antonio Williams",
-    "team": "",
-    "pos": "WR",
-    "status": "Out",
-    "summary": "out",
-    "updatedAt": "2026-12-07T16:49Z"
-   },
-   {
-    "name": "Luke McCaffrey",
     "team": "",
     "pos": "WR",
     "status": "Out",

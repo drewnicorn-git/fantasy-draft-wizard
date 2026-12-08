@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetchedAt": "2026-12-08T01:42:33.216Z",
+ "fetchedAt": "2026-12-08T23:23:48.860Z",
  "data": {
   "players": [
    {
@@ -442,6 +442,14 @@
     "team": "WAS",
     "injuryStatus": null,
     "yearsExp": 6
+   },
+   {
+    "id": "3357",
+    "name": "Brandon Allen",
+    "pos": "QB",
+    "team": "NE",
+    "injuryStatus": null,
+    "yearsExp": 10
    },
    {
     "id": "3451",
@@ -1988,6 +1996,14 @@
     "yearsExp": 5
    },
    {
+    "id": "7559",
+    "name": "Ihmir Smith-Marsette",
+    "pos": "WR",
+    "team": "BAL",
+    "injuryStatus": null,
+    "yearsExp": 5
+   },
+   {
     "id": "7562",
     "name": "Tutu Atwell",
     "pos": "WR",
@@ -2104,14 +2120,6 @@
     "name": "Elijah Moore",
     "pos": "WR",
     "team": "PHI",
-    "injuryStatus": null,
-    "yearsExp": 5
-   },
-   {
-    "id": "7599",
-    "name": "Jermar Jefferson",
-    "pos": "RB",
-    "team": "ARI",
     "injuryStatus": null,
     "yearsExp": 5
    },
@@ -3024,7 +3032,7 @@
     "name": "Tanner Conner",
     "pos": "TE",
     "team": "NE",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 4
    },
    {
@@ -4060,6 +4068,14 @@
     "yearsExp": 2
    },
    {
+    "id": "11582",
+    "name": "Carson Steele",
+    "pos": "RB",
+    "team": "PHI",
+    "injuryStatus": null,
+    "yearsExp": 2
+   },
+   {
     "id": "11583",
     "name": "Jonathon Brooks",
     "pos": "RB",
@@ -4705,14 +4721,6 @@
     "pos": "RB",
     "team": "KC",
     "injuryStatus": "IR",
-    "yearsExp": 1
-   },
-   {
-    "id": "12457",
-    "name": "Jaydon Blue",
-    "pos": "RB",
-    "team": "PHI",
-    "injuryStatus": null,
     "yearsExp": 1
    },
    {
@@ -5500,6 +5508,14 @@
     "yearsExp": 1
    },
    {
+    "id": "12826",
+    "name": "Ulysses Bentley IV",
+    "pos": "RB",
+    "team": "CLE",
+    "injuryStatus": null,
+    "yearsExp": 1
+   },
+   {
     "id": "12829",
     "name": "Coleman Owen",
     "pos": "WR",
@@ -5832,6 +5848,14 @@
     "name": "Max Hurleman",
     "pos": "WR",
     "team": "PIT",
+    "injuryStatus": null,
+    "yearsExp": 1
+   },
+   {
+    "id": "13208",
+    "name": "Kyrese Rowan",
+    "pos": "WR",
+    "team": "NO",
     "injuryStatus": null,
     "yearsExp": 1
    },
@@ -6592,7 +6616,7 @@
     "name": "Seydou Traore",
     "pos": "TE",
     "team": "MIA",
-    "injuryStatus": "Out",
+    "injuryStatus": "IR",
     "yearsExp": 0
    },
    {
@@ -6788,6 +6812,14 @@
     "yearsExp": 0
    },
    {
+    "id": "13630",
+    "name": "Evan Svoboda",
+    "pos": "TE",
+    "team": "NO",
+    "injuryStatus": null,
+    "yearsExp": 0
+   },
+   {
     "id": "13645",
     "name": "Michael Wortham",
     "pos": "WR",
@@ -6964,6 +6996,14 @@
     "yearsExp": 0
    },
    {
+    "id": "13879",
+    "name": "Jameson Geers",
+    "pos": "TE",
+    "team": "MIA",
+    "injuryStatus": null,
+    "yearsExp": 0
+   },
+   {
     "id": "13890",
     "name": "Michael Briscoe",
     "pos": "WR",
@@ -7055,6 +7095,14 @@
     "id": "14026",
     "name": "DJ Herman",
     "pos": "RB",
+    "team": "MIA",
+    "injuryStatus": null,
+    "yearsExp": 0
+   },
+   {
+    "id": "14058",
+    "name": "Malick Meiga",
+    "pos": "WR",
     "team": "MIA",
     "injuryStatus": null,
     "yearsExp": 0
