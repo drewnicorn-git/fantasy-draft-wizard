@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetchedAt": "2026-12-10T02:44:35.676Z",
+ "fetchedAt": "2026-12-11T05:39:03.391Z",
  "data": {
   "players": [
    {
@@ -328,7 +328,7 @@
     "name": "Carson Wentz",
     "pos": "QB",
     "team": "MIN",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 10
    },
    {
@@ -768,7 +768,7 @@
     "name": "Robert Tonyan",
     "pos": "TE",
     "team": "PIT",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 9
    },
    {
@@ -1248,7 +1248,7 @@
     "name": "Jakobi Meyers",
     "pos": "WR",
     "team": "JAX",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 7
    },
    {
@@ -1544,7 +1544,7 @@
     "name": "Joe Burrow",
     "pos": "QB",
     "team": "CIN",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 6
    },
    {
@@ -1600,7 +1600,7 @@
     "name": "Tee Higgins",
     "pos": "WR",
     "team": "CIN",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 6
    },
    {
@@ -1944,7 +1944,7 @@
     "name": "Feleipe Franks",
     "pos": "TE",
     "team": "CAR",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 5
    },
    {
@@ -1960,7 +1960,7 @@
     "name": "Quintin Morris",
     "pos": "TE",
     "team": "JAX",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 5
    },
    {
@@ -2016,7 +2016,7 @@
     "name": "Tutu Atwell",
     "pos": "WR",
     "team": "LAR",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 5
    },
    {
@@ -2128,7 +2128,7 @@
     "name": "Elijah Moore",
     "pos": "WR",
     "team": "PHI",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 5
    },
    {
@@ -2216,7 +2216,7 @@
     "name": "Tommy Tremble",
     "pos": "TE",
     "team": "CAR",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 5
    },
    {
@@ -2952,7 +2952,7 @@
     "name": "Drew Ogletree",
     "pos": "TE",
     "team": "IND",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 4
    },
    {
@@ -3144,7 +3144,7 @@
     "name": "Darnell Washington",
     "pos": "TE",
     "team": "PIT",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 3
    },
    {
@@ -3152,7 +3152,7 @@
     "name": "Brenton Strange",
     "pos": "TE",
     "team": "JAX",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 3
    },
    {
@@ -3676,6 +3676,14 @@
     "yearsExp": 3
    },
    {
+    "id": "11145",
+    "name": "Tanner Brown",
+    "pos": "K",
+    "team": "NO",
+    "injuryStatus": null,
+    "yearsExp": 3
+   },
+   {
     "id": "11157",
     "name": "Brycen Tremayne",
     "pos": "WR",
@@ -3992,7 +4000,7 @@
     "name": "Jayden Daniels",
     "pos": "QB",
     "team": "WAS",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 2
    },
    {
@@ -5280,7 +5288,7 @@
     "name": "Kyle Williams",
     "pos": "WR",
     "team": "NE",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 1
    },
    {
@@ -5344,7 +5352,7 @@
     "name": "Gavin Bartholomew",
     "pos": "TE",
     "team": "MIN",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 1
    },
    {
@@ -5456,7 +5464,7 @@
     "name": "Max Brosmer",
     "pos": "QB",
     "team": "MIN",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 1
    },
    {
@@ -6720,7 +6728,7 @@
     "name": "Barion Brown",
     "pos": "WR",
     "team": "NO",
-    "injuryStatus": "Doubtful",
+    "injuryStatus": "Out",
     "yearsExp": 0
    },
    {

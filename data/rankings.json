@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "builtAt": "2026-12-10T02:44:40.567Z",
- "fetchedAt": "2026-12-10T02:44:40.288Z",
+ "builtAt": "2026-12-11T05:39:07.827Z",
+ "fetchedAt": "2026-12-11T05:39:07.478Z",
  "sources": [
   "fantasypros",
   "espn",
@@ -2395,7 +2395,7 @@
    "depth": 2,
    "bye": 6,
    "tier": 4,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 29,
@@ -3483,7 +3483,7 @@
    "depth": 1,
    "bye": 6,
    "tier": 5,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 41,
@@ -4027,7 +4027,7 @@
    "depth": 1,
    "bye": 7,
    "tier": 5,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 49,
@@ -6609,7 +6609,7 @@
    "depth": 2,
    "bye": 7,
    "tier": 7,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 109
@@ -11881,7 +11881,7 @@
    "depth": 1,
    "bye": 7,
    "tier": 9,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 145
@@ -21711,10 +21711,10 @@
    "team": "NE",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 4,
+   "depth": 5,
    "bye": 11,
    "tier": 12,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 290
@@ -27217,7 +27217,7 @@
    "depth": 2,
    "bye": 9,
    "tier": 13,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 319
@@ -31134,7 +31134,7 @@
    "depth": 4,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {},
     "ppr": {
@@ -33505,7 +33505,7 @@
    "depth": 1,
    "bye": 5,
    "tier": 14,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 404
@@ -34349,7 +34349,7 @@
    "depth": 4,
    "bye": 6,
    "tier": 14,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 374
@@ -34792,68 +34792,6 @@
     "ptsStd": 2.8,
     "ptsPpr": 4.8,
     "ptsHalfPpr": 3.8
-   }
-  },
-  {
-   "id": "matt lauter|TE",
-   "name": "Matt Lauter",
-   "team": "NO",
-   "pos": "TE",
-   "teamVerified": false,
-   "depth": null,
-   "bye": null,
-   "tier": null,
-   "injuryStatus": null,
-   "ranks": {
-    "std": {},
-    "ppr": {
-     "sleeper": 1336
-    }
-   },
-   "consensus": {
-    "std": null,
-    "ppr": 1336
-   },
-   "adp": {
-    "std": null,
-    "ppr": 594
-   },
-   "posRank": {
-    "std": null,
-    "ppr": null
-   },
-   "rankStdDev": null,
-   "projections": {
-    "passYd": null,
-    "passTd": null,
-    "passInt": null,
-    "passTwoPt": null,
-    "rushYd": null,
-    "rushTd": null,
-    "rushTwoPt": null,
-    "rec": null,
-    "recYd": null,
-    "recTd": null,
-    "recTwoPt": null,
-    "fumLost": null,
-    "fgm40_49": null,
-    "fgm50Plus": null,
-    "fgmiss40_49": null,
-    "fgmiss50Plus": null,
-    "xpm": null,
-    "xpmiss": null,
-    "sacks": null,
-    "interceptions": null,
-    "fumRec": null,
-    "defTd": null,
-    "defKrTd": null,
-    "defPrTd": null,
-    "stTd": null,
-    "blkKick": null,
-    "safety": null,
-    "ptsStd": null,
-    "ptsPpr": null,
-    "ptsHalfPpr": null
    }
   },
   {
@@ -35631,6 +35569,68 @@
     "ptsStd": 22.4,
     "ptsPpr": 39.4,
     "ptsHalfPpr": 30.9
+   }
+  },
+  {
+   "id": "tyrone broden|WR",
+   "name": "Tyrone Broden",
+   "team": "SEA",
+   "pos": "WR",
+   "teamVerified": false,
+   "depth": null,
+   "bye": null,
+   "tier": null,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {},
+    "ppr": {
+     "sleeper": 1353
+    }
+   },
+   "consensus": {
+    "std": null,
+    "ppr": 1353
+   },
+   "adp": {
+    "std": null,
+    "ppr": 598.3
+   },
+   "posRank": {
+    "std": null,
+    "ppr": null
+   },
+   "rankStdDev": null,
+   "projections": {
+    "passYd": null,
+    "passTd": null,
+    "passInt": null,
+    "passTwoPt": null,
+    "rushYd": null,
+    "rushTd": null,
+    "rushTwoPt": null,
+    "rec": null,
+    "recYd": null,
+    "recTd": null,
+    "recTwoPt": null,
+    "fumLost": null,
+    "fgm40_49": null,
+    "fgm50Plus": null,
+    "fgmiss40_49": null,
+    "fgmiss50Plus": null,
+    "xpm": null,
+    "xpmiss": null,
+    "sacks": null,
+    "interceptions": null,
+    "fumRec": null,
+    "defTd": null,
+    "defKrTd": null,
+    "defPrTd": null,
+    "stTd": null,
+    "blkKick": null,
+    "safety": null,
+    "ptsStd": null,
+    "ptsPpr": null,
+    "ptsHalfPpr": null
    }
   },
   {
@@ -38597,7 +38597,7 @@
    "depth": 4,
    "bye": 10,
    "tier": 15,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 470
@@ -39299,7 +39299,7 @@
    "team": "SF",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 9,
+   "depth": 5,
    "bye": 8,
    "tier": 16,
    "injuryStatus": null,
@@ -41088,7 +41088,7 @@
    "name": "Jawhar Jordan",
    "team": "HOU",
    "pos": "RB",
-   "teamVerified": true,
+   "teamVerified": false,
    "depth": null,
    "bye": 8,
    "tier": 14,
@@ -46039,7 +46039,7 @@
    "depth": 5,
    "bye": null,
    "tier": null,
-   "injuryStatus": "Doubtful",
+   "injuryStatus": "Out",
    "ranks": {
     "std": {},
     "ppr": {
@@ -46415,7 +46415,7 @@
    "depth": 3,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {},
     "ppr": {
@@ -47350,7 +47350,7 @@
    "team": "NE",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 5,
+   "depth": 4,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -48726,7 +48726,7 @@
    "depth": 3,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {},
     "ppr": {
@@ -51330,7 +51330,7 @@
    "depth": 3,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {},
     "ppr": {
@@ -52071,7 +52071,7 @@
    "team": "SF",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 5,
+   "depth": 9,
    "bye": null,
    "tier": 15,
    "injuryStatus": null,
@@ -52710,68 +52710,6 @@
    "adp": {
     "std": null,
     "ppr": 697.8
-   },
-   "posRank": {
-    "std": null,
-    "ppr": null
-   },
-   "rankStdDev": null,
-   "projections": {
-    "passYd": null,
-    "passTd": null,
-    "passInt": null,
-    "passTwoPt": null,
-    "rushYd": null,
-    "rushTd": null,
-    "rushTwoPt": null,
-    "rec": null,
-    "recYd": null,
-    "recTd": null,
-    "recTwoPt": null,
-    "fumLost": null,
-    "fgm40_49": null,
-    "fgm50Plus": null,
-    "fgmiss40_49": null,
-    "fgmiss50Plus": null,
-    "xpm": null,
-    "xpmiss": null,
-    "sacks": null,
-    "interceptions": null,
-    "fumRec": null,
-    "defTd": null,
-    "defKrTd": null,
-    "defPrTd": null,
-    "stTd": null,
-    "blkKick": null,
-    "safety": null,
-    "ptsStd": null,
-    "ptsPpr": null,
-    "ptsHalfPpr": null
-   }
-  },
-  {
-   "id": "justin shorter|WR",
-   "name": "Justin Shorter",
-   "team": "PHI",
-   "pos": "WR",
-   "teamVerified": false,
-   "depth": null,
-   "bye": null,
-   "tier": null,
-   "injuryStatus": null,
-   "ranks": {
-    "std": {},
-    "ppr": {
-     "sleeper": 2452
-    }
-   },
-   "consensus": {
-    "std": null,
-    "ppr": 2452
-   },
-   "adp": {
-    "std": null,
-    "ppr": 698.5
    },
    "posRank": {
     "std": null,
@@ -53814,7 +53752,7 @@
    "depth": 4,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {},
     "ppr": {
@@ -53996,8 +53934,8 @@
    "name": "Lil'Jordan Humphrey",
    "team": "DEN",
    "pos": "WR",
-   "teamVerified": true,
-   "depth": 6,
+   "teamVerified": false,
+   "depth": null,
    "bye": 10,
    "tier": 15,
    "injuryStatus": null,
@@ -54312,7 +54250,7 @@
    "depth": 3,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {},
     "ppr": {
