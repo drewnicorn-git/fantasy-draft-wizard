@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "builtAt": "2026-12-12T05:37:53.471Z",
- "fetchedAt": "2026-12-12T05:37:53.105Z",
+ "builtAt": "2026-12-13T04:10:50.981Z",
+ "fetchedAt": "2026-12-13T04:10:50.568Z",
  "sources": [
   "fantasypros",
   "espn",
@@ -4707,7 +4707,7 @@
    "depth": 1,
    "bye": 7,
    "tier": 7,
-   "injuryStatus": "Questionable",
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 83,
@@ -6609,7 +6609,7 @@
    "depth": 2,
    "bye": 7,
    "tier": 7,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 109
@@ -10163,11 +10163,11 @@
    "name": "Isiah Pacheco",
    "team": "DET",
    "pos": "RB",
-   "teamVerified": false,
-   "depth": null,
+   "teamVerified": true,
+   "depth": 3,
    "bye": 6,
    "tier": 9,
-   "injuryStatus": "IR",
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 138
@@ -11001,8 +11001,8 @@
    "name": "Daniel Jones",
    "team": "ATL",
    "pos": "QB",
-   "teamVerified": false,
-   "depth": null,
+   "teamVerified": true,
+   "depth": 2,
    "bye": 11,
    "tier": 9,
    "injuryStatus": null,
@@ -11406,11 +11406,11 @@
    "name": "Tank Bigsby",
    "team": "PHI",
    "pos": "RB",
-   "teamVerified": false,
-   "depth": null,
+   "teamVerified": true,
+   "depth": 3,
    "bye": 10,
    "tier": 9,
-   "injuryStatus": "IR",
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 139,
@@ -12345,7 +12345,7 @@
    "team": "HOU",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 7,
+   "depth": 9,
    "bye": 8,
    "tier": 10,
    "injuryStatus": "IR",
@@ -13178,11 +13178,11 @@
    "name": "Tyrone Tracy Jr.",
    "team": "NYG",
    "pos": "RB",
-   "teamVerified": false,
-   "depth": null,
+   "teamVerified": true,
+   "depth": 3,
    "bye": 8,
    "tier": 9,
-   "injuryStatus": "IR",
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 127
@@ -18423,8 +18423,8 @@
    "name": "Coleman Owen",
    "team": "GB",
    "pos": "WR",
-   "teamVerified": false,
-   "depth": null,
+   "teamVerified": true,
+   "depth": 5,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -20223,7 +20223,7 @@
    "team": "MIA",
    "pos": "RB",
    "teamVerified": true,
-   "depth": null,
+   "depth": 4,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -21645,7 +21645,7 @@
    "team": "TEN",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 6,
+   "depth": 5,
    "bye": 9,
    "tier": 11,
    "injuryStatus": "IR",
@@ -22668,7 +22668,7 @@
    "team": "LV",
    "pos": "WR",
    "teamVerified": true,
-   "depth": null,
+   "depth": 5,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -22730,7 +22730,7 @@
    "team": "TEN",
    "pos": "WR",
    "teamVerified": true,
-   "depth": null,
+   "depth": 6,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -23966,7 +23966,7 @@
    "team": "DET",
    "pos": "RB",
    "teamVerified": true,
-   "depth": 3,
+   "depth": 4,
    "bye": 6,
    "tier": 15,
    "injuryStatus": null,
@@ -27019,7 +27019,7 @@
    "depth": 2,
    "bye": 13,
    "tier": 12,
-   "injuryStatus": "Questionable",
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 299
@@ -30145,7 +30145,7 @@
    "team": "NO",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 7,
+   "depth": 8,
    "bye": 11,
    "tier": 13,
    "injuryStatus": null,
@@ -31134,7 +31134,7 @@
    "depth": 4,
    "bye": null,
    "tier": null,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {},
     "ppr": {
@@ -33315,8 +33315,8 @@
    "name": "Dominic Lovett",
    "team": "DET",
    "pos": "WR",
-   "teamVerified": false,
-   "depth": null,
+   "teamVerified": true,
+   "depth": 8,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -35445,7 +35445,7 @@
    "team": "LV",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 5,
+   "depth": 6,
    "bye": 13,
    "tier": 15,
    "injuryStatus": null,
@@ -36025,7 +36025,7 @@
    "team": "WAS",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 7,
+   "depth": 9,
    "bye": 7,
    "tier": 14,
    "injuryStatus": "IR",
@@ -36480,7 +36480,7 @@
    "team": "HOU",
    "pos": "WR",
    "teamVerified": true,
-   "depth": null,
+   "depth": 5,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -36541,11 +36541,11 @@
    "name": "Luke McCaffrey",
    "team": "WAS",
    "pos": "WR",
-   "teamVerified": true,
-   "depth": 8,
+   "teamVerified": false,
+   "depth": null,
    "bye": 7,
    "tier": 13,
-   "injuryStatus": "Out",
+   "injuryStatus": "IR",
    "ranks": {
     "std": {
      "fantasypros": 322
@@ -40452,7 +40452,7 @@
    "team": "LV",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 6,
+   "depth": 7,
    "bye": 13,
    "tier": 14,
    "injuryStatus": null,
@@ -41088,8 +41088,8 @@
    "name": "Jawhar Jordan",
    "team": "HOU",
    "pos": "RB",
-   "teamVerified": false,
-   "depth": null,
+   "teamVerified": true,
+   "depth": 3,
    "bye": 8,
    "tier": 14,
    "injuryStatus": null,
@@ -41914,8 +41914,8 @@
    "name": "Harrison Bryant",
    "team": "IND",
    "pos": "TE",
-   "teamVerified": false,
-   "depth": null,
+   "teamVerified": true,
+   "depth": 5,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -46287,7 +46287,7 @@
    "team": "WAS",
    "pos": "WR",
    "teamVerified": true,
-   "depth": null,
+   "depth": 8,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -50707,7 +50707,7 @@
    "team": "IND",
    "pos": "RB",
    "teamVerified": true,
-   "depth": null,
+   "depth": 4,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -50831,7 +50831,7 @@
    "team": "GB",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 7,
+   "depth": 8,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -51330,7 +51330,7 @@
    "depth": 3,
    "bye": null,
    "tier": null,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {},
     "ppr": {
@@ -52941,7 +52941,7 @@
    "team": "LAC",
    "pos": "RB",
    "teamVerified": true,
-   "depth": null,
+   "depth": 5,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -53930,70 +53930,6 @@
    }
   },
   {
-   "id": "liljordan humphrey|WR",
-   "name": "Lil'Jordan Humphrey",
-   "team": "DEN",
-   "pos": "WR",
-   "teamVerified": false,
-   "depth": null,
-   "bye": 10,
-   "tier": 15,
-   "injuryStatus": null,
-   "ranks": {
-    "std": {
-     "fantasypros": 489
-    },
-    "ppr": {
-     "sleeper": 2557
-    }
-   },
-   "consensus": {
-    "std": 489,
-    "ppr": 2557
-   },
-   "adp": {
-    "std": 489,
-    "ppr": 2557
-   },
-   "posRank": {
-    "std": 168,
-    "ppr": null
-   },
-   "rankStdDev": 15.5,
-   "projections": {
-    "passYd": null,
-    "passTd": null,
-    "passInt": null,
-    "passTwoPt": null,
-    "rushYd": null,
-    "rushTd": null,
-    "rushTwoPt": null,
-    "rec": 8,
-    "recYd": 100,
-    "recTd": 1,
-    "recTwoPt": null,
-    "fumLost": null,
-    "fgm40_49": null,
-    "fgm50Plus": null,
-    "fgmiss40_49": null,
-    "fgmiss50Plus": null,
-    "xpm": null,
-    "xpmiss": null,
-    "sacks": null,
-    "interceptions": null,
-    "fumRec": null,
-    "defTd": null,
-    "defKrTd": null,
-    "defPrTd": null,
-    "stTd": null,
-    "blkKick": null,
-    "safety": null,
-    "ptsStd": 16,
-    "ptsPpr": 24,
-    "ptsHalfPpr": 20
-   }
-  },
-  {
    "id": "khadarel hodge|WR",
    "name": "KhaDarel Hodge",
    "team": "SF",
@@ -54312,7 +54248,7 @@
    "depth": 6,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {},
     "ppr": {
@@ -54804,7 +54740,7 @@
    "name": "Justin Tucker",
    "team": "KC",
    "pos": "K",
-   "teamVerified": false,
+   "teamVerified": true,
    "depth": null,
    "bye": null,
    "tier": null,
@@ -55262,6 +55198,37 @@
     "ppr": null
    },
    "rankStdDev": 34.5,
+   "projections": null
+  },
+  {
+   "id": "liljordan humphrey|WR",
+   "name": "Lil'Jordan Humphrey",
+   "team": "DEN",
+   "pos": "WR",
+   "teamVerified": false,
+   "depth": null,
+   "bye": 10,
+   "tier": 15,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {
+     "fantasypros": 489
+    },
+    "ppr": {}
+   },
+   "consensus": {
+    "std": 489,
+    "ppr": null
+   },
+   "adp": {
+    "std": 489,
+    "ppr": null
+   },
+   "posRank": {
+    "std": 168,
+    "ppr": null
+   },
+   "rankStdDev": 15.5,
    "projections": null
   },
   {

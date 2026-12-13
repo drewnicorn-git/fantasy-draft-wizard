@@ -1,14 +1,14 @@
 {
  "season": 2026,
- "builtAt": "2026-12-12T05:37:58.456Z",
- "fetchedAt": "2026-12-12T05:37:58.456Z",
+ "builtAt": "2026-12-13T04:10:53.987Z",
+ "fetchedAt": "2026-12-13T04:10:53.987Z",
  "currentWeek": 14,
  "projectionWeek": 15,
  "matchStats": {
   "pool": 879,
-  "matched": 845,
-  "withStats": 643,
-  "matchPct": 96.1
+  "matched": 846,
+  "withStats": 644,
+  "matchPct": 96.2
  },
  "players": {
   "jahmyr gibbs|RB": {
@@ -988,7 +988,7 @@
    "projIsFallback": true,
    "posRankStd": 18,
    "posRankPpr": 13,
-   "injuryStatus": "Questionable",
+   "injuryStatus": "Out",
    "hasStats": true
   },
   "harold fannin|TE": {
@@ -1380,7 +1380,7 @@
    "projIsFallback": true,
    "posRankStd": 26,
    "posRankPpr": 16,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "hasStats": true
   },
   "josh downs|WR": {
@@ -2108,7 +2108,7 @@
    "projIsFallback": true,
    "posRankStd": null,
    "posRankPpr": null,
-   "injuryStatus": "IR",
+   "injuryStatus": "Questionable",
    "hasStats": true
   },
   "jerry jeudy|WR": {
@@ -2360,7 +2360,7 @@
    "projIsFallback": true,
    "posRankStd": 39,
    "posRankPpr": 43,
-   "injuryStatus": "IR",
+   "injuryStatus": "Questionable",
    "hasStats": true
   },
   "jalen nailor|WR": {
@@ -2724,7 +2724,7 @@
    "projIsFallback": true,
    "posRankStd": 32,
    "posRankPpr": 37,
-   "injuryStatus": "IR",
+   "injuryStatus": "Questionable",
    "hasStats": true
   },
   "MIN|DST": {
@@ -5664,7 +5664,7 @@
    "projIsFallback": false,
    "posRankStd": 56,
    "posRankPpr": 52,
-   "injuryStatus": "Questionable",
+   "injuryStatus": "Out",
    "hasStats": true
   },
   "george holani|RB": {
@@ -6546,7 +6546,7 @@
    "projIsFallback": false,
    "posRankStd": 47,
    "posRankPpr": 48,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "hasStats": true
   },
   "blake grupe|K": {
@@ -7722,7 +7722,7 @@
    "projIsFallback": false,
    "posRankStd": 97,
    "posRankPpr": 97,
-   "injuryStatus": "Out",
+   "injuryStatus": "IR",
    "hasStats": true
   },
   "skyy moore|WR": {
@@ -10984,7 +10984,7 @@
    "projIsFallback": false,
    "posRankStd": 48,
    "posRankPpr": 48,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "hasStats": true
   },
   "bub means|WR": {
@@ -11642,7 +11642,7 @@
    "projIsFallback": false,
    "posRankStd": 100,
    "posRankPpr": 100,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "hasStats": true
   },
   "dj herman|RB": {
@@ -11838,6 +11838,20 @@
    "projIsFallback": false,
    "posRankStd": 104,
    "posRankPpr": 102,
+   "injuryStatus": null,
+   "hasStats": true
+  },
+  "liljordan humphrey|WR": {
+   "playerId": "liljordan humphrey|WR",
+   "seasonPtsStd": 2.3,
+   "seasonPtsPpr": 5.3,
+   "prevWeekPtsStd": null,
+   "prevWeekPtsPpr": null,
+   "projPtsStd": 16,
+   "projPtsPpr": 24,
+   "projIsFallback": false,
+   "posRankStd": 76,
+   "posRankPpr": 76,
    "injuryStatus": null,
    "hasStats": true
   }
