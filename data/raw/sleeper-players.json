@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetchedAt": "2026-12-14T03:35:44.646Z",
+ "fetchedAt": "2026-12-15T09:54:07.724Z",
  "data": {
   "players": [
    {
@@ -224,7 +224,7 @@
     "name": "Mike Evans",
     "pos": "WR",
     "team": "SF",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 12
    },
    {
@@ -528,7 +528,7 @@
     "name": "David Njoku",
     "pos": "TE",
     "team": "LAC",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 9
    },
    {
@@ -1200,7 +1200,7 @@
     "name": "Deebo Samuel Sr.",
     "pos": "WR",
     "team": "SF",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 7
    },
    {
@@ -1320,7 +1320,7 @@
     "name": "Travis Homer",
     "pos": "RB",
     "team": "PIT",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 7
    },
    {
@@ -1464,7 +1464,7 @@
     "name": "Stephen Carlson",
     "pos": "TE",
     "team": "CHI",
-    "injuryStatus": "Doubtful",
+    "injuryStatus": "Out",
     "yearsExp": 7
    },
    {
@@ -1784,7 +1784,7 @@
     "name": "Rico Dowdle",
     "pos": "RB",
     "team": "PIT",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 6
    },
    {
@@ -1912,7 +1912,7 @@
     "name": "Trevor Lawrence",
     "pos": "QB",
     "team": "JAX",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 5
    },
    {
@@ -1936,7 +1936,7 @@
     "name": "Mac Jones",
     "pos": "QB",
     "team": "SF",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 5
    },
    {
@@ -3432,7 +3432,7 @@
     "name": "Chris Rodriguez Jr.",
     "pos": "RB",
     "team": "JAX",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 3
    },
    {
@@ -4896,7 +4896,7 @@
     "name": "Bhayshul Tuten",
     "pos": "RB",
     "team": "JAX",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 1
    },
    {
@@ -5540,6 +5540,14 @@
     "yearsExp": 1
    },
    {
+    "id": "12851",
+    "name": "Rivaldo Fairweather",
+    "pos": "TE",
+    "team": "CHI",
+    "injuryStatus": null,
+    "yearsExp": 1
+   },
+   {
     "id": "12863",
     "name": "Andrew Armstrong",
     "pos": "WR",
@@ -6032,7 +6040,7 @@
     "name": "Drew Allar",
     "pos": "QB",
     "team": "PIT",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 0
    },
    {
@@ -6592,7 +6600,7 @@
     "name": "Eli Heidenreich",
     "pos": "RB",
     "team": "PIT",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 0
    },
    {
@@ -6704,7 +6712,7 @@
     "name": "Kaden Wetjen",
     "pos": "WR",
     "team": "PIT",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 0
    },
    {
@@ -6744,7 +6752,7 @@
     "name": "CJ Williams",
     "pos": "WR",
     "team": "JAX",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 0
    },
    {
@@ -6801,6 +6809,14 @@
     "pos": "QB",
     "team": "ATL",
     "injuryStatus": "Out",
+    "yearsExp": 0
+   },
+   {
+    "id": "13603",
+    "name": "Gregory Desrosiers Jr.",
+    "pos": "RB",
+    "team": "LAC",
+    "injuryStatus": null,
     "yearsExp": 0
    },
    {

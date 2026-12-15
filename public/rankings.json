@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "builtAt": "2026-12-14T03:35:50.043Z",
- "fetchedAt": "2026-12-14T03:35:49.711Z",
+ "builtAt": "2026-12-15T09:54:18.655Z",
+ "fetchedAt": "2026-12-15T09:54:18.375Z",
  "sources": [
   "fantasypros",
   "espn",
@@ -3823,7 +3823,7 @@
    "depth": 1,
    "bye": 8,
    "tier": 5,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 51,
@@ -3891,7 +3891,7 @@
    "depth": 1,
    "bye": 7,
    "tier": 6,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 65,
@@ -5518,7 +5518,7 @@
    "team": "GB",
    "pos": "TE",
    "teamVerified": true,
-   "depth": 1,
+   "depth": 3,
    "bye": 11,
    "tier": 7,
    "injuryStatus": "Out",
@@ -5793,7 +5793,7 @@
    "depth": 2,
    "bye": 9,
    "tier": 7,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 82,
@@ -5929,7 +5929,7 @@
    "depth": 1,
    "bye": 7,
    "tier": 7,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 70,
@@ -6740,8 +6740,8 @@
    "name": "Jordan Addison",
    "team": "MIN",
    "pos": "WR",
-   "teamVerified": false,
-   "depth": null,
+   "teamVerified": true,
+   "depth": 2,
    "bye": 6,
    "tier": 8,
    "injuryStatus": null,
@@ -8646,7 +8646,7 @@
    "depth": 2,
    "bye": 8,
    "tier": 10,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 171,
@@ -9624,10 +9624,10 @@
    "team": "JAC",
    "pos": "RB",
    "teamVerified": true,
-   "depth": 4,
+   "depth": 5,
    "bye": 7,
    "tier": 9,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 124,
@@ -10635,7 +10635,7 @@
    "team": "JAC",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 5,
+   "depth": 6,
    "bye": 7,
    "tier": 10,
    "injuryStatus": null,
@@ -11001,8 +11001,8 @@
    "name": "Daniel Jones",
    "team": "ATL",
    "pos": "QB",
-   "teamVerified": true,
-   "depth": 2,
+   "teamVerified": false,
+   "depth": null,
    "bye": 11,
    "tier": 9,
    "injuryStatus": null,
@@ -11811,8 +11811,8 @@
    "name": "Tank Dell",
    "team": "HOU",
    "pos": "WR",
-   "teamVerified": false,
-   "depth": null,
+   "teamVerified": true,
+   "depth": 6,
    "bye": 8,
    "tier": 11,
    "injuryStatus": null,
@@ -12345,7 +12345,7 @@
    "team": "HOU",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 9,
+   "depth": 7,
    "bye": 8,
    "tier": 10,
    "injuryStatus": "IR",
@@ -16718,7 +16718,7 @@
    "depth": 1,
    "bye": 7,
    "tier": 11,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 239
@@ -16847,7 +16847,7 @@
    "team": "GB",
    "pos": "RB",
    "teamVerified": true,
-   "depth": 2,
+   "depth": 3,
    "bye": 9,
    "tier": 12,
    "injuryStatus": null,
@@ -18423,8 +18423,8 @@
    "name": "Coleman Owen",
    "team": "GB",
    "pos": "WR",
-   "teamVerified": true,
-   "depth": 5,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -18973,7 +18973,7 @@
    "team": "PHI",
    "pos": "TE",
    "teamVerified": true,
-   "depth": 2,
+   "depth": 3,
    "bye": 10,
    "tier": 12,
    "injuryStatus": null,
@@ -20029,7 +20029,7 @@
    "depth": 5,
    "bye": 9,
    "tier": 13,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 353
@@ -20222,8 +20222,8 @@
    "name": "Carlos Washington Jr.",
    "team": "MIA",
    "pos": "RB",
-   "teamVerified": true,
-   "depth": 4,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -21640,12 +21640,45 @@
    }
   },
   {
+   "id": "theo wease|WR",
+   "name": "Theo Wease Jr.",
+   "team": "MIA",
+   "pos": "WR",
+   "teamVerified": false,
+   "depth": null,
+   "bye": 6,
+   "tier": 15,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {
+     "fantasypros": 472
+    },
+    "ppr": {
+     "fantasypros": 498
+    }
+   },
+   "consensus": {
+    "std": 472,
+    "ppr": 498
+   },
+   "adp": {
+    "std": 472,
+    "ppr": 498
+   },
+   "posRank": {
+    "std": 162,
+    "ppr": 164
+   },
+   "rankStdDev": 69.5,
+   "projections": null
+  },
+  {
    "id": "chimere dike|WR",
    "name": "Chimere Dike",
    "team": "TEN",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 5,
+   "depth": 6,
    "bye": 9,
    "tier": 11,
    "injuryStatus": "IR",
@@ -22667,8 +22700,8 @@
    "name": "Deven Thompkins",
    "team": "LV",
    "pos": "WR",
-   "teamVerified": true,
-   "depth": 6,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -22729,8 +22762,8 @@
    "name": "K.J. Osborn",
    "team": "TEN",
    "pos": "WR",
-   "teamVerified": true,
-   "depth": 6,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -23625,7 +23658,7 @@
     "ppr": {
      "fantasypros": 198,
      "espn": 228,
-     "sleeper": 2502,
+     "sleeper": 2501,
      "ffc": 183
     }
    },
@@ -23932,7 +23965,7 @@
    "team": "LAC",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 6,
+   "depth": 4,
    "bye": 7,
    "tier": 15,
    "injuryStatus": null,
@@ -24594,7 +24627,7 @@
    "team": "SEA",
    "pos": "TE",
    "teamVerified": true,
-   "depth": 2,
+   "depth": 3,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -24781,7 +24814,7 @@
    "team": "LAR",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 3,
+   "depth": 2,
    "bye": 11,
    "tier": 15,
    "injuryStatus": null,
@@ -25606,7 +25639,7 @@
     "ppr": {
      "fantasypros": 279,
      "espn": 199,
-     "sleeper": 2574
+     "sleeper": 2573
     }
    },
    "consensus": {
@@ -25863,12 +25896,12 @@
     "ppr": {
      "fantasypros": 246,
      "espn": 289,
-     "sleeper": 2554
+     "sleeper": 2553
     }
    },
    "consensus": {
     "std": 254,
-    "ppr": 1030
+    "ppr": 1029
    },
    "adp": {
     "std": 254,
@@ -26056,12 +26089,12 @@
     "ppr": {
      "fantasypros": 267,
      "espn": 338,
-     "sleeper": 2520
+     "sleeper": 2519
     }
    },
    "consensus": {
     "std": 255,
-    "ppr": 1042
+    "ppr": 1041
    },
    "adp": {
     "std": 255,
@@ -26122,7 +26155,7 @@
     "ppr": {
      "fantasypros": 261,
      "espn": 323,
-     "sleeper": 2552
+     "sleeper": 2551
     }
    },
    "consensus": {
@@ -26312,12 +26345,12 @@
     "ppr": {
      "fantasypros": 345,
      "espn": 336,
-     "sleeper": 2501
+     "sleeper": 2500
     }
    },
    "consensus": {
     "std": 347,
-    "ppr": 1061
+    "ppr": 1060
    },
    "adp": {
     "std": 347,
@@ -26362,6 +26395,72 @@
    }
   },
   {
+   "id": "jahan dotson|WR",
+   "name": "Jahan Dotson",
+   "team": "ATL",
+   "pos": "WR",
+   "teamVerified": true,
+   "depth": 2,
+   "bye": 11,
+   "tier": 13,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {
+     "fantasypros": 336
+    },
+    "ppr": {
+     "fantasypros": 332,
+     "espn": 331,
+     "sleeper": 2524
+    }
+   },
+   "consensus": {
+    "std": 336,
+    "ppr": 1062
+   },
+   "adp": {
+    "std": 336,
+    "ppr": 170
+   },
+   "posRank": {
+    "std": 119,
+    "ppr": 118
+   },
+   "rankStdDev": 39.33,
+   "projections": {
+    "passYd": null,
+    "passTd": null,
+    "passInt": null,
+    "passTwoPt": null,
+    "rushYd": 16,
+    "rushTd": null,
+    "rushTwoPt": null,
+    "rec": 26,
+    "recYd": 316,
+    "recTd": 2,
+    "recTwoPt": null,
+    "fumLost": null,
+    "fgm40_49": null,
+    "fgm50Plus": null,
+    "fgmiss40_49": null,
+    "fgmiss50Plus": null,
+    "xpm": null,
+    "xpmiss": null,
+    "sacks": null,
+    "interceptions": null,
+    "fumRec": null,
+    "defTd": null,
+    "defKrTd": null,
+    "defPrTd": null,
+    "stTd": null,
+    "blkKick": null,
+    "safety": null,
+    "ptsStd": 45.2,
+    "ptsPpr": 71.2,
+    "ptsHalfPpr": 58.2
+   }
+  },
+  {
    "id": "jalen tolbert|WR",
    "name": "Jalen Tolbert",
    "team": "MIA",
@@ -26378,7 +26477,7 @@
     "ppr": {
      "fantasypros": 330,
      "espn": 333,
-     "sleeper": 2526
+     "sleeper": 2525
     }
    },
    "consensus": {
@@ -26425,72 +26524,6 @@
     "ptsStd": 21.2,
     "ptsPpr": 34.2,
     "ptsHalfPpr": 27.7
-   }
-  },
-  {
-   "id": "jahan dotson|WR",
-   "name": "Jahan Dotson",
-   "team": "ATL",
-   "pos": "WR",
-   "teamVerified": true,
-   "depth": 2,
-   "bye": 11,
-   "tier": 13,
-   "injuryStatus": null,
-   "ranks": {
-    "std": {
-     "fantasypros": 336
-    },
-    "ppr": {
-     "fantasypros": 332,
-     "espn": 331,
-     "sleeper": 2525
-    }
-   },
-   "consensus": {
-    "std": 336,
-    "ppr": 1063
-   },
-   "adp": {
-    "std": 336,
-    "ppr": 170
-   },
-   "posRank": {
-    "std": 119,
-    "ppr": 118
-   },
-   "rankStdDev": 39.33,
-   "projections": {
-    "passYd": null,
-    "passTd": null,
-    "passInt": null,
-    "passTwoPt": null,
-    "rushYd": 16,
-    "rushTd": null,
-    "rushTwoPt": null,
-    "rec": 26,
-    "recYd": 316,
-    "recTd": 2,
-    "recTwoPt": null,
-    "fumLost": null,
-    "fgm40_49": null,
-    "fgm50Plus": null,
-    "fgmiss40_49": null,
-    "fgmiss50Plus": null,
-    "xpm": null,
-    "xpmiss": null,
-    "sacks": null,
-    "interceptions": null,
-    "fumRec": null,
-    "defTd": null,
-    "defKrTd": null,
-    "defPrTd": null,
-    "stTd": null,
-    "blkKick": null,
-    "safety": null,
-    "ptsStd": 45.2,
-    "ptsPpr": 71.2,
-    "ptsHalfPpr": 58.2
    }
   },
   {
@@ -26572,7 +26605,7 @@
     "ppr": {
      "fantasypros": 214,
      "espn": 388,
-     "sleeper": 2600
+     "sleeper": 2599
     }
    },
    "consensus": {
@@ -26638,12 +26671,12 @@
     "ppr": {
      "fantasypros": 241,
      "espn": 316,
-     "sleeper": 2658
+     "sleeper": 2657
     }
    },
    "consensus": {
     "std": 229,
-    "ppr": 1072
+    "ppr": 1071
    },
    "adp": {
     "std": 229,
@@ -26751,6 +26784,72 @@
    }
   },
   {
+   "id": "evan engram|TE",
+   "name": "Evan Engram",
+   "team": "DEN",
+   "pos": "TE",
+   "teamVerified": true,
+   "depth": 1,
+   "bye": 10,
+   "tier": 11,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {
+     "fantasypros": 251
+    },
+    "ppr": {
+     "fantasypros": 243,
+     "espn": 416,
+     "sleeper": 2576
+    }
+   },
+   "consensus": {
+    "std": 251,
+    "ppr": 1078
+   },
+   "adp": {
+    "std": 251,
+    "ppr": 170
+   },
+   "posRank": {
+    "std": 32,
+    "ppr": 29
+   },
+   "rankStdDev": 23.88,
+   "projections": {
+    "passYd": null,
+    "passTd": null,
+    "passInt": null,
+    "passTwoPt": null,
+    "rushYd": null,
+    "rushTd": null,
+    "rushTwoPt": null,
+    "rec": 31,
+    "recYd": 277,
+    "recTd": 2,
+    "recTwoPt": null,
+    "fumLost": null,
+    "fgm40_49": null,
+    "fgm50Plus": null,
+    "fgmiss40_49": null,
+    "fgmiss50Plus": null,
+    "xpm": null,
+    "xpmiss": null,
+    "sacks": null,
+    "interceptions": null,
+    "fumRec": null,
+    "defTd": null,
+    "defKrTd": null,
+    "defPrTd": null,
+    "stTd": null,
+    "blkKick": null,
+    "safety": null,
+    "ptsStd": 39.7,
+    "ptsPpr": 70.7,
+    "ptsHalfPpr": 55.2
+   }
+  },
+  {
    "id": "bronson kaufusi|TE",
    "name": "Bronson Kaufusi",
    "team": "GB",
@@ -26813,72 +26912,6 @@
    }
   },
   {
-   "id": "evan engram|TE",
-   "name": "Evan Engram",
-   "team": "DEN",
-   "pos": "TE",
-   "teamVerified": true,
-   "depth": 1,
-   "bye": 10,
-   "tier": 11,
-   "injuryStatus": null,
-   "ranks": {
-    "std": {
-     "fantasypros": 251
-    },
-    "ppr": {
-     "fantasypros": 243,
-     "espn": 416,
-     "sleeper": 2577
-    }
-   },
-   "consensus": {
-    "std": 251,
-    "ppr": 1079
-   },
-   "adp": {
-    "std": 251,
-    "ppr": 170
-   },
-   "posRank": {
-    "std": 32,
-    "ppr": 29
-   },
-   "rankStdDev": 23.88,
-   "projections": {
-    "passYd": null,
-    "passTd": null,
-    "passInt": null,
-    "passTwoPt": null,
-    "rushYd": null,
-    "rushTd": null,
-    "rushTwoPt": null,
-    "rec": 31,
-    "recYd": 277,
-    "recTd": 2,
-    "recTwoPt": null,
-    "fumLost": null,
-    "fgm40_49": null,
-    "fgm50Plus": null,
-    "fgmiss40_49": null,
-    "fgmiss50Plus": null,
-    "xpm": null,
-    "xpmiss": null,
-    "sacks": null,
-    "interceptions": null,
-    "fumRec": null,
-    "defTd": null,
-    "defKrTd": null,
-    "defPrTd": null,
-    "stTd": null,
-    "blkKick": null,
-    "safety": null,
-    "ptsStd": 39.7,
-    "ptsPpr": 70.7,
-    "ptsHalfPpr": 55.2
-   }
-  },
-  {
    "id": "deshaun watson|QB",
    "name": "Deshaun Watson",
    "team": "CLE",
@@ -26895,7 +26928,7 @@
     "ppr": {
      "fantasypros": 285,
      "espn": 391,
-     "sleeper": 2579
+     "sleeper": 2578
     }
    },
    "consensus": {
@@ -26961,7 +26994,7 @@
     "ppr": {
      "fantasypros": 340,
      "espn": 421,
-     "sleeper": 2503
+     "sleeper": 2502
     }
    },
    "consensus": {
@@ -27027,7 +27060,7 @@
     "ppr": {
      "fantasypros": 307,
      "espn": 355,
-     "sleeper": 2606
+     "sleeper": 2605
     }
    },
    "consensus": {
@@ -27093,12 +27126,12 @@
     "ppr": {
      "fantasypros": 255,
      "espn": 350,
-     "sleeper": 2667
+     "sleeper": 2666
     }
    },
    "consensus": {
     "std": 247,
-    "ppr": 1091
+    "ppr": 1090
    },
    "adp": {
     "std": 247,
@@ -27148,7 +27181,7 @@
    "team": "JAC",
    "pos": "RB",
    "teamVerified": true,
-   "depth": 5,
+   "depth": 4,
    "bye": 7,
    "tier": 12,
    "injuryStatus": null,
@@ -27159,7 +27192,7 @@
     "ppr": {
      "fantasypros": 278,
      "espn": 349,
-     "sleeper": 2646
+     "sleeper": 2645
     }
    },
    "consensus": {
@@ -27225,7 +27258,7 @@
     "ppr": {
      "fantasypros": 320,
      "espn": 450,
-     "sleeper": 2504
+     "sleeper": 2503
     }
    },
    "consensus": {
@@ -27291,7 +27324,7 @@
     "ppr": {
      "fantasypros": 273,
      "espn": 330,
-     "sleeper": 2676
+     "sleeper": 2675
     }
    },
    "consensus": {
@@ -27357,7 +27390,7 @@
     "ppr": {
      "fantasypros": 299,
      "espn": 419,
-     "sleeper": 2565
+     "sleeper": 2564
     }
    },
    "consensus": {
@@ -27469,6 +27502,72 @@
    }
   },
   {
+   "id": "chris brooks|RB",
+   "name": "Chris Brooks",
+   "team": "GB",
+   "pos": "RB",
+   "teamVerified": true,
+   "depth": 2,
+   "bye": 11,
+   "tier": 12,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {
+     "fantasypros": 266
+    },
+    "ppr": {
+     "fantasypros": 270,
+     "espn": 324,
+     "sleeper": 2692
+    }
+   },
+   "consensus": {
+    "std": 266,
+    "ppr": 1095
+   },
+   "adp": {
+    "std": 266,
+    "ppr": 170
+   },
+   "posRank": {
+    "std": 77,
+    "ppr": 76
+   },
+   "rankStdDev": 29.38,
+   "projections": {
+    "passYd": null,
+    "passTd": null,
+    "passInt": null,
+    "passTwoPt": null,
+    "rushYd": 203,
+    "rushTd": 2,
+    "rushTwoPt": null,
+    "rec": 14,
+    "recYd": 100,
+    "recTd": null,
+    "recTwoPt": null,
+    "fumLost": null,
+    "fgm40_49": null,
+    "fgm50Plus": null,
+    "fgmiss40_49": null,
+    "fgmiss50Plus": null,
+    "xpm": null,
+    "xpmiss": null,
+    "sacks": null,
+    "interceptions": null,
+    "fumRec": null,
+    "defTd": null,
+    "defKrTd": null,
+    "defPrTd": null,
+    "stTd": null,
+    "blkKick": null,
+    "safety": null,
+    "ptsStd": 42.3,
+    "ptsPpr": 56.3,
+    "ptsHalfPpr": 49.3
+   }
+  },
+  {
    "id": "isaiah davis|RB",
    "name": "Isaiah Davis",
    "team": "NYJ",
@@ -27485,7 +27584,7 @@
     "ppr": {
      "fantasypros": 253,
      "espn": 347,
-     "sleeper": 2688
+     "sleeper": 2687
     }
    },
    "consensus": {
@@ -27535,72 +27634,6 @@
    }
   },
   {
-   "id": "chris brooks|RB",
-   "name": "Chris Brooks",
-   "team": "GB",
-   "pos": "RB",
-   "teamVerified": true,
-   "depth": 3,
-   "bye": 11,
-   "tier": 12,
-   "injuryStatus": null,
-   "ranks": {
-    "std": {
-     "fantasypros": 266
-    },
-    "ppr": {
-     "fantasypros": 270,
-     "espn": 324,
-     "sleeper": 2693
-    }
-   },
-   "consensus": {
-    "std": 266,
-    "ppr": 1096
-   },
-   "adp": {
-    "std": 266,
-    "ppr": 170
-   },
-   "posRank": {
-    "std": 77,
-    "ppr": 76
-   },
-   "rankStdDev": 29.38,
-   "projections": {
-    "passYd": null,
-    "passTd": null,
-    "passInt": null,
-    "passTwoPt": null,
-    "rushYd": 203,
-    "rushTd": 2,
-    "rushTwoPt": null,
-    "rec": 14,
-    "recYd": 100,
-    "recTd": null,
-    "recTwoPt": null,
-    "fumLost": null,
-    "fgm40_49": null,
-    "fgm50Plus": null,
-    "fgmiss40_49": null,
-    "fgmiss50Plus": null,
-    "xpm": null,
-    "xpmiss": null,
-    "sacks": null,
-    "interceptions": null,
-    "fumRec": null,
-    "defTd": null,
-    "defKrTd": null,
-    "defPrTd": null,
-    "stTd": null,
-    "blkKick": null,
-    "safety": null,
-    "ptsStd": 42.3,
-    "ptsPpr": 56.3,
-    "ptsHalfPpr": 49.3
-   }
-  },
-  {
    "id": "mack hollins|WR",
    "name": "Mack Hollins",
    "team": "NE",
@@ -27617,12 +27650,12 @@
     "ppr": {
      "fantasypros": 295,
      "espn": 422,
-     "sleeper": 2573
+     "sleeper": 2572
     }
    },
    "consensus": {
     "std": 297,
-    "ppr": 1097
+    "ppr": 1096
    },
    "adp": {
     "std": 297,
@@ -27745,7 +27778,7 @@
     "ppr": {
      "fantasypros": 272,
      "espn": 356,
-     "sleeper": 2666
+     "sleeper": 2665
     }
    },
    "consensus": {
@@ -27811,7 +27844,7 @@
     "ppr": {
      "fantasypros": 393,
      "espn": 394,
-     "sleeper": 2508
+     "sleeper": 2507
     }
    },
    "consensus": {
@@ -28002,7 +28035,7 @@
     "ppr": {
      "fantasypros": 265,
      "espn": 404,
-     "sleeper": 2664
+     "sleeper": 2663
     }
    },
    "consensus": {
@@ -28130,12 +28163,12 @@
     "ppr": {
      "fantasypros": 343,
      "espn": 470,
-     "sleeper": 2528
+     "sleeper": 2527
     }
    },
    "consensus": {
     "std": 341,
-    "ppr": 1114
+    "ppr": 1113
    },
    "adp": {
     "std": 341,
@@ -28188,7 +28221,7 @@
    "depth": 2,
    "bye": 8,
    "tier": 13,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 350
@@ -28196,12 +28229,12 @@
     "ppr": {
      "fantasypros": 347,
      "espn": 458,
-     "sleeper": 2539
+     "sleeper": 2538
     }
    },
    "consensus": {
     "std": 350,
-    "ppr": 1115
+    "ppr": 1114
    },
    "adp": {
     "std": 350,
@@ -28262,7 +28295,7 @@
     "ppr": {
      "fantasypros": 358,
      "espn": 454,
-     "sleeper": 2534
+     "sleeper": 2533
     }
    },
    "consensus": {
@@ -28312,6 +28345,72 @@
    }
   },
   {
+   "id": "emari demercado|RB",
+   "name": "Emari Demercado",
+   "team": "HOU",
+   "pos": "RB",
+   "teamVerified": true,
+   "depth": 2,
+   "bye": 5,
+   "tier": 12,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {
+     "fantasypros": 285
+    },
+    "ppr": {
+     "fantasypros": 293,
+     "espn": 360,
+     "sleeper": 2696
+    }
+   },
+   "consensus": {
+    "std": 285,
+    "ppr": 1116
+   },
+   "adp": {
+    "std": 285,
+    "ppr": 170
+   },
+   "posRank": {
+    "std": 84,
+    "ppr": 85
+   },
+   "rankStdDev": 39.39,
+   "projections": {
+    "passYd": null,
+    "passTd": null,
+    "passInt": null,
+    "passTwoPt": null,
+    "rushYd": 171,
+    "rushTd": 1,
+    "rushTwoPt": null,
+    "rec": 17,
+    "recYd": 119,
+    "recTd": 1,
+    "recTwoPt": null,
+    "fumLost": null,
+    "fgm40_49": null,
+    "fgm50Plus": null,
+    "fgmiss40_49": null,
+    "fgmiss50Plus": null,
+    "xpm": null,
+    "xpmiss": null,
+    "sacks": null,
+    "interceptions": null,
+    "fumRec": null,
+    "defTd": null,
+    "defKrTd": null,
+    "defPrTd": null,
+    "stTd": null,
+    "blkKick": null,
+    "safety": null,
+    "ptsStd": 41,
+    "ptsPpr": 58,
+    "ptsHalfPpr": 49.5
+   }
+  },
+  {
    "id": "anthony richardson|QB",
    "name": "Anthony Richardson Sr.",
    "team": "IND",
@@ -28328,7 +28427,7 @@
     "ppr": {
      "fantasypros": 362,
      "espn": 480,
-     "sleeper": 2506
+     "sleeper": 2505
     }
    },
    "consensus": {
@@ -28378,72 +28477,6 @@
    }
   },
   {
-   "id": "emari demercado|RB",
-   "name": "Emari Demercado",
-   "team": "HOU",
-   "pos": "RB",
-   "teamVerified": true,
-   "depth": 2,
-   "bye": 5,
-   "tier": 12,
-   "injuryStatus": null,
-   "ranks": {
-    "std": {
-     "fantasypros": 285
-    },
-    "ppr": {
-     "fantasypros": 293,
-     "espn": 360,
-     "sleeper": 2697
-    }
-   },
-   "consensus": {
-    "std": 285,
-    "ppr": 1117
-   },
-   "adp": {
-    "std": 285,
-    "ppr": 170
-   },
-   "posRank": {
-    "std": 84,
-    "ppr": 85
-   },
-   "rankStdDev": 39.39,
-   "projections": {
-    "passYd": null,
-    "passTd": null,
-    "passInt": null,
-    "passTwoPt": null,
-    "rushYd": 171,
-    "rushTd": 1,
-    "rushTwoPt": null,
-    "rec": 17,
-    "recYd": 119,
-    "recTd": 1,
-    "recTwoPt": null,
-    "fumLost": null,
-    "fgm40_49": null,
-    "fgm50Plus": null,
-    "fgmiss40_49": null,
-    "fgmiss50Plus": null,
-    "xpm": null,
-    "xpmiss": null,
-    "sacks": null,
-    "interceptions": null,
-    "fumRec": null,
-    "defTd": null,
-    "defKrTd": null,
-    "defPrTd": null,
-    "stTd": null,
-    "blkKick": null,
-    "safety": null,
-    "ptsStd": 41,
-    "ptsPpr": 58,
-    "ptsHalfPpr": 49.5
-   }
-  },
-  {
    "id": "tahj brooks|RB",
    "name": "Tahj Brooks",
    "team": "CIN",
@@ -28460,12 +28493,12 @@
     "ppr": {
      "fantasypros": 309,
      "espn": 400,
-     "sleeper": 2647
+     "sleeper": 2646
     }
    },
    "consensus": {
     "std": 314,
-    "ppr": 1119
+    "ppr": 1118
    },
    "adp": {
     "std": 314,
@@ -28526,12 +28559,12 @@
     "ppr": {
      "fantasypros": 346,
      "espn": 467,
-     "sleeper": 2546
+     "sleeper": 2545
     }
    },
    "consensus": {
     "std": 342,
-    "ppr": 1120
+    "ppr": 1119
    },
    "adp": {
     "std": 342,
@@ -28592,7 +28625,7 @@
     "ppr": {
      "fantasypros": 321,
      "espn": 357,
-     "sleeper": 2685
+     "sleeper": 2684
     }
    },
    "consensus": {
@@ -28658,12 +28691,12 @@
     "ppr": {
      "fantasypros": 302,
      "espn": 441,
-     "sleeper": 2628
+     "sleeper": 2627
     }
    },
    "consensus": {
     "std": 296,
-    "ppr": 1124
+    "ppr": 1123
    },
    "adp": {
     "std": 296,
@@ -28724,7 +28757,7 @@
     "ppr": {
      "fantasypros": 353,
      "espn": 462,
-     "sleeper": 2558
+     "sleeper": 2557
     }
    },
    "consensus": {
@@ -28790,7 +28823,7 @@
     "ppr": {
      "fantasypros": 411,
      "espn": 374,
-     "sleeper": 2588
+     "sleeper": 2587
     }
    },
    "consensus": {
@@ -28856,7 +28889,7 @@
     "ppr": {
      "fantasypros": 380,
      "espn": 384,
-     "sleeper": 2618
+     "sleeper": 2617
     }
    },
    "consensus": {
@@ -28922,7 +28955,7 @@
     "ppr": {
      "fantasypros": 288,
      "espn": 432,
-     "sleeper": 2671
+     "sleeper": 2670
     }
    },
    "consensus": {
@@ -28988,7 +29021,7 @@
     "ppr": {
      "fantasypros": 335,
      "espn": 472,
-     "sleeper": 2583
+     "sleeper": 2582
     }
    },
    "consensus": {
@@ -29119,7 +29152,7 @@
     "ppr": {
      "fantasypros": 364,
      "espn": 332,
-     "sleeper": 2704
+     "sleeper": 2703
     }
    },
    "consensus": {
@@ -29174,7 +29207,7 @@
    "team": "CIN",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 3,
+   "depth": 4,
    "bye": 6,
    "tier": 13,
    "injuryStatus": null,
@@ -29185,12 +29218,12 @@
     "ppr": {
      "fantasypros": 318,
      "espn": 383,
-     "sleeper": 2703
+     "sleeper": 2702
     }
    },
    "consensus": {
     "std": 317,
-    "ppr": 1135
+    "ppr": 1134
    },
    "adp": {
     "std": 317,
@@ -29251,12 +29284,12 @@
     "ppr": {
      "fantasypros": 390,
      "espn": 518,
-     "sleeper": 2499
+     "sleeper": 2498
     }
    },
    "consensus": {
     "std": 391,
-    "ppr": 1136
+    "ppr": 1135
    },
    "adp": {
     "std": 391,
@@ -29566,7 +29599,7 @@
     "ppr": {
      "fantasypros": 361,
      "espn": 452,
-     "sleeper": 2632
+     "sleeper": 2631
     }
    },
    "consensus": {
@@ -29632,12 +29665,12 @@
     "ppr": {
      "fantasypros": 334,
      "espn": 463,
-     "sleeper": 2652
+     "sleeper": 2651
     }
    },
    "consensus": {
     "std": 332,
-    "ppr": 1150
+    "ppr": 1149
    },
    "adp": {
     "std": 332,
@@ -29698,12 +29731,12 @@
     "ppr": {
      "fantasypros": 375,
      "espn": 476,
-     "sleeper": 2607
+     "sleeper": 2606
     }
    },
    "consensus": {
     "std": 368,
-    "ppr": 1153
+    "ppr": 1152
    },
    "adp": {
     "std": 368,
@@ -29745,6 +29778,72 @@
     "ptsStd": 19,
     "ptsPpr": 33,
     "ptsHalfPpr": 26
+   }
+  },
+  {
+   "id": "daniel carlson|K",
+   "name": "Daniel Carlson",
+   "team": "MIA",
+   "pos": "K",
+   "teamVerified": true,
+   "depth": null,
+   "bye": 13,
+   "tier": 14,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {
+     "fantasypros": 409
+    },
+    "ppr": {
+     "fantasypros": 410,
+     "espn": 490,
+     "sleeper": 2563
+    }
+   },
+   "consensus": {
+    "std": 409,
+    "ppr": 1154
+   },
+   "adp": {
+    "std": 409,
+    "ppr": 170
+   },
+   "posRank": {
+    "std": 30,
+    "ppr": 29
+   },
+   "rankStdDev": 79.92,
+   "projections": {
+    "passYd": null,
+    "passTd": null,
+    "passInt": null,
+    "passTwoPt": null,
+    "rushYd": null,
+    "rushTd": null,
+    "rushTwoPt": null,
+    "rec": null,
+    "recYd": null,
+    "recTd": null,
+    "recTwoPt": null,
+    "fumLost": null,
+    "fgm40_49": 9,
+    "fgm50Plus": 6,
+    "fgmiss40_49": 2,
+    "fgmiss50Plus": 3,
+    "xpm": 39,
+    "xpmiss": 1,
+    "sacks": null,
+    "interceptions": null,
+    "fumRec": null,
+    "defTd": null,
+    "defKrTd": null,
+    "defPrTd": null,
+    "stTd": null,
+    "blkKick": null,
+    "safety": null,
+    "ptsStd": 104,
+    "ptsPpr": 104,
+    "ptsHalfPpr": 104
    }
   },
   {
@@ -29810,72 +29909,6 @@
    }
   },
   {
-   "id": "daniel carlson|K",
-   "name": "Daniel Carlson",
-   "team": "MIA",
-   "pos": "K",
-   "teamVerified": true,
-   "depth": null,
-   "bye": 13,
-   "tier": 14,
-   "injuryStatus": null,
-   "ranks": {
-    "std": {
-     "fantasypros": 409
-    },
-    "ppr": {
-     "fantasypros": 410,
-     "espn": 490,
-     "sleeper": 2564
-    }
-   },
-   "consensus": {
-    "std": 409,
-    "ppr": 1155
-   },
-   "adp": {
-    "std": 409,
-    "ppr": 170
-   },
-   "posRank": {
-    "std": 30,
-    "ppr": 29
-   },
-   "rankStdDev": 79.92,
-   "projections": {
-    "passYd": null,
-    "passTd": null,
-    "passInt": null,
-    "passTwoPt": null,
-    "rushYd": null,
-    "rushTd": null,
-    "rushTwoPt": null,
-    "rec": null,
-    "recYd": null,
-    "recTd": null,
-    "recTwoPt": null,
-    "fumLost": null,
-    "fgm40_49": 9,
-    "fgm50Plus": 6,
-    "fgmiss40_49": 2,
-    "fgmiss50Plus": 3,
-    "xpm": 39,
-    "xpmiss": 1,
-    "sacks": null,
-    "interceptions": null,
-    "fumRec": null,
-    "defTd": null,
-    "defKrTd": null,
-    "defPrTd": null,
-    "stTd": null,
-    "blkKick": null,
-    "safety": null,
-    "ptsStd": 104,
-    "ptsPpr": 104,
-    "ptsHalfPpr": 104
-   }
-  },
-  {
    "id": "joe flacco|QB",
    "name": "Joe Flacco",
    "team": "CIN",
@@ -29892,7 +29925,7 @@
     "ppr": {
      "fantasypros": 413,
      "espn": 457,
-     "sleeper": 2595
+     "sleeper": 2594
     }
    },
    "consensus": {
@@ -29942,6 +29975,68 @@
    }
   },
   {
+   "id": "rivaldo fairweather|TE",
+   "name": "Rivaldo Fairweather",
+   "team": "CHI",
+   "pos": "TE",
+   "teamVerified": false,
+   "depth": null,
+   "bye": null,
+   "tier": null,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {},
+    "ppr": {
+     "sleeper": 1156
+    }
+   },
+   "consensus": {
+    "std": null,
+    "ppr": 1156
+   },
+   "adp": {
+    "std": null,
+    "ppr": 548.9
+   },
+   "posRank": {
+    "std": null,
+    "ppr": null
+   },
+   "rankStdDev": null,
+   "projections": {
+    "passYd": null,
+    "passTd": null,
+    "passInt": null,
+    "passTwoPt": null,
+    "rushYd": null,
+    "rushTd": null,
+    "rushTwoPt": null,
+    "rec": null,
+    "recYd": null,
+    "recTd": null,
+    "recTwoPt": null,
+    "fumLost": null,
+    "fgm40_49": null,
+    "fgm50Plus": null,
+    "fgmiss40_49": null,
+    "fgmiss50Plus": null,
+    "xpm": null,
+    "xpmiss": null,
+    "sacks": null,
+    "interceptions": null,
+    "fumRec": null,
+    "defTd": null,
+    "defKrTd": null,
+    "defPrTd": null,
+    "stTd": null,
+    "blkKick": null,
+    "safety": null,
+    "ptsStd": null,
+    "ptsPpr": null,
+    "ptsHalfPpr": null
+   }
+  },
+  {
    "id": "jam miller|RB",
    "name": "Jam Miller",
    "team": "ATL",
@@ -29958,7 +30053,7 @@
     "ppr": {
      "fantasypros": 404,
      "espn": 459,
-     "sleeper": 2611
+     "sleeper": 2610
     }
    },
    "consensus": {
@@ -30024,7 +30119,7 @@
     "ppr": {
      "fantasypros": 450,
      "espn": 475,
-     "sleeper": 2553
+     "sleeper": 2552
     }
    },
    "consensus": {
@@ -30090,7 +30185,7 @@
     "ppr": {
      "fantasypros": 406,
      "espn": 484,
-     "sleeper": 2590
+     "sleeper": 2589
     }
    },
    "consensus": {
@@ -30221,7 +30316,7 @@
     "ppr": {
      "fantasypros": 417,
      "espn": 478,
-     "sleeper": 2591
+     "sleeper": 2590
     }
    },
    "consensus": {
@@ -30318,7 +30413,7 @@
     "ppr": {
      "fantasypros": 341,
      "espn": 469,
-     "sleeper": 2680
+     "sleeper": 2679
     }
    },
    "consensus": {
@@ -30384,7 +30479,7 @@
     "ppr": {
      "fantasypros": 421,
      "espn": 407,
-     "sleeper": 2670
+     "sleeper": 2669
     }
    },
    "consensus": {
@@ -30501,10 +30596,10 @@
    "team": "CHI",
    "pos": "TE",
    "teamVerified": true,
-   "depth": 3,
+   "depth": 6,
    "bye": null,
    "tier": null,
-   "injuryStatus": "Doubtful",
+   "injuryStatus": "Out",
    "ranks": {
     "std": {},
     "ppr": {
@@ -30636,7 +30731,7 @@
     "ppr": {
      "fantasypros": 422,
      "espn": 402,
-     "sleeper": 2689
+     "sleeper": 2688
     }
    },
    "consensus": {
@@ -30952,7 +31047,7 @@
     "ppr": {
      "fantasypros": 438,
      "espn": 434,
-     "sleeper": 2686
+     "sleeper": 2685
     }
    },
    "consensus": {
@@ -31204,12 +31299,12 @@
     "ppr": {
      "fantasypros": 389,
      "espn": 509,
-     "sleeper": 2698
+     "sleeper": 2697
     }
    },
    "consensus": {
     "std": 388,
-    "ppr": 1199
+    "ppr": 1198
    },
    "adp": {
     "std": 388,
@@ -31611,7 +31706,7 @@
     "ppr": {
      "fantasypros": 475,
      "espn": 1026,
-     "sleeper": 2202
+     "sleeper": 2201
     }
    },
    "consensus": {
@@ -32040,7 +32135,7 @@
    "team": "SEA",
    "pos": "TE",
    "teamVerified": true,
-   "depth": 3,
+   "depth": 2,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -32544,7 +32639,7 @@
    "team": "PHI",
    "pos": "TE",
    "teamVerified": true,
-   "depth": 3,
+   "depth": 4,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -32744,12 +32839,12 @@
     "ppr": {
      "fantasypros": 344,
      "espn": 982,
-     "sleeper": 2531
+     "sleeper": 2530
     }
    },
    "consensus": {
     "std": 343,
-    "ppr": 1286
+    "ppr": 1285
    },
    "adp": {
     "std": 343,
@@ -32937,7 +33032,7 @@
     "ppr": {
      "fantasypros": 348,
      "espn": 1000,
-     "sleeper": 2523
+     "sleeper": 2522
     }
    },
    "consensus": {
@@ -33002,7 +33097,7 @@
     },
     "ppr": {
      "fantasypros": 415,
-     "sleeper": 2175
+     "sleeper": 2174
     }
    },
    "consensus": {
@@ -33068,7 +33163,7 @@
     "ppr": {
      "fantasypros": 351,
      "espn": 983,
-     "sleeper": 2569
+     "sleeper": 2568
     }
    },
    "consensus": {
@@ -33199,7 +33294,7 @@
     },
     "ppr": {
      "fantasypros": 349,
-     "sleeper": 2257
+     "sleeper": 2256
     }
    },
    "consensus": {
@@ -33315,8 +33410,8 @@
    "name": "Dominic Lovett",
    "team": "DET",
    "pos": "WR",
-   "teamVerified": true,
-   "depth": 8,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -33435,6 +33530,72 @@
    }
   },
   {
+   "id": "tommy tremble|TE",
+   "name": "Tommy Tremble",
+   "team": "CAR",
+   "pos": "TE",
+   "teamVerified": true,
+   "depth": 1,
+   "bye": 5,
+   "tier": 14,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {
+     "fantasypros": 404
+    },
+    "ppr": {
+     "fantasypros": 397,
+     "espn": 1005,
+     "sleeper": 2529
+    }
+   },
+   "consensus": {
+    "std": 404,
+    "ppr": 1310
+   },
+   "adp": {
+    "std": 404,
+    "ppr": 170
+   },
+   "posRank": {
+    "std": 55,
+    "ppr": 55
+   },
+   "rankStdDev": 24.95,
+   "projections": {
+    "passYd": null,
+    "passTd": null,
+    "passInt": null,
+    "passTwoPt": null,
+    "rushYd": null,
+    "rushTd": null,
+    "rushTwoPt": null,
+    "rec": 13,
+    "recYd": 128,
+    "recTd": 1,
+    "recTwoPt": null,
+    "fumLost": null,
+    "fgm40_49": null,
+    "fgm50Plus": null,
+    "fgmiss40_49": null,
+    "fgmiss50Plus": null,
+    "xpm": null,
+    "xpmiss": null,
+    "sacks": null,
+    "interceptions": null,
+    "fumRec": null,
+    "defTd": null,
+    "defKrTd": null,
+    "defPrTd": null,
+    "stTd": null,
+    "blkKick": null,
+    "safety": null,
+    "ptsStd": 18.8,
+    "ptsPpr": 31.8,
+    "ptsHalfPpr": 25.3
+   }
+  },
+  {
    "id": "matt lacosse|TE",
    "name": "Matt LaCosse",
    "team": "NE",
@@ -33497,49 +33658,49 @@
    }
   },
   {
-   "id": "tommy tremble|TE",
-   "name": "Tommy Tremble",
-   "team": "CAR",
-   "pos": "TE",
+   "id": "dyami brown|WR",
+   "name": "Dyami Brown",
+   "team": "WAS",
+   "pos": "WR",
    "teamVerified": true,
-   "depth": 1,
-   "bye": 5,
+   "depth": 6,
+   "bye": 7,
    "tier": 14,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
-     "fantasypros": 404
+     "fantasypros": 408
     },
     "ppr": {
-     "fantasypros": 397,
-     "espn": 1005,
-     "sleeper": 2530
+     "fantasypros": 409,
+     "espn": 991,
+     "sleeper": 2534
     }
    },
    "consensus": {
-    "std": 404,
+    "std": 408,
     "ppr": 1311
    },
    "adp": {
-    "std": 404,
+    "std": 408,
     "ppr": 170
    },
    "posRank": {
-    "std": 55,
-    "ppr": 55
+    "std": 141,
+    "ppr": 142
    },
-   "rankStdDev": 24.95,
+   "rankStdDev": 46.74,
    "projections": {
     "passYd": null,
     "passTd": null,
     "passInt": null,
     "passTwoPt": null,
-    "rushYd": null,
+    "rushYd": 6,
     "rushTd": null,
     "rushTwoPt": null,
-    "rec": 13,
-    "recYd": 128,
-    "recTd": 1,
+    "rec": 2,
+    "recYd": 23,
+    "recTd": null,
     "recTwoPt": null,
     "fumLost": null,
     "fgm40_49": null,
@@ -33557,9 +33718,9 @@
     "stTd": null,
     "blkKick": null,
     "safety": null,
-    "ptsStd": 18.8,
-    "ptsPpr": 31.8,
-    "ptsHalfPpr": 25.3
+    "ptsStd": 2.9,
+    "ptsPpr": 4.9,
+    "ptsHalfPpr": 3.9
    }
   },
   {
@@ -33579,7 +33740,7 @@
     "ppr": {
      "fantasypros": 338,
      "espn": 1051,
-     "sleeper": 2548
+     "sleeper": 2547
     }
    },
    "consensus": {
@@ -33626,72 +33787,6 @@
     "ptsStd": 45.8,
     "ptsPpr": 75.8,
     "ptsHalfPpr": 60.8
-   }
-  },
-  {
-   "id": "dyami brown|WR",
-   "name": "Dyami Brown",
-   "team": "WAS",
-   "pos": "WR",
-   "teamVerified": true,
-   "depth": 4,
-   "bye": 7,
-   "tier": 14,
-   "injuryStatus": "Out",
-   "ranks": {
-    "std": {
-     "fantasypros": 408
-    },
-    "ppr": {
-     "fantasypros": 409,
-     "espn": 991,
-     "sleeper": 2535
-    }
-   },
-   "consensus": {
-    "std": 408,
-    "ppr": 1312
-   },
-   "adp": {
-    "std": 408,
-    "ppr": 170
-   },
-   "posRank": {
-    "std": 141,
-    "ppr": 142
-   },
-   "rankStdDev": 46.74,
-   "projections": {
-    "passYd": null,
-    "passTd": null,
-    "passInt": null,
-    "passTwoPt": null,
-    "rushYd": 6,
-    "rushTd": null,
-    "rushTwoPt": null,
-    "rec": 2,
-    "recYd": 23,
-    "recTd": null,
-    "recTwoPt": null,
-    "fumLost": null,
-    "fgm40_49": null,
-    "fgm50Plus": null,
-    "fgmiss40_49": null,
-    "fgmiss50Plus": null,
-    "xpm": null,
-    "xpmiss": null,
-    "sacks": null,
-    "interceptions": null,
-    "fumRec": null,
-    "defTd": null,
-    "defKrTd": null,
-    "defPrTd": null,
-    "stTd": null,
-    "blkKick": null,
-    "safety": null,
-    "ptsStd": 2.9,
-    "ptsPpr": 4.9,
-    "ptsHalfPpr": 3.9
    }
   },
   {
@@ -33902,7 +33997,7 @@
     "ppr": {
      "fantasypros": 383,
      "espn": 984,
-     "sleeper": 2581
+     "sleeper": 2580
     }
    },
    "consensus": {
@@ -33968,7 +34063,7 @@
     "ppr": {
      "fantasypros": 374,
      "espn": 1022,
-     "sleeper": 2559
+     "sleeper": 2558
     }
    },
    "consensus": {
@@ -34096,7 +34191,7 @@
     "ppr": {
      "fantasypros": 504,
      "espn": 1139,
-     "sleeper": 2314
+     "sleeper": 2313
     }
    },
    "consensus": {
@@ -34143,6 +34238,72 @@
     "ptsStd": 16.3,
     "ptsPpr": 27.3,
     "ptsHalfPpr": 21.8
+   }
+  },
+  {
+   "id": "john bates|TE",
+   "name": "John Bates",
+   "team": "WAS",
+   "pos": "TE",
+   "teamVerified": true,
+   "depth": 3,
+   "bye": 7,
+   "tier": 14,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {
+     "fantasypros": 395
+    },
+    "ppr": {
+     "fantasypros": 387,
+     "espn": 1046,
+     "sleeper": 2528
+    }
+   },
+   "consensus": {
+    "std": 395,
+    "ppr": 1320
+   },
+   "adp": {
+    "std": 395,
+    "ppr": 170
+   },
+   "posRank": {
+    "std": 53,
+    "ppr": 53
+   },
+   "rankStdDev": 43.01,
+   "projections": {
+    "passYd": null,
+    "passTd": null,
+    "passInt": null,
+    "passTwoPt": null,
+    "rushYd": null,
+    "rushTd": null,
+    "rushTwoPt": null,
+    "rec": 13,
+    "recYd": 128,
+    "recTd": 1,
+    "recTwoPt": null,
+    "fumLost": null,
+    "fgm40_49": null,
+    "fgm50Plus": null,
+    "fgmiss40_49": null,
+    "fgmiss50Plus": null,
+    "xpm": null,
+    "xpmiss": null,
+    "sacks": null,
+    "interceptions": null,
+    "fumRec": null,
+    "defTd": null,
+    "defKrTd": null,
+    "defPrTd": null,
+    "stTd": null,
+    "blkKick": null,
+    "safety": null,
+    "ptsStd": 18.8,
+    "ptsPpr": 31.8,
+    "ptsHalfPpr": 25.3
    }
   },
   {
@@ -34225,7 +34386,7 @@
     "ppr": {
      "fantasypros": 304,
      "espn": 1048,
-     "sleeper": 2612
+     "sleeper": 2611
     }
    },
    "consensus": {
@@ -34275,78 +34436,12 @@
    }
   },
   {
-   "id": "john bates|TE",
-   "name": "John Bates",
-   "team": "WAS",
-   "pos": "TE",
-   "teamVerified": true,
-   "depth": 3,
-   "bye": 7,
-   "tier": 14,
-   "injuryStatus": null,
-   "ranks": {
-    "std": {
-     "fantasypros": 395
-    },
-    "ppr": {
-     "fantasypros": 387,
-     "espn": 1046,
-     "sleeper": 2529
-    }
-   },
-   "consensus": {
-    "std": 395,
-    "ppr": 1321
-   },
-   "adp": {
-    "std": 395,
-    "ppr": 170
-   },
-   "posRank": {
-    "std": 53,
-    "ppr": 53
-   },
-   "rankStdDev": 43.01,
-   "projections": {
-    "passYd": null,
-    "passTd": null,
-    "passInt": null,
-    "passTwoPt": null,
-    "rushYd": null,
-    "rushTd": null,
-    "rushTwoPt": null,
-    "rec": 13,
-    "recYd": 128,
-    "recTd": 1,
-    "recTwoPt": null,
-    "fumLost": null,
-    "fgm40_49": null,
-    "fgm50Plus": null,
-    "fgmiss40_49": null,
-    "fgmiss50Plus": null,
-    "xpm": null,
-    "xpmiss": null,
-    "sacks": null,
-    "interceptions": null,
-    "fumRec": null,
-    "defTd": null,
-    "defKrTd": null,
-    "defPrTd": null,
-    "stTd": null,
-    "blkKick": null,
-    "safety": null,
-    "ptsStd": 18.8,
-    "ptsPpr": 31.8,
-    "ptsHalfPpr": 25.3
-   }
-  },
-  {
    "id": "tutu atwell|WR",
    "name": "Tutu Atwell",
    "team": "LAR",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 4,
+   "depth": 3,
    "bye": 6,
    "tier": 14,
    "injuryStatus": null,
@@ -34357,7 +34452,7 @@
     "ppr": {
      "fantasypros": 376,
      "espn": 1059,
-     "sleeper": 2537
+     "sleeper": 2536
     }
    },
    "consensus": {
@@ -34412,7 +34507,7 @@
    "team": "NO",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 8,
+   "depth": 7,
    "bye": 8,
    "tier": 14,
    "injuryStatus": "Out",
@@ -34423,12 +34518,12 @@
     "ppr": {
      "fantasypros": 363,
      "espn": 1012,
-     "sleeper": 2608
+     "sleeper": 2607
     }
    },
    "consensus": {
     "std": 367,
-    "ppr": 1328
+    "ppr": 1327
    },
    "adp": {
     "std": 367,
@@ -34489,12 +34584,12 @@
     "ppr": {
      "fantasypros": 442,
      "espn": 1032,
-     "sleeper": 2524
+     "sleeper": 2523
     }
    },
    "consensus": {
     "std": 433,
-    "ppr": 1333
+    "ppr": 1332
    },
    "adp": {
     "std": 433,
@@ -34536,6 +34631,72 @@
     "ptsStd": 22.4,
     "ptsPpr": 38.4,
     "ptsHalfPpr": 30.4
+   }
+  },
+  {
+   "id": "isaiah bond|WR",
+   "name": "Isaiah Bond",
+   "team": "CLE",
+   "pos": "WR",
+   "teamVerified": true,
+   "depth": 8,
+   "bye": 11,
+   "tier": 12,
+   "injuryStatus": "Out",
+   "ranks": {
+    "std": {
+     "fantasypros": 306
+    },
+    "ppr": {
+     "fantasypros": 306,
+     "espn": 1039,
+     "sleeper": 2655
+    }
+   },
+   "consensus": {
+    "std": 306,
+    "ppr": 1333
+   },
+   "adp": {
+    "std": 306,
+    "ppr": 170
+   },
+   "posRank": {
+    "std": 107,
+    "ppr": 108
+   },
+   "rankStdDev": 28.45,
+   "projections": {
+    "passYd": null,
+    "passTd": null,
+    "passInt": null,
+    "passTwoPt": null,
+    "rushYd": 19,
+    "rushTd": null,
+    "rushTwoPt": null,
+    "rec": 22,
+    "recYd": 269,
+    "recTd": 2,
+    "recTwoPt": null,
+    "fumLost": null,
+    "fgm40_49": null,
+    "fgm50Plus": null,
+    "fgmiss40_49": null,
+    "fgmiss50Plus": null,
+    "xpm": null,
+    "xpmiss": null,
+    "sacks": null,
+    "interceptions": null,
+    "fumRec": null,
+    "defTd": null,
+    "defKrTd": null,
+    "defPrTd": null,
+    "stTd": null,
+    "blkKick": null,
+    "safety": null,
+    "ptsStd": 40.8,
+    "ptsPpr": 62.8,
+    "ptsHalfPpr": 51.8
    }
   },
   {
@@ -34664,72 +34825,6 @@
    }
   },
   {
-   "id": "isaiah bond|WR",
-   "name": "Isaiah Bond",
-   "team": "CLE",
-   "pos": "WR",
-   "teamVerified": true,
-   "depth": 8,
-   "bye": 11,
-   "tier": 12,
-   "injuryStatus": "Out",
-   "ranks": {
-    "std": {
-     "fantasypros": 306
-    },
-    "ppr": {
-     "fantasypros": 306,
-     "espn": 1039,
-     "sleeper": 2656
-    }
-   },
-   "consensus": {
-    "std": 306,
-    "ppr": 1334
-   },
-   "adp": {
-    "std": 306,
-    "ppr": 170
-   },
-   "posRank": {
-    "std": 107,
-    "ppr": 108
-   },
-   "rankStdDev": 28.45,
-   "projections": {
-    "passYd": null,
-    "passTd": null,
-    "passInt": null,
-    "passTwoPt": null,
-    "rushYd": 19,
-    "rushTd": null,
-    "rushTwoPt": null,
-    "rec": 22,
-    "recYd": 269,
-    "recTd": 2,
-    "recTwoPt": null,
-    "fumLost": null,
-    "fgm40_49": null,
-    "fgm50Plus": null,
-    "fgmiss40_49": null,
-    "fgmiss50Plus": null,
-    "xpm": null,
-    "xpmiss": null,
-    "sacks": null,
-    "interceptions": null,
-    "fumRec": null,
-    "defTd": null,
-    "defKrTd": null,
-    "defPrTd": null,
-    "stTd": null,
-    "blkKick": null,
-    "safety": null,
-    "ptsStd": 40.8,
-    "ptsPpr": 62.8,
-    "ptsHalfPpr": 51.8
-   }
-  },
-  {
    "id": "tyler goodson|RB",
    "name": "Tyler Goodson",
    "team": "DAL",
@@ -34745,7 +34840,7 @@
     },
     "ppr": {
      "fantasypros": 449,
-     "sleeper": 2219
+     "sleeper": 2218
     }
    },
    "consensus": {
@@ -34811,7 +34906,7 @@
     "ppr": {
      "fantasypros": 446,
      "espn": 978,
-     "sleeper": 2593
+     "sleeper": 2592
     }
    },
    "consensus": {
@@ -34877,7 +34972,7 @@
     "ppr": {
      "fantasypros": 420,
      "espn": 1054,
-     "sleeper": 2547
+     "sleeper": 2546
     }
    },
    "consensus": {
@@ -34932,7 +35027,7 @@
    "team": "GB",
    "pos": "TE",
    "teamVerified": true,
-   "depth": 3,
+   "depth": 1,
    "bye": null,
    "tier": 15,
    "injuryStatus": null,
@@ -34943,7 +35038,7 @@
     "ppr": {
      "fantasypros": 429,
      "espn": 1017,
-     "sleeper": 2575
+     "sleeper": 2574
     }
    },
    "consensus": {
@@ -35133,7 +35228,7 @@
     "ppr": {
      "fantasypros": 453,
      "espn": 1025,
-     "sleeper": 2555
+     "sleeper": 2554
     }
    },
    "consensus": {
@@ -35324,12 +35419,12 @@
     "ppr": {
      "fantasypros": 440,
      "espn": 1087,
-     "sleeper": 2516
+     "sleeper": 2515
     }
    },
    "consensus": {
     "std": 460,
-    "ppr": 1348
+    "ppr": 1347
    },
    "adp": {
     "std": 460,
@@ -35390,7 +35485,7 @@
     "ppr": {
      "fantasypros": 408,
      "espn": 1030,
-     "sleeper": 2609
+     "sleeper": 2608
     }
    },
    "consensus": {
@@ -35445,7 +35540,7 @@
    "team": "LV",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 7,
+   "depth": 5,
    "bye": 13,
    "tier": 15,
    "injuryStatus": "Out",
@@ -35456,12 +35551,12 @@
     "ppr": {
      "fantasypros": 452,
      "espn": 979,
-     "sleeper": 2621
+     "sleeper": 2620
     }
    },
    "consensus": {
     "std": 436,
-    "ppr": 1351
+    "ppr": 1350
    },
    "adp": {
     "std": 436,
@@ -35522,12 +35617,12 @@
     "ppr": {
      "fantasypros": 284,
      "espn": 1147,
-     "sleeper": 2624
+     "sleeper": 2623
     }
    },
    "consensus": {
     "std": 289,
-    "ppr": 1352
+    "ppr": 1351
    },
    "adp": {
     "std": 289,
@@ -35634,6 +35729,72 @@
    }
   },
   {
+   "id": "savion williams|WR",
+   "name": "Savion Williams",
+   "team": "GB",
+   "pos": "WR",
+   "teamVerified": true,
+   "depth": 3,
+   "bye": 11,
+   "tier": 14,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {
+     "fantasypros": 389
+    },
+    "ppr": {
+     "fantasypros": 388,
+     "espn": 1015,
+     "sleeper": 2660
+    }
+   },
+   "consensus": {
+    "std": 389,
+    "ppr": 1354
+   },
+   "adp": {
+    "std": 389,
+    "ppr": 170
+   },
+   "posRank": {
+    "std": 136,
+    "ppr": 135
+   },
+   "rankStdDev": 40.36,
+   "projections": {
+    "passYd": null,
+    "passTd": null,
+    "passInt": null,
+    "passTwoPt": null,
+    "rushYd": 42,
+    "rushTd": null,
+    "rushTwoPt": null,
+    "rec": 10,
+    "recYd": 118,
+    "recTd": 1,
+    "recTwoPt": null,
+    "fumLost": null,
+    "fgm40_49": null,
+    "fgm50Plus": null,
+    "fgmiss40_49": null,
+    "fgmiss50Plus": null,
+    "xpm": null,
+    "xpmiss": null,
+    "sacks": null,
+    "interceptions": null,
+    "fumRec": null,
+    "defTd": null,
+    "defKrTd": null,
+    "defPrTd": null,
+    "stTd": null,
+    "blkKick": null,
+    "safety": null,
+    "ptsStd": 22,
+    "ptsPpr": 32,
+    "ptsHalfPpr": 27
+   }
+  },
+  {
    "id": "ej jenkins|TE",
    "name": "E.J. Jenkins",
    "team": "ATL",
@@ -35712,7 +35873,7 @@
     "ppr": {
      "fantasypros": 369,
      "espn": 1080,
-     "sleeper": 2616
+     "sleeper": 2615
     }
    },
    "consensus": {
@@ -35762,72 +35923,6 @@
    }
   },
   {
-   "id": "savion williams|WR",
-   "name": "Savion Williams",
-   "team": "GB",
-   "pos": "WR",
-   "teamVerified": true,
-   "depth": 3,
-   "bye": 11,
-   "tier": 14,
-   "injuryStatus": null,
-   "ranks": {
-    "std": {
-     "fantasypros": 389
-    },
-    "ppr": {
-     "fantasypros": 388,
-     "espn": 1015,
-     "sleeper": 2661
-    }
-   },
-   "consensus": {
-    "std": 389,
-    "ppr": 1355
-   },
-   "adp": {
-    "std": 389,
-    "ppr": 170
-   },
-   "posRank": {
-    "std": 136,
-    "ppr": 135
-   },
-   "rankStdDev": 40.36,
-   "projections": {
-    "passYd": null,
-    "passTd": null,
-    "passInt": null,
-    "passTwoPt": null,
-    "rushYd": 42,
-    "rushTd": null,
-    "rushTwoPt": null,
-    "rec": 10,
-    "recYd": 118,
-    "recTd": 1,
-    "recTwoPt": null,
-    "fumLost": null,
-    "fgm40_49": null,
-    "fgm50Plus": null,
-    "fgmiss40_49": null,
-    "fgmiss50Plus": null,
-    "xpm": null,
-    "xpmiss": null,
-    "sacks": null,
-    "interceptions": null,
-    "fumRec": null,
-    "defTd": null,
-    "defKrTd": null,
-    "defPrTd": null,
-    "stTd": null,
-    "blkKick": null,
-    "safety": null,
-    "ptsStd": 22,
-    "ptsPpr": 32,
-    "ptsHalfPpr": 27
-   }
-  },
-  {
    "id": "devontez walker|WR",
    "name": "Devontez Walker",
    "team": "BAL",
@@ -35844,7 +35939,7 @@
     "ppr": {
      "fantasypros": 402,
      "espn": 1003,
-     "sleeper": 2675
+     "sleeper": 2674
     }
    },
    "consensus": {
@@ -35970,7 +36065,7 @@
     "ppr": {
      "fantasypros": 511,
      "espn": 1234,
-     "sleeper": 2350
+     "sleeper": 2349
     }
    },
    "consensus": {
@@ -36025,7 +36120,7 @@
    "team": "WAS",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 9,
+   "depth": 7,
    "bye": 7,
    "tier": 14,
    "injuryStatus": "IR",
@@ -36036,7 +36131,7 @@
     "ppr": {
      "fantasypros": 379,
      "espn": 1077,
-     "sleeper": 2643
+     "sleeper": 2642
     }
    },
    "consensus": {
@@ -36165,7 +36260,7 @@
     "ppr": {
      "fantasypros": 327,
      "espn": 1134,
-     "sleeper": 2640
+     "sleeper": 2639
     }
    },
    "consensus": {
@@ -36220,7 +36315,7 @@
    "team": "CIN",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 4,
+   "depth": 3,
    "bye": 6,
    "tier": 15,
    "injuryStatus": null,
@@ -36231,7 +36326,7 @@
     "ppr": {
      "fantasypros": 433,
      "espn": 1066,
-     "sleeper": 2603
+     "sleeper": 2602
     }
    },
    "consensus": {
@@ -36297,7 +36392,7 @@
     "ppr": {
      "fantasypros": 331,
      "espn": 1119,
-     "sleeper": 2660
+     "sleeper": 2659
     }
    },
    "consensus": {
@@ -36425,7 +36520,7 @@
     "ppr": {
      "fantasypros": 328,
      "espn": 1142,
-     "sleeper": 2655
+     "sleeper": 2654
     }
    },
    "consensus": {
@@ -36479,8 +36574,8 @@
    "name": "Josh Kelly",
    "team": "HOU",
    "pos": "WR",
-   "teamVerified": true,
-   "depth": 5,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": "Out",
@@ -36553,7 +36648,7 @@
     "ppr": {
      "fantasypros": 324,
      "espn": 1141,
-     "sleeper": 2673
+     "sleeper": 2672
     }
    },
    "consensus": {
@@ -36616,7 +36711,7 @@
     "std": {},
     "ppr": {
      "fantasypros": 510,
-     "sleeper": 2250
+     "sleeper": 2249
     }
    },
    "consensus": {
@@ -36791,6 +36886,72 @@
    }
   },
   {
+   "id": "ben sinnott|TE",
+   "name": "Ben Sinnott",
+   "team": "WAS",
+   "pos": "TE",
+   "teamVerified": true,
+   "depth": 2,
+   "bye": 7,
+   "tier": 14,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {
+     "fantasypros": 400
+    },
+    "ppr": {
+     "fantasypros": 395,
+     "espn": 1089,
+     "sleeper": 2681
+    }
+   },
+   "consensus": {
+    "std": 400,
+    "ppr": 1388
+   },
+   "adp": {
+    "std": 400,
+    "ppr": 170
+   },
+   "posRank": {
+    "std": 54,
+    "ppr": 54
+   },
+   "rankStdDev": 20.38,
+   "projections": {
+    "passYd": null,
+    "passTd": null,
+    "passInt": null,
+    "passTwoPt": null,
+    "rushYd": null,
+    "rushTd": null,
+    "rushTwoPt": null,
+    "rec": 11,
+    "recYd": 105,
+    "recTd": 1,
+    "recTwoPt": null,
+    "fumLost": null,
+    "fgm40_49": null,
+    "fgm50Plus": null,
+    "fgmiss40_49": null,
+    "fgmiss50Plus": null,
+    "xpm": null,
+    "xpmiss": null,
+    "sacks": null,
+    "interceptions": null,
+    "fumRec": null,
+    "defTd": null,
+    "defKrTd": null,
+    "defPrTd": null,
+    "stTd": null,
+    "blkKick": null,
+    "safety": null,
+    "ptsStd": 16.5,
+    "ptsPpr": 27.5,
+    "ptsHalfPpr": 22
+   }
+  },
+  {
    "id": "elijah higgins|TE",
    "name": "Elijah Higgins",
    "team": "ARI",
@@ -36807,7 +36968,7 @@
     "ppr": {
      "fantasypros": 451,
      "espn": 1011,
-     "sleeper": 2702
+     "sleeper": 2701
     }
    },
    "consensus": {
@@ -36857,78 +37018,12 @@
    }
   },
   {
-   "id": "ben sinnott|TE",
-   "name": "Ben Sinnott",
-   "team": "WAS",
-   "pos": "TE",
-   "teamVerified": true,
-   "depth": 2,
-   "bye": 7,
-   "tier": 14,
-   "injuryStatus": null,
-   "ranks": {
-    "std": {
-     "fantasypros": 400
-    },
-    "ppr": {
-     "fantasypros": 395,
-     "espn": 1089,
-     "sleeper": 2682
-    }
-   },
-   "consensus": {
-    "std": 400,
-    "ppr": 1389
-   },
-   "adp": {
-    "std": 400,
-    "ppr": 170
-   },
-   "posRank": {
-    "std": 54,
-    "ppr": 54
-   },
-   "rankStdDev": 20.38,
-   "projections": {
-    "passYd": null,
-    "passTd": null,
-    "passInt": null,
-    "passTwoPt": null,
-    "rushYd": null,
-    "rushTd": null,
-    "rushTwoPt": null,
-    "rec": 11,
-    "recYd": 105,
-    "recTd": 1,
-    "recTwoPt": null,
-    "fumLost": null,
-    "fgm40_49": null,
-    "fgm50Plus": null,
-    "fgmiss40_49": null,
-    "fgmiss50Plus": null,
-    "xpm": null,
-    "xpmiss": null,
-    "sacks": null,
-    "interceptions": null,
-    "fumRec": null,
-    "defTd": null,
-    "defKrTd": null,
-    "defPrTd": null,
-    "stTd": null,
-    "blkKick": null,
-    "safety": null,
-    "ptsStd": 16.5,
-    "ptsPpr": 27.5,
-    "ptsHalfPpr": 22
-   }
-  },
-  {
    "id": "thomas fidone|TE",
    "name": "Thomas Fidone II",
    "team": "NYG",
    "pos": "TE",
    "teamVerified": true,
-   "depth": 3,
+   "depth": 2,
    "bye": 8,
    "tier": 16,
    "injuryStatus": null,
@@ -36936,12 +37031,12 @@
     "std": {},
     "ppr": {
      "fantasypros": 499,
-     "sleeper": 2282
+     "sleeper": 2281
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 1391
+    "ppr": 1390
    },
    "adp": {
     "std": null,
@@ -37053,7 +37148,7 @@
    "team": "SF",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 7,
+   "depth": 4,
    "bye": 8,
    "tier": 15,
    "injuryStatus": null,
@@ -37064,12 +37159,12 @@
     "ppr": {
      "fantasypros": 462,
      "espn": 1137,
-     "sleeper": 2582
+     "sleeper": 2581
     }
    },
    "consensus": {
     "std": 462,
-    "ppr": 1394
+    "ppr": 1393
    },
    "adp": {
     "std": 462,
@@ -37129,12 +37224,12 @@
     },
     "ppr": {
      "fantasypros": 473,
-     "sleeper": 2318
+     "sleeper": 2317
     }
    },
    "consensus": {
     "std": 475,
-    "ppr": 1396
+    "ppr": 1395
    },
    "adp": {
     "std": 475,
@@ -37195,7 +37290,7 @@
     "ppr": {
      "fantasypros": 399,
      "espn": 1115,
-     "sleeper": 2677
+     "sleeper": 2676
     }
    },
    "consensus": {
@@ -37260,12 +37355,12 @@
     },
     "ppr": {
      "fantasypros": 441,
-     "sleeper": 2356
+     "sleeper": 2355
     }
    },
    "consensus": {
     "std": 435,
-    "ppr": 1399
+    "ppr": 1398
    },
    "adp": {
     "std": 435,
@@ -37315,7 +37410,7 @@
    "team": "NYG",
    "pos": "TE",
    "teamVerified": true,
-   "depth": 2,
+   "depth": 3,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -37387,12 +37482,12 @@
     "ppr": {
      "fantasypros": 492,
      "espn": 1044,
-     "sleeper": 2681
+     "sleeper": 2680
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 1406
+    "ppr": 1405
    },
    "adp": {
     "std": null,
@@ -37453,12 +37548,12 @@
     "ppr": {
      "fantasypros": 501,
      "espn": 1075,
-     "sleeper": 2674
+     "sleeper": 2673
     }
    },
    "consensus": {
     "std": 480,
-    "ppr": 1417
+    "ppr": 1416
    },
    "adp": {
     "std": 480,
@@ -37519,12 +37614,12 @@
     "ppr": {
      "fantasypros": 479,
      "espn": 1078,
-     "sleeper": 2699
+     "sleeper": 2698
     }
    },
    "consensus": {
     "std": 498,
-    "ppr": 1419
+    "ppr": 1418
    },
    "adp": {
     "std": 498,
@@ -37693,6 +37788,137 @@
    }
   },
   {
+   "id": "devin singletary|RB",
+   "name": "Devin Singletary",
+   "team": "NYG",
+   "pos": "RB",
+   "teamVerified": false,
+   "depth": null,
+   "bye": 8,
+   "tier": 12,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {
+     "fantasypros": 286
+    },
+    "ppr": {
+     "fantasypros": 296,
+     "sleeper": 2550
+    }
+   },
+   "consensus": {
+    "std": 286,
+    "ppr": 1423
+   },
+   "adp": {
+    "std": 286,
+    "ppr": 1423
+   },
+   "posRank": {
+    "std": 85,
+    "ppr": 86
+   },
+   "rankStdDev": 21.39,
+   "projections": {
+    "passYd": null,
+    "passTd": null,
+    "passInt": null,
+    "passTwoPt": null,
+    "rushYd": 82,
+    "rushTd": 1,
+    "rushTwoPt": null,
+    "rec": 10,
+    "recYd": 64,
+    "recTd": null,
+    "recTwoPt": null,
+    "fumLost": null,
+    "fgm40_49": null,
+    "fgm50Plus": null,
+    "fgmiss40_49": null,
+    "fgmiss50Plus": null,
+    "xpm": null,
+    "xpmiss": null,
+    "sacks": null,
+    "interceptions": null,
+    "fumRec": null,
+    "defTd": null,
+    "defKrTd": null,
+    "defPrTd": null,
+    "stTd": null,
+    "blkKick": null,
+    "safety": null,
+    "ptsStd": 20.6,
+    "ptsPpr": 30.6,
+    "ptsHalfPpr": 25.6
+   }
+  },
+  {
+   "id": "nate boerkircher|TE",
+   "name": "Nate Boerkircher",
+   "team": "JAC",
+   "pos": "TE",
+   "teamVerified": true,
+   "depth": 2,
+   "bye": 7,
+   "tier": 16,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {
+     "fantasypros": 482
+    },
+    "ppr": {
+     "fantasypros": 502,
+     "espn": 1140,
+     "sleeper": 2628
+    }
+   },
+   "consensus": {
+    "std": 482,
+    "ppr": 1423
+   },
+   "adp": {
+    "std": 482,
+    "ppr": 170
+   },
+   "posRank": {
+    "std": 70,
+    "ppr": 81
+   },
+   "rankStdDev": 3.5,
+   "projections": {
+    "passYd": null,
+    "passTd": null,
+    "passInt": null,
+    "passTwoPt": null,
+    "rushYd": null,
+    "rushTd": null,
+    "rushTwoPt": null,
+    "rec": 11,
+    "recYd": 104,
+    "recTd": 1,
+    "recTwoPt": null,
+    "fumLost": null,
+    "fgm40_49": null,
+    "fgm50Plus": null,
+    "fgmiss40_49": null,
+    "fgmiss50Plus": null,
+    "xpm": null,
+    "xpmiss": null,
+    "sacks": null,
+    "interceptions": null,
+    "fumRec": null,
+    "defTd": null,
+    "defKrTd": null,
+    "defPrTd": null,
+    "stTd": null,
+    "blkKick": null,
+    "safety": null,
+    "ptsStd": 16.4,
+    "ptsPpr": 27.4,
+    "ptsHalfPpr": 21.9
+   }
+  },
+  {
    "id": "john michael gyllenborg|TE",
    "name": "John Michael Gyllenborg",
    "team": "KC",
@@ -37755,137 +37981,6 @@
    }
   },
   {
-   "id": "devin singletary|RB",
-   "name": "Devin Singletary",
-   "team": "NYG",
-   "pos": "RB",
-   "teamVerified": false,
-   "depth": null,
-   "bye": 8,
-   "tier": 12,
-   "injuryStatus": null,
-   "ranks": {
-    "std": {
-     "fantasypros": 286
-    },
-    "ppr": {
-     "fantasypros": 296,
-     "sleeper": 2551
-    }
-   },
-   "consensus": {
-    "std": 286,
-    "ppr": 1424
-   },
-   "adp": {
-    "std": 286,
-    "ppr": 1424
-   },
-   "posRank": {
-    "std": 85,
-    "ppr": 86
-   },
-   "rankStdDev": 21.39,
-   "projections": {
-    "passYd": null,
-    "passTd": null,
-    "passInt": null,
-    "passTwoPt": null,
-    "rushYd": 82,
-    "rushTd": 1,
-    "rushTwoPt": null,
-    "rec": 10,
-    "recYd": 64,
-    "recTd": null,
-    "recTwoPt": null,
-    "fumLost": null,
-    "fgm40_49": null,
-    "fgm50Plus": null,
-    "fgmiss40_49": null,
-    "fgmiss50Plus": null,
-    "xpm": null,
-    "xpmiss": null,
-    "sacks": null,
-    "interceptions": null,
-    "fumRec": null,
-    "defTd": null,
-    "defKrTd": null,
-    "defPrTd": null,
-    "stTd": null,
-    "blkKick": null,
-    "safety": null,
-    "ptsStd": 20.6,
-    "ptsPpr": 30.6,
-    "ptsHalfPpr": 25.6
-   }
-  },
-  {
-   "id": "nate boerkircher|TE",
-   "name": "Nate Boerkircher",
-   "team": "JAC",
-   "pos": "TE",
-   "teamVerified": true,
-   "depth": 2,
-   "bye": 7,
-   "tier": 16,
-   "injuryStatus": null,
-   "ranks": {
-    "std": {
-     "fantasypros": 482
-    },
-    "ppr": {
-     "fantasypros": 502,
-     "espn": 1140,
-     "sleeper": 2629
-    }
-   },
-   "consensus": {
-    "std": 482,
-    "ppr": 1424
-   },
-   "adp": {
-    "std": 482,
-    "ppr": 170
-   },
-   "posRank": {
-    "std": 70,
-    "ppr": 81
-   },
-   "rankStdDev": 3.5,
-   "projections": {
-    "passYd": null,
-    "passTd": null,
-    "passInt": null,
-    "passTwoPt": null,
-    "rushYd": null,
-    "rushTd": null,
-    "rushTwoPt": null,
-    "rec": 11,
-    "recYd": 104,
-    "recTd": 1,
-    "recTwoPt": null,
-    "fumLost": null,
-    "fgm40_49": null,
-    "fgm50Plus": null,
-    "fgmiss40_49": null,
-    "fgmiss50Plus": null,
-    "xpm": null,
-    "xpmiss": null,
-    "sacks": null,
-    "interceptions": null,
-    "fumRec": null,
-    "defTd": null,
-    "defKrTd": null,
-    "defPrTd": null,
-    "stTd": null,
-    "blkKick": null,
-    "safety": null,
-    "ptsStd": 16.4,
-    "ptsPpr": 27.4,
-    "ptsHalfPpr": 21.9
-   }
-  },
-  {
    "id": "jimmy horn|WR",
    "name": "Jimmy Horn Jr.",
    "team": "CLE",
@@ -37900,7 +37995,7 @@
     "ppr": {
      "fantasypros": 507,
      "espn": 1120,
-     "sleeper": 2651
+     "sleeper": 2650
     }
    },
    "consensus": {
@@ -38091,7 +38186,7 @@
     "ppr": {
      "fantasypros": 489,
      "espn": 1269,
-     "sleeper": 2541
+     "sleeper": 2540
     }
    },
    "consensus": {
@@ -38281,7 +38376,7 @@
     "ppr": {
      "fantasypros": 445,
      "espn": 1238,
-     "sleeper": 2625
+     "sleeper": 2624
     }
    },
    "consensus": {
@@ -38409,7 +38504,7 @@
     "ppr": {
      "fantasypros": 439,
      "espn": 1243,
-     "sleeper": 2636
+     "sleeper": 2635
     }
    },
    "consensus": {
@@ -38464,7 +38559,7 @@
    "team": "CAR",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 3,
+   "depth": 4,
    "bye": 5,
    "tier": 14,
    "injuryStatus": null,
@@ -38474,7 +38569,7 @@
     },
     "ppr": {
      "fantasypros": 373,
-     "sleeper": 2521
+     "sleeper": 2520
     }
    },
    "consensus": {
@@ -38539,7 +38634,7 @@
     },
     "ppr": {
      "fantasypros": 461,
-     "sleeper": 2433
+     "sleeper": 2432
     }
    },
    "consensus": {
@@ -38604,12 +38699,12 @@
     },
     "ppr": {
      "fantasypros": 464,
-     "sleeper": 2431
+     "sleeper": 2430
     }
    },
    "consensus": {
     "std": 470,
-    "ppr": 1448
+    "ppr": 1447
    },
    "adp": {
     "std": 470,
@@ -38730,12 +38825,12 @@
     "ppr": {
      "fantasypros": 487,
      "espn": 1242,
-     "sleeper": 2623
+     "sleeper": 2622
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 1451
+    "ppr": 1450
    },
    "adp": {
     "std": null,
@@ -38858,7 +38953,7 @@
     "ppr": {
      "fantasypros": 488,
      "espn": 1260,
-     "sleeper": 2627
+     "sleeper": 2626
     }
    },
    "consensus": {
@@ -38986,7 +39081,7 @@
     "ppr": {
      "fantasypros": 491,
      "espn": 1227,
-     "sleeper": 2665
+     "sleeper": 2664
     }
    },
    "consensus": {
@@ -39052,12 +39147,12 @@
     "ppr": {
      "fantasypros": 493,
      "espn": 1262,
-     "sleeper": 2630
+     "sleeper": 2629
     }
    },
    "consensus": {
     "std": 503,
-    "ppr": 1462
+    "ppr": 1461
    },
    "adp": {
     "std": 503,
@@ -39181,7 +39276,7 @@
     "ppr": {
      "fantasypros": 506,
      "espn": 1226,
-     "sleeper": 2657
+     "sleeper": 2656
     }
    },
    "consensus": {
@@ -39308,7 +39403,7 @@
     "ppr": {
      "fantasypros": 513,
      "espn": 1205,
-     "sleeper": 2678
+     "sleeper": 2677
     }
    },
    "consensus": {
@@ -39373,7 +39468,7 @@
     },
     "ppr": {
      "fantasypros": 392,
-     "sleeper": 2540
+     "sleeper": 2539
     }
    },
    "consensus": {
@@ -39609,6 +39704,71 @@
    }
   },
   {
+   "id": "austin ekeler|RB",
+   "name": "Austin Ekeler",
+   "team": "WAS",
+   "pos": "RB",
+   "teamVerified": true,
+   "depth": 2,
+   "bye": null,
+   "tier": 14,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {
+     "fantasypros": 375
+    },
+    "ppr": {
+     "fantasypros": 385,
+     "sleeper": 2567
+    }
+   },
+   "consensus": {
+    "std": 375,
+    "ppr": 1476
+   },
+   "adp": {
+    "std": 375,
+    "ppr": 1476
+   },
+   "posRank": {
+    "std": 108,
+    "ppr": 109
+   },
+   "rankStdDev": 52.57,
+   "projections": {
+    "passYd": null,
+    "passTd": null,
+    "passInt": null,
+    "passTwoPt": null,
+    "rushYd": 41,
+    "rushTd": null,
+    "rushTwoPt": null,
+    "rec": 3,
+    "recYd": 22,
+    "recTd": null,
+    "recTwoPt": null,
+    "fumLost": null,
+    "fgm40_49": null,
+    "fgm50Plus": null,
+    "fgmiss40_49": null,
+    "fgmiss50Plus": null,
+    "xpm": null,
+    "xpmiss": null,
+    "sacks": null,
+    "interceptions": null,
+    "fumRec": null,
+    "defTd": null,
+    "defKrTd": null,
+    "defPrTd": null,
+    "stTd": null,
+    "blkKick": null,
+    "safety": null,
+    "ptsStd": 6.3,
+    "ptsPpr": 9.3,
+    "ptsHalfPpr": 7.8
+   }
+  },
+  {
    "id": "tyler badie|RB",
    "name": "Tyler Badie",
    "team": "DEN",
@@ -39622,7 +39782,7 @@
     "std": {},
     "ppr": {
      "espn": 435,
-     "sleeper": 2517
+     "sleeper": 2516
     }
    },
    "consensus": {
@@ -39672,71 +39832,6 @@
    }
   },
   {
-   "id": "austin ekeler|RB",
-   "name": "Austin Ekeler",
-   "team": "WAS",
-   "pos": "RB",
-   "teamVerified": true,
-   "depth": 2,
-   "bye": null,
-   "tier": 14,
-   "injuryStatus": null,
-   "ranks": {
-    "std": {
-     "fantasypros": 375
-    },
-    "ppr": {
-     "fantasypros": 385,
-     "sleeper": 2568
-    }
-   },
-   "consensus": {
-    "std": 375,
-    "ppr": 1477
-   },
-   "adp": {
-    "std": 375,
-    "ppr": 1477
-   },
-   "posRank": {
-    "std": 108,
-    "ppr": 109
-   },
-   "rankStdDev": 52.57,
-   "projections": {
-    "passYd": null,
-    "passTd": null,
-    "passInt": null,
-    "passTwoPt": null,
-    "rushYd": 41,
-    "rushTd": null,
-    "rushTwoPt": null,
-    "rec": 3,
-    "recYd": 22,
-    "recTd": null,
-    "recTwoPt": null,
-    "fumLost": null,
-    "fgm40_49": null,
-    "fgm50Plus": null,
-    "fgmiss40_49": null,
-    "fgmiss50Plus": null,
-    "xpm": null,
-    "xpmiss": null,
-    "sacks": null,
-    "interceptions": null,
-    "fumRec": null,
-    "defTd": null,
-    "defKrTd": null,
-    "defPrTd": null,
-    "stTd": null,
-    "blkKick": null,
-    "safety": null,
-    "ptsStd": 6.3,
-    "ptsPpr": 9.3,
-    "ptsHalfPpr": 7.8
-   }
-  },
-  {
    "id": "trevor etienne|RB",
    "name": "Trevor Etienne",
    "team": "CAR",
@@ -39752,7 +39847,7 @@
     },
     "ppr": {
      "fantasypros": 310,
-     "sleeper": 2650
+     "sleeper": 2649
     }
    },
    "consensus": {
@@ -39869,7 +39964,7 @@
    "team": "WAS",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 6,
+   "depth": 4,
    "bye": 7,
    "tier": 15,
    "injuryStatus": null,
@@ -39879,12 +39974,12 @@
     },
     "ppr": {
      "fantasypros": 495,
-     "sleeper": 2476
+     "sleeper": 2475
     }
    },
    "consensus": {
     "std": 476,
-    "ppr": 1486
+    "ppr": 1485
    },
    "adp": {
     "std": 476,
@@ -39944,7 +40039,7 @@
     },
     "ppr": {
      "fantasypros": 365,
-     "sleeper": 2613
+     "sleeper": 2612
     }
    },
    "consensus": {
@@ -40009,7 +40104,7 @@
     },
     "ppr": {
      "fantasypros": 459,
-     "sleeper": 2519
+     "sleeper": 2518
     }
    },
    "consensus": {
@@ -40074,16 +40169,16 @@
     },
     "ppr": {
      "fantasypros": 425,
-     "sleeper": 2556
+     "sleeper": 2555
     }
    },
    "consensus": {
     "std": 438,
-    "ppr": 1491
+    "ppr": 1490
    },
    "adp": {
     "std": 438,
-    "ppr": 1491
+    "ppr": 1490
    },
    "posRank": {
     "std": 148,
@@ -40139,7 +40234,7 @@
     },
     "ppr": {
      "fantasypros": 312,
-     "sleeper": 2672
+     "sleeper": 2671
     }
    },
    "consensus": {
@@ -40204,16 +40299,16 @@
     },
     "ppr": {
      "fantasypros": 368,
-     "sleeper": 2617
+     "sleeper": 2616
     }
    },
    "consensus": {
     "std": 363,
-    "ppr": 1493
+    "ppr": 1492
    },
    "adp": {
     "std": 363,
-    "ppr": 1493
+    "ppr": 1492
    },
    "posRank": {
     "std": 107,
@@ -40267,12 +40362,12 @@
     "std": {},
     "ppr": {
      "espn": 488,
-     "sleeper": 2505
+     "sleeper": 2504
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 1497
+    "ppr": 1496
    },
    "adp": {
     "std": null,
@@ -40332,7 +40427,7 @@
     },
     "ppr": {
      "fantasypros": 424,
-     "sleeper": 2572
+     "sleeper": 2571
     }
    },
    "consensus": {
@@ -40397,16 +40492,16 @@
     },
     "ppr": {
      "fantasypros": 311,
-     "sleeper": 2692
+     "sleeper": 2691
     }
    },
    "consensus": {
     "std": 318,
-    "ppr": 1502
+    "ppr": 1501
    },
    "adp": {
     "std": 318,
-    "ppr": 1502
+    "ppr": 1501
    },
    "posRank": {
     "std": 96,
@@ -40452,7 +40547,7 @@
    "team": "LV",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 5,
+   "depth": 6,
    "bye": 13,
    "tier": 14,
    "injuryStatus": "Out",
@@ -40462,16 +40557,16 @@
     },
     "ppr": {
      "fantasypros": 356,
-     "sleeper": 2649
+     "sleeper": 2648
     }
    },
    "consensus": {
     "std": 357,
-    "ppr": 1503
+    "ppr": 1502
    },
    "adp": {
     "std": 357,
-    "ppr": 1503
+    "ppr": 1502
    },
    "posRank": {
     "std": 125,
@@ -40651,7 +40746,7 @@
     },
     "ppr": {
      "fantasypros": 359,
-     "sleeper": 2663
+     "sleeper": 2662
     }
    },
    "consensus": {
@@ -40716,16 +40811,16 @@
     },
     "ppr": {
      "fantasypros": 384,
-     "sleeper": 2639
+     "sleeper": 2638
     }
    },
    "consensus": {
     "std": 384,
-    "ppr": 1512
+    "ppr": 1511
    },
    "adp": {
     "std": 384,
-    "ppr": 1512
+    "ppr": 1511
    },
    "posRank": {
     "std": 109,
@@ -40763,6 +40858,71 @@
     "ptsStd": 4.7,
     "ptsPpr": 6.7,
     "ptsHalfPpr": 5.7
+   }
+  },
+  {
+   "id": "deion burks|WR",
+   "name": "Deion Burks",
+   "team": "IND",
+   "pos": "WR",
+   "teamVerified": true,
+   "depth": 3,
+   "bye": 13,
+   "tier": 14,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {
+     "fantasypros": 434
+    },
+    "ppr": {
+     "fantasypros": 405,
+     "sleeper": 2619
+    }
+   },
+   "consensus": {
+    "std": 434,
+    "ppr": 1512
+   },
+   "adp": {
+    "std": 434,
+    "ppr": 1512
+   },
+   "posRank": {
+    "std": 145,
+    "ppr": 140
+   },
+   "rankStdDev": 44.26,
+   "projections": {
+    "passYd": null,
+    "passTd": null,
+    "passInt": null,
+    "passTwoPt": null,
+    "rushYd": 2,
+    "rushTd": null,
+    "rushTwoPt": null,
+    "rec": 8,
+    "recYd": 91,
+    "recTd": 1,
+    "recTwoPt": null,
+    "fumLost": null,
+    "fgm40_49": null,
+    "fgm50Plus": null,
+    "fgmiss40_49": null,
+    "fgmiss50Plus": null,
+    "xpm": null,
+    "xpmiss": null,
+    "sacks": null,
+    "interceptions": null,
+    "fumRec": null,
+    "defTd": null,
+    "defKrTd": null,
+    "defPrTd": null,
+    "stTd": null,
+    "blkKick": null,
+    "safety": null,
+    "ptsStd": 15.3,
+    "ptsPpr": 23.3,
+    "ptsHalfPpr": 19.3
    }
   },
   {
@@ -40825,71 +40985,6 @@
     "ptsStd": null,
     "ptsPpr": null,
     "ptsHalfPpr": null
-   }
-  },
-  {
-   "id": "deion burks|WR",
-   "name": "Deion Burks",
-   "team": "IND",
-   "pos": "WR",
-   "teamVerified": true,
-   "depth": 3,
-   "bye": 13,
-   "tier": 14,
-   "injuryStatus": null,
-   "ranks": {
-    "std": {
-     "fantasypros": 434
-    },
-    "ppr": {
-     "fantasypros": 405,
-     "sleeper": 2620
-    }
-   },
-   "consensus": {
-    "std": 434,
-    "ppr": 1513
-   },
-   "adp": {
-    "std": 434,
-    "ppr": 1513
-   },
-   "posRank": {
-    "std": 145,
-    "ppr": 140
-   },
-   "rankStdDev": 44.26,
-   "projections": {
-    "passYd": null,
-    "passTd": null,
-    "passInt": null,
-    "passTwoPt": null,
-    "rushYd": 2,
-    "rushTd": null,
-    "rushTwoPt": null,
-    "rec": 8,
-    "recYd": 91,
-    "recTd": 1,
-    "recTwoPt": null,
-    "fumLost": null,
-    "fgm40_49": null,
-    "fgm50Plus": null,
-    "fgmiss40_49": null,
-    "fgmiss50Plus": null,
-    "xpm": null,
-    "xpmiss": null,
-    "sacks": null,
-    "interceptions": null,
-    "fumRec": null,
-    "defTd": null,
-    "defKrTd": null,
-    "defPrTd": null,
-    "stTd": null,
-    "blkKick": null,
-    "safety": null,
-    "ptsStd": 15.3,
-    "ptsPpr": 23.3,
-    "ptsHalfPpr": 19.3
    }
   },
   {
@@ -40969,7 +41064,7 @@
     "std": {},
     "ppr": {
      "espn": 482,
-     "sleeper": 2550
+     "sleeper": 2549
     }
    },
    "consensus": {
@@ -41024,7 +41119,7 @@
    "team": "PHI",
    "pos": "TE",
    "teamVerified": true,
-   "depth": 5,
+   "depth": 2,
    "bye": null,
    "tier": 14,
    "injuryStatus": null,
@@ -41034,7 +41129,7 @@
     },
     "ppr": {
      "fantasypros": 419,
-     "sleeper": 2615
+     "sleeper": 2614
     }
    },
    "consensus": {
@@ -41088,8 +41183,8 @@
    "name": "Jawhar Jordan",
    "team": "HOU",
    "pos": "RB",
-   "teamVerified": true,
-   "depth": 3,
+   "teamVerified": false,
+   "depth": null,
    "bye": 8,
    "tier": 14,
    "injuryStatus": null,
@@ -41099,16 +41194,16 @@
     },
     "ppr": {
      "fantasypros": 355,
-     "sleeper": 2684
+     "sleeper": 2683
     }
    },
    "consensus": {
     "std": 352,
-    "ppr": 1520
+    "ppr": 1519
    },
    "adp": {
     "std": 352,
-    "ppr": 1520
+    "ppr": 1519
    },
    "posRank": {
     "std": 103,
@@ -41164,7 +41259,7 @@
     },
     "ppr": {
      "fantasypros": 494,
-     "sleeper": 2562
+     "sleeper": 2561
     }
    },
    "consensus": {
@@ -41227,7 +41322,7 @@
     "std": {},
     "ppr": {
      "fantasypros": 505,
-     "sleeper": 2563
+     "sleeper": 2562
     }
    },
    "consensus": {
@@ -41416,16 +41511,16 @@
     },
     "ppr": {
      "fantasypros": 423,
-     "sleeper": 2662
+     "sleeper": 2661
     }
    },
    "consensus": {
     "std": 440,
-    "ppr": 1543
+    "ppr": 1542
    },
    "adp": {
     "std": 440,
-    "ppr": 1543
+    "ppr": 1542
    },
    "posRank": {
     "std": 64,
@@ -41471,7 +41566,7 @@
    "team": "LAR",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 2,
+   "depth": 4,
    "bye": 11,
    "tier": 15,
    "injuryStatus": null,
@@ -41481,16 +41576,16 @@
     },
     "ppr": {
      "fantasypros": 454,
-     "sleeper": 2633
+     "sleeper": 2632
     }
    },
    "consensus": {
     "std": 456,
-    "ppr": 1544
+    "ppr": 1543
    },
    "adp": {
     "std": 456,
-    "ppr": 1544
+    "ppr": 1543
    },
    "posRank": {
     "std": 153,
@@ -41733,7 +41828,7 @@
     },
     "ppr": {
      "fantasypros": 407,
-     "sleeper": 2691
+     "sleeper": 2690
     }
    },
    "consensus": {
@@ -41860,16 +41955,16 @@
     },
     "ppr": {
      "fantasypros": 428,
-     "sleeper": 2701
+     "sleeper": 2700
     }
    },
    "consensus": {
     "std": 420,
-    "ppr": 1565
+    "ppr": 1564
    },
    "adp": {
     "std": 420,
-    "ppr": 1565
+    "ppr": 1564
    },
    "posRank": {
     "std": 117,
@@ -41914,8 +42009,8 @@
    "name": "Harrison Bryant",
    "team": "IND",
    "pos": "TE",
-   "teamVerified": true,
-   "depth": 5,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -42031,71 +42126,6 @@
     "ptsStd": 3.1,
     "ptsPpr": 5.1,
     "ptsHalfPpr": 4.1
-   }
-  },
-  {
-   "id": "theo wease|WR",
-   "name": "Theo Wease Jr.",
-   "team": "LAC",
-   "pos": "WR",
-   "teamVerified": false,
-   "depth": null,
-   "bye": 6,
-   "tier": 15,
-   "injuryStatus": null,
-   "ranks": {
-    "std": {
-     "fantasypros": 472
-    },
-    "ppr": {
-     "fantasypros": 498,
-     "sleeper": 2638
-    }
-   },
-   "consensus": {
-    "std": 472,
-    "ppr": 1568
-   },
-   "adp": {
-    "std": 472,
-    "ppr": 1568
-   },
-   "posRank": {
-    "std": 162,
-    "ppr": 164
-   },
-   "rankStdDev": 69.5,
-   "projections": {
-    "passYd": null,
-    "passTd": null,
-    "passInt": null,
-    "passTwoPt": null,
-    "rushYd": null,
-    "rushTd": null,
-    "rushTwoPt": null,
-    "rec": 4,
-    "recYd": 49,
-    "recTd": null,
-    "recTwoPt": null,
-    "fumLost": null,
-    "fgm40_49": null,
-    "fgm50Plus": null,
-    "fgmiss40_49": null,
-    "fgmiss50Plus": null,
-    "xpm": null,
-    "xpmiss": null,
-    "sacks": null,
-    "interceptions": null,
-    "fumRec": null,
-    "defTd": null,
-    "defKrTd": null,
-    "defPrTd": null,
-    "stTd": null,
-    "blkKick": null,
-    "safety": null,
-    "ptsStd": 4.9,
-    "ptsPpr": 8.9,
-    "ptsHalfPpr": 6.9
    }
   },
   {
@@ -42223,6 +42253,71 @@
    }
   },
   {
+   "id": "frank gore|RB",
+   "name": "Frank Gore Jr.",
+   "team": "BUF",
+   "pos": "RB",
+   "teamVerified": false,
+   "depth": null,
+   "bye": 7,
+   "tier": 15,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {
+     "fantasypros": 454
+    },
+    "ppr": {
+     "fantasypros": 474,
+     "sleeper": 2686
+    }
+   },
+   "consensus": {
+    "std": 454,
+    "ppr": 1580
+   },
+   "adp": {
+    "std": 454,
+    "ppr": 1580
+   },
+   "posRank": {
+    "std": 132,
+    "ppr": 137
+   },
+   "rankStdDev": 52.55,
+   "projections": {
+    "passYd": null,
+    "passTd": null,
+    "passInt": null,
+    "passTwoPt": null,
+    "rushYd": 28,
+    "rushTd": null,
+    "rushTwoPt": null,
+    "rec": 1,
+    "recYd": 5,
+    "recTd": null,
+    "recTwoPt": null,
+    "fumLost": null,
+    "fgm40_49": null,
+    "fgm50Plus": null,
+    "fgmiss40_49": null,
+    "fgmiss50Plus": null,
+    "xpm": null,
+    "xpmiss": null,
+    "sacks": null,
+    "interceptions": null,
+    "fumRec": null,
+    "defTd": null,
+    "defKrTd": null,
+    "defPrTd": null,
+    "stTd": null,
+    "blkKick": null,
+    "safety": null,
+    "ptsStd": 3.3,
+    "ptsPpr": 4.3,
+    "ptsHalfPpr": 3.8
+   }
+  },
+  {
    "id": "jake bobo|WR",
    "name": "Jake Bobo",
    "team": "SEA",
@@ -42238,7 +42333,7 @@
     },
     "ppr": {
      "fantasypros": 460,
-     "sleeper": 2700
+     "sleeper": 2699
     }
    },
    "consensus": {
@@ -42285,71 +42380,6 @@
     "ptsStd": 2.2,
     "ptsPpr": 4.2,
     "ptsHalfPpr": 3.2
-   }
-  },
-  {
-   "id": "frank gore|RB",
-   "name": "Frank Gore Jr.",
-   "team": "BUF",
-   "pos": "RB",
-   "teamVerified": false,
-   "depth": null,
-   "bye": 7,
-   "tier": 15,
-   "injuryStatus": null,
-   "ranks": {
-    "std": {
-     "fantasypros": 454
-    },
-    "ppr": {
-     "fantasypros": 474,
-     "sleeper": 2687
-    }
-   },
-   "consensus": {
-    "std": 454,
-    "ppr": 1581
-   },
-   "adp": {
-    "std": 454,
-    "ppr": 1581
-   },
-   "posRank": {
-    "std": 132,
-    "ppr": 137
-   },
-   "rankStdDev": 52.55,
-   "projections": {
-    "passYd": null,
-    "passTd": null,
-    "passInt": null,
-    "passTwoPt": null,
-    "rushYd": 28,
-    "rushTd": null,
-    "rushTwoPt": null,
-    "rec": 1,
-    "recYd": 5,
-    "recTd": null,
-    "recTwoPt": null,
-    "fumLost": null,
-    "fgm40_49": null,
-    "fgm50Plus": null,
-    "fgmiss40_49": null,
-    "fgmiss50Plus": null,
-    "xpm": null,
-    "xpmiss": null,
-    "sacks": null,
-    "interceptions": null,
-    "fumRec": null,
-    "defTd": null,
-    "defKrTd": null,
-    "defPrTd": null,
-    "stTd": null,
-    "blkKick": null,
-    "safety": null,
-    "ptsStd": 3.3,
-    "ptsPpr": 4.3,
-    "ptsHalfPpr": 3.8
    }
   },
   {
@@ -42491,7 +42521,7 @@
     "std": {},
     "ppr": {
      "espn": 483,
-     "sleeper": 2695
+     "sleeper": 2694
     }
    },
    "consensus": {
@@ -42616,7 +42646,7 @@
     "std": {},
     "ppr": {
      "espn": 486,
-     "sleeper": 2696
+     "sleeper": 2695
     }
    },
    "consensus": {
@@ -43730,7 +43760,7 @@
    "team": "CAR",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 4,
+   "depth": 3,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -43863,7 +43893,7 @@
     "std": {},
     "ppr": {
      "espn": 1153,
-     "sleeper": 2239
+     "sleeper": 2238
     }
    },
    "consensus": {
@@ -43926,12 +43956,12 @@
     "std": {},
     "ppr": {
      "espn": 1206,
-     "sleeper": 2189
+     "sleeper": 2188
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 1698
+    "ppr": 1697
    },
    "adp": {
     "std": null,
@@ -44733,12 +44763,12 @@
     "std": {},
     "ppr": {
      "espn": 1163,
-     "sleeper": 2384
+     "sleeper": 2383
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 1774
+    "ppr": 1773
    },
    "adp": {
     "std": null,
@@ -45044,7 +45074,7 @@
     "std": {},
     "ppr": {
      "espn": 1248,
-     "sleeper": 2338
+     "sleeper": 2337
     }
    },
    "consensus": {
@@ -45169,7 +45199,7 @@
     "std": {},
     "ppr": {
      "espn": 1210,
-     "sleeper": 2402
+     "sleeper": 2401
     }
    },
    "consensus": {
@@ -45232,7 +45262,7 @@
     "std": {},
     "ppr": {
      "espn": 1094,
-     "sleeper": 2522
+     "sleeper": 2521
     }
    },
    "consensus": {
@@ -45295,7 +45325,7 @@
     "std": {},
     "ppr": {
      "espn": 1268,
-     "sleeper": 2348
+     "sleeper": 2347
     }
    },
    "consensus": {
@@ -45358,12 +45388,12 @@
     "std": {},
     "ppr": {
      "espn": 1021,
-     "sleeper": 2604
+     "sleeper": 2603
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 1813
+    "ppr": 1812
    },
    "adp": {
     "std": null,
@@ -45545,12 +45575,12 @@
     "std": {},
     "ppr": {
      "espn": 1318,
-     "sleeper": 2319
+     "sleeper": 2318
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 1819
+    "ppr": 1818
    },
    "adp": {
     "std": null,
@@ -45794,12 +45824,12 @@
     "std": {},
     "ppr": {
      "espn": 1246,
-     "sleeper": 2425
+     "sleeper": 2424
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 1836
+    "ppr": 1835
    },
    "adp": {
     "std": null,
@@ -45852,12 +45882,12 @@
    "depth": 3,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {},
     "ppr": {
      "espn": 1222,
-     "sleeper": 2472
+     "sleeper": 2471
     }
    },
    "consensus": {
@@ -45974,7 +46004,7 @@
    "team": "JAC",
    "pos": "WR",
    "teamVerified": true,
-   "depth": null,
+   "depth": 5,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -46044,7 +46074,7 @@
     "std": {},
     "ppr": {
      "espn": 1121,
-     "sleeper": 2601
+     "sleeper": 2600
     }
    },
    "consensus": {
@@ -46169,12 +46199,12 @@
     "std": {},
     "ppr": {
      "espn": 1253,
-     "sleeper": 2478
+     "sleeper": 2477
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 1866
+    "ppr": 1865
    },
    "adp": {
     "std": null,
@@ -46232,7 +46262,7 @@
     "std": {},
     "ppr": {
      "espn": 1057,
-     "sleeper": 2679
+     "sleeper": 2678
     }
    },
    "consensus": {
@@ -46286,8 +46316,8 @@
    "name": "Jaden Bradley",
    "team": "WAS",
    "pos": "WR",
-   "teamVerified": true,
-   "depth": 8,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -46357,7 +46387,7 @@
     "std": {},
     "ppr": {
      "espn": 1232,
-     "sleeper": 2512
+     "sleeper": 2511
     }
    },
    "consensus": {
@@ -46420,12 +46450,12 @@
     "std": {},
     "ppr": {
      "espn": 1240,
-     "sleeper": 2511
+     "sleeper": 2510
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 1876
+    "ppr": 1875
    },
    "adp": {
     "std": null,
@@ -46483,7 +46513,7 @@
     "std": {},
     "ppr": {
      "espn": 1223,
-     "sleeper": 2533
+     "sleeper": 2532
     }
    },
    "consensus": {
@@ -46595,6 +46625,69 @@
    }
   },
   {
+   "id": "keandre lambert smith|WR",
+   "name": "KeAndre Lambert-Smith",
+   "team": "LAC",
+   "pos": "WR",
+   "teamVerified": true,
+   "depth": 5,
+   "bye": null,
+   "tier": null,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {},
+    "ppr": {
+     "espn": 1145,
+     "sleeper": 2641
+    }
+   },
+   "consensus": {
+    "std": null,
+    "ppr": 1893
+   },
+   "adp": {
+    "std": null,
+    "ppr": 170
+   },
+   "posRank": {
+    "std": null,
+    "ppr": null
+   },
+   "rankStdDev": null,
+   "projections": {
+    "passYd": null,
+    "passTd": null,
+    "passInt": null,
+    "passTwoPt": null,
+    "rushYd": 6,
+    "rushTd": null,
+    "rushTwoPt": null,
+    "rec": 13,
+    "recYd": 159,
+    "recTd": 1,
+    "recTwoPt": null,
+    "fumLost": null,
+    "fgm40_49": null,
+    "fgm50Plus": null,
+    "fgmiss40_49": null,
+    "fgmiss50Plus": null,
+    "xpm": null,
+    "xpmiss": null,
+    "sacks": null,
+    "interceptions": null,
+    "fumRec": null,
+    "defTd": null,
+    "defKrTd": null,
+    "defPrTd": null,
+    "stTd": null,
+    "blkKick": null,
+    "safety": null,
+    "ptsStd": 22.5,
+    "ptsPpr": 35.5,
+    "ptsHalfPpr": 29
+   }
+  },
+  {
    "id": "tyler huntley|QB",
    "name": "Tyler Huntley",
    "team": "BAL",
@@ -46608,7 +46701,7 @@
     "std": {},
     "ppr": {
      "espn": 1244,
-     "sleeper": 2542
+     "sleeper": 2541
     }
    },
    "consensus": {
@@ -46655,69 +46748,6 @@
     "ptsStd": 12.68,
     "ptsPpr": 12.68,
     "ptsHalfPpr": 12.68
-   }
-  },
-  {
-   "id": "keandre lambert smith|WR",
-   "name": "KeAndre Lambert-Smith",
-   "team": "LAC",
-   "pos": "WR",
-   "teamVerified": true,
-   "depth": 4,
-   "bye": null,
-   "tier": null,
-   "injuryStatus": null,
-   "ranks": {
-    "std": {},
-    "ppr": {
-     "espn": 1145,
-     "sleeper": 2642
-    }
-   },
-   "consensus": {
-    "std": null,
-    "ppr": 1894
-   },
-   "adp": {
-    "std": null,
-    "ppr": 170
-   },
-   "posRank": {
-    "std": null,
-    "ppr": null
-   },
-   "rankStdDev": null,
-   "projections": {
-    "passYd": null,
-    "passTd": null,
-    "passInt": null,
-    "passTwoPt": null,
-    "rushYd": 6,
-    "rushTd": null,
-    "rushTwoPt": null,
-    "rec": 13,
-    "recYd": 159,
-    "recTd": 1,
-    "recTwoPt": null,
-    "fumLost": null,
-    "fgm40_49": null,
-    "fgm50Plus": null,
-    "fgmiss40_49": null,
-    "fgmiss50Plus": null,
-    "xpm": null,
-    "xpmiss": null,
-    "sacks": null,
-    "interceptions": null,
-    "fumRec": null,
-    "defTd": null,
-    "defKrTd": null,
-    "defPrTd": null,
-    "stTd": null,
-    "blkKick": null,
-    "safety": null,
-    "ptsStd": 22.5,
-    "ptsPpr": 35.5,
-    "ptsHalfPpr": 29
    }
   },
   {
@@ -46796,7 +46826,7 @@
     "std": {},
     "ppr": {
      "espn": 1254,
-     "sleeper": 2536
+     "sleeper": 2535
     }
    },
    "consensus": {
@@ -46970,6 +47000,69 @@
    }
   },
   {
+   "id": "tanner koziol|TE",
+   "name": "Tanner Koziol",
+   "team": "JAC",
+   "pos": "TE",
+   "teamVerified": true,
+   "depth": 3,
+   "bye": null,
+   "tier": null,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {},
+    "ppr": {
+     "espn": 1229,
+     "sleeper": 2609
+    }
+   },
+   "consensus": {
+    "std": null,
+    "ppr": 1919
+   },
+   "adp": {
+    "std": null,
+    "ppr": 170
+   },
+   "posRank": {
+    "std": null,
+    "ppr": null
+   },
+   "rankStdDev": null,
+   "projections": {
+    "passYd": null,
+    "passTd": null,
+    "passInt": null,
+    "passTwoPt": null,
+    "rushYd": null,
+    "rushTd": null,
+    "rushTwoPt": null,
+    "rec": 14,
+    "recYd": 128,
+    "recTd": 1,
+    "recTwoPt": null,
+    "fumLost": null,
+    "fgm40_49": null,
+    "fgm50Plus": null,
+    "fgmiss40_49": null,
+    "fgmiss50Plus": null,
+    "xpm": null,
+    "xpmiss": null,
+    "sacks": null,
+    "interceptions": null,
+    "fumRec": null,
+    "defTd": null,
+    "defKrTd": null,
+    "defPrTd": null,
+    "stTd": null,
+    "blkKick": null,
+    "safety": null,
+    "ptsStd": 18.8,
+    "ptsPpr": 32.8,
+    "ptsHalfPpr": 25.8
+   }
+  },
+  {
    "id": "aidan oconnell|QB",
    "name": "Aidan O'Connell",
    "team": "LV",
@@ -47029,69 +47122,6 @@
     "ptsStd": null,
     "ptsPpr": null,
     "ptsHalfPpr": null
-   }
-  },
-  {
-   "id": "tanner koziol|TE",
-   "name": "Tanner Koziol",
-   "team": "JAC",
-   "pos": "TE",
-   "teamVerified": true,
-   "depth": 3,
-   "bye": null,
-   "tier": null,
-   "injuryStatus": null,
-   "ranks": {
-    "std": {},
-    "ppr": {
-     "espn": 1229,
-     "sleeper": 2610
-    }
-   },
-   "consensus": {
-    "std": null,
-    "ppr": 1920
-   },
-   "adp": {
-    "std": null,
-    "ppr": 170
-   },
-   "posRank": {
-    "std": null,
-    "ppr": null
-   },
-   "rankStdDev": null,
-   "projections": {
-    "passYd": null,
-    "passTd": null,
-    "passInt": null,
-    "passTwoPt": null,
-    "rushYd": null,
-    "rushTd": null,
-    "rushTwoPt": null,
-    "rec": 14,
-    "recYd": 128,
-    "recTd": 1,
-    "recTwoPt": null,
-    "fumLost": null,
-    "fgm40_49": null,
-    "fgm50Plus": null,
-    "fgmiss40_49": null,
-    "fgmiss50Plus": null,
-    "xpm": null,
-    "xpmiss": null,
-    "sacks": null,
-    "interceptions": null,
-    "fumRec": null,
-    "defTd": null,
-    "defKrTd": null,
-    "defPrTd": null,
-    "stTd": null,
-    "blkKick": null,
-    "safety": null,
-    "ptsStd": 18.8,
-    "ptsPpr": 32.8,
-    "ptsHalfPpr": 25.8
    }
   },
   {
@@ -47232,12 +47262,12 @@
     "std": {},
     "ppr": {
      "espn": 1235,
-     "sleeper": 2614
+     "sleeper": 2613
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 1925
+    "ppr": 1924
    },
    "adp": {
     "std": null,
@@ -47295,7 +47325,7 @@
     "std": {},
     "ppr": {
      "espn": 1270,
-     "sleeper": 2580
+     "sleeper": 2579
     }
    },
    "consensus": {
@@ -47358,12 +47388,12 @@
     "std": {},
     "ppr": {
      "espn": 1209,
-     "sleeper": 2648
+     "sleeper": 2647
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 1929
+    "ppr": 1928
    },
    "adp": {
     "std": null,
@@ -47405,6 +47435,69 @@
     "ptsStd": 2.6,
     "ptsPpr": 4.6,
     "ptsHalfPpr": 3.6
+   }
+  },
+  {
+   "id": "matt hibner|TE",
+   "name": "Matt Hibner",
+   "team": "BAL",
+   "pos": "TE",
+   "teamVerified": true,
+   "depth": 2,
+   "bye": null,
+   "tier": null,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {},
+    "ppr": {
+     "espn": 1245,
+     "sleeper": 2621
+    }
+   },
+   "consensus": {
+    "std": null,
+    "ppr": 1933
+   },
+   "adp": {
+    "std": null,
+    "ppr": 170
+   },
+   "posRank": {
+    "std": null,
+    "ppr": null
+   },
+   "rankStdDev": null,
+   "projections": {
+    "passYd": null,
+    "passTd": null,
+    "passInt": null,
+    "passTwoPt": null,
+    "rushYd": null,
+    "rushTd": null,
+    "rushTwoPt": null,
+    "rec": 13,
+    "recYd": 128,
+    "recTd": 1,
+    "recTwoPt": null,
+    "fumLost": null,
+    "fgm40_49": null,
+    "fgm50Plus": null,
+    "fgmiss40_49": null,
+    "fgmiss50Plus": null,
+    "xpm": null,
+    "xpmiss": null,
+    "sacks": null,
+    "interceptions": null,
+    "fumRec": null,
+    "defTd": null,
+    "defKrTd": null,
+    "defPrTd": null,
+    "stTd": null,
+    "blkKick": null,
+    "safety": null,
+    "ptsStd": 18.8,
+    "ptsPpr": 31.8,
+    "ptsHalfPpr": 25.3
    }
   },
   {
@@ -47467,69 +47560,6 @@
     "ptsStd": null,
     "ptsPpr": null,
     "ptsHalfPpr": null
-   }
-  },
-  {
-   "id": "matt hibner|TE",
-   "name": "Matt Hibner",
-   "team": "BAL",
-   "pos": "TE",
-   "teamVerified": true,
-   "depth": 2,
-   "bye": null,
-   "tier": null,
-   "injuryStatus": null,
-   "ranks": {
-    "std": {},
-    "ppr": {
-     "espn": 1245,
-     "sleeper": 2622
-    }
-   },
-   "consensus": {
-    "std": null,
-    "ppr": 1934
-   },
-   "adp": {
-    "std": null,
-    "ppr": 170
-   },
-   "posRank": {
-    "std": null,
-    "ppr": null
-   },
-   "rankStdDev": null,
-   "projections": {
-    "passYd": null,
-    "passTd": null,
-    "passInt": null,
-    "passTwoPt": null,
-    "rushYd": null,
-    "rushTd": null,
-    "rushTwoPt": null,
-    "rec": 13,
-    "recYd": 128,
-    "recTd": 1,
-    "recTwoPt": null,
-    "fumLost": null,
-    "fgm40_49": null,
-    "fgm50Plus": null,
-    "fgmiss40_49": null,
-    "fgmiss50Plus": null,
-    "xpm": null,
-    "xpmiss": null,
-    "sacks": null,
-    "interceptions": null,
-    "fumRec": null,
-    "defTd": null,
-    "defKrTd": null,
-    "defPrTd": null,
-    "stTd": null,
-    "blkKick": null,
-    "safety": null,
-    "ptsStd": 18.8,
-    "ptsPpr": 31.8,
-    "ptsHalfPpr": 25.3
    }
   },
   {
@@ -47670,7 +47700,7 @@
     "std": {},
     "ppr": {
      "espn": 1250,
-     "sleeper": 2634
+     "sleeper": 2633
     }
    },
    "consensus": {
@@ -47976,12 +48006,12 @@
    "depth": 8,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {},
     "ppr": {
      "espn": 1298,
-     "sleeper": 2602
+     "sleeper": 2601
     }
    },
    "consensus": {
@@ -48044,12 +48074,12 @@
     "std": {},
     "ppr": {
      "espn": 1220,
-     "sleeper": 2683
+     "sleeper": 2682
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 1952
+    "ppr": 1951
    },
    "adp": {
     "std": null,
@@ -48169,7 +48199,7 @@
     "std": {},
     "ppr": {
      "espn": 1236,
-     "sleeper": 2690
+     "sleeper": 2689
     }
    },
    "consensus": {
@@ -48668,12 +48698,12 @@
     "std": {},
     "ppr": {
      "espn": 1303,
-     "sleeper": 2668
+     "sleeper": 2667
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 1986
+    "ppr": 1985
    },
    "adp": {
     "std": null,
@@ -50392,68 +50422,6 @@
    }
   },
   {
-   "id": "aaron bailey|QB",
-   "name": "Aaron Bailey",
-   "team": "BAL",
-   "pos": "QB",
-   "teamVerified": false,
-   "depth": null,
-   "bye": null,
-   "tier": null,
-   "injuryStatus": null,
-   "ranks": {
-    "std": {},
-    "ppr": {
-     "sleeper": 2171
-    }
-   },
-   "consensus": {
-    "std": null,
-    "ppr": 2171
-   },
-   "adp": {
-    "std": null,
-    "ppr": 680.3
-   },
-   "posRank": {
-    "std": null,
-    "ppr": null
-   },
-   "rankStdDev": null,
-   "projections": {
-    "passYd": null,
-    "passTd": null,
-    "passInt": null,
-    "passTwoPt": null,
-    "rushYd": null,
-    "rushTd": null,
-    "rushTwoPt": null,
-    "rec": null,
-    "recYd": null,
-    "recTd": null,
-    "recTwoPt": null,
-    "fumLost": null,
-    "fgm40_49": null,
-    "fgm50Plus": null,
-    "fgmiss40_49": null,
-    "fgmiss50Plus": null,
-    "xpm": null,
-    "xpmiss": null,
-    "sacks": null,
-    "interceptions": null,
-    "fumRec": null,
-    "defTd": null,
-    "defKrTd": null,
-    "defPrTd": null,
-    "stTd": null,
-    "blkKick": null,
-    "safety": null,
-    "ptsStd": null,
-    "ptsPpr": null,
-    "ptsHalfPpr": null
-   }
-  },
-  {
    "id": "pierre strong|RB",
    "name": "Pierre Strong Jr.",
    "team": "GB",
@@ -50466,12 +50434,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2190
+     "sleeper": 2189
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2190
+    "ppr": 2189
    },
    "adp": {
     "std": null,
@@ -50528,12 +50496,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2194
+     "sleeper": 2193
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2194
+    "ppr": 2193
    },
    "adp": {
     "std": null,
@@ -50590,12 +50558,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2200
+     "sleeper": 2199
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2200
+    "ppr": 2199
    },
    "adp": {
     "std": null,
@@ -50652,12 +50620,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2210
+     "sleeper": 2209
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2210
+    "ppr": 2209
    },
    "adp": {
     "std": null,
@@ -50706,20 +50674,20 @@
    "name": "Davon Booth",
    "team": "IND",
    "pos": "RB",
-   "teamVerified": true,
-   "depth": 4,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2211
+     "sleeper": 2210
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2211
+    "ppr": 2210
    },
    "adp": {
     "std": null,
@@ -50776,12 +50744,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2217
+     "sleeper": 2216
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2217
+    "ppr": 2216
    },
    "adp": {
     "std": null,
@@ -50831,19 +50799,19 @@
    "team": "GB",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 8,
+   "depth": 7,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2222
+     "sleeper": 2221
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2222
+    "ppr": 2221
    },
    "adp": {
     "std": null,
@@ -50900,12 +50868,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2231
+     "sleeper": 2230
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2231
+    "ppr": 2230
    },
    "adp": {
     "std": null,
@@ -50962,12 +50930,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2234
+     "sleeper": 2233
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2234
+    "ppr": 2233
    },
    "adp": {
     "std": null,
@@ -51017,19 +50985,19 @@
    "team": "PHI",
    "pos": "TE",
    "teamVerified": true,
-   "depth": 4,
+   "depth": 5,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2253
+     "sleeper": 2252
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2253
+    "ppr": 2252
    },
    "adp": {
     "std": null,
@@ -51077,6 +51045,68 @@
    "id": "aj henning|WR",
    "name": "AJ Henning",
    "team": "MIA",
+   "pos": "WR",
+   "teamVerified": false,
+   "depth": null,
+   "bye": null,
+   "tier": null,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {},
+    "ppr": {
+     "sleeper": 2257
+    }
+   },
+   "consensus": {
+    "std": null,
+    "ppr": 2257
+   },
+   "adp": {
+    "std": null,
+    "ppr": 686.6
+   },
+   "posRank": {
+    "std": null,
+    "ppr": null
+   },
+   "rankStdDev": null,
+   "projections": {
+    "passYd": null,
+    "passTd": null,
+    "passInt": null,
+    "passTwoPt": null,
+    "rushYd": null,
+    "rushTd": null,
+    "rushTwoPt": null,
+    "rec": null,
+    "recYd": null,
+    "recTd": null,
+    "recTwoPt": null,
+    "fumLost": null,
+    "fgm40_49": null,
+    "fgm50Plus": null,
+    "fgmiss40_49": null,
+    "fgmiss50Plus": null,
+    "xpm": null,
+    "xpmiss": null,
+    "sacks": null,
+    "interceptions": null,
+    "fumRec": null,
+    "defTd": null,
+    "defKrTd": null,
+    "defPrTd": null,
+    "stTd": null,
+    "blkKick": null,
+    "safety": null,
+    "ptsStd": null,
+    "ptsPpr": null,
+    "ptsHalfPpr": null
+   }
+  },
+  {
+   "id": "ronnie bell|WR",
+   "name": "Ronnie Bell",
+   "team": "ARI",
    "pos": "WR",
    "teamVerified": false,
    "depth": null,
@@ -51136,10 +51166,10 @@
    }
   },
   {
-   "id": "ronnie bell|WR",
-   "name": "Ronnie Bell",
-   "team": "ARI",
-   "pos": "WR",
+   "id": "ian wheeler|RB",
+   "name": "Ian Wheeler",
+   "team": "LAC",
+   "pos": "RB",
    "teamVerified": false,
    "depth": null,
    "bye": null,
@@ -51148,16 +51178,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2259
+     "sleeper": 2264
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2259
+    "ppr": 2264
    },
    "adp": {
     "std": null,
-    "ppr": 686.6
+    "ppr": 687.3
    },
    "posRank": {
     "std": null,
@@ -51198,9 +51228,9 @@
    }
   },
   {
-   "id": "ian wheeler|RB",
-   "name": "Ian Wheeler",
-   "team": "LAC",
+   "id": "kendall milton|RB",
+   "name": "Kendall Milton",
+   "team": "CIN",
    "pos": "RB",
    "teamVerified": false,
    "depth": null,
@@ -51260,68 +51290,6 @@
    }
   },
   {
-   "id": "kendall milton|RB",
-   "name": "Kendall Milton",
-   "team": "CIN",
-   "pos": "RB",
-   "teamVerified": false,
-   "depth": null,
-   "bye": null,
-   "tier": null,
-   "injuryStatus": null,
-   "ranks": {
-    "std": {},
-    "ppr": {
-     "sleeper": 2266
-    }
-   },
-   "consensus": {
-    "std": null,
-    "ppr": 2266
-   },
-   "adp": {
-    "std": null,
-    "ppr": 687.3
-   },
-   "posRank": {
-    "std": null,
-    "ppr": null
-   },
-   "rankStdDev": null,
-   "projections": {
-    "passYd": null,
-    "passTd": null,
-    "passInt": null,
-    "passTwoPt": null,
-    "rushYd": null,
-    "rushTd": null,
-    "rushTwoPt": null,
-    "rec": null,
-    "recYd": null,
-    "recTd": null,
-    "recTwoPt": null,
-    "fumLost": null,
-    "fgm40_49": null,
-    "fgm50Plus": null,
-    "fgmiss40_49": null,
-    "fgmiss50Plus": null,
-    "xpm": null,
-    "xpmiss": null,
-    "sacks": null,
-    "interceptions": null,
-    "fumRec": null,
-    "defTd": null,
-    "defKrTd": null,
-    "defPrTd": null,
-    "stTd": null,
-    "blkKick": null,
-    "safety": null,
-    "ptsStd": null,
-    "ptsPpr": null,
-    "ptsHalfPpr": null
-   }
-  },
-  {
    "id": "robert tonyan|TE",
    "name": "Robert Tonyan",
    "team": "PIT",
@@ -51334,12 +51302,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2277
+     "sleeper": 2276
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2277
+    "ppr": 2276
    },
    "adp": {
     "std": null,
@@ -51396,12 +51364,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2278
+     "sleeper": 2277
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2278
+    "ppr": 2277
    },
    "adp": {
     "std": null,
@@ -51458,12 +51426,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2280
+     "sleeper": 2279
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2280
+    "ppr": 2279
    },
    "adp": {
     "std": null,
@@ -51520,12 +51488,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2281
+     "sleeper": 2280
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2281
+    "ppr": 2280
    },
    "adp": {
     "std": null,
@@ -51582,12 +51550,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2295
+     "sleeper": 2294
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2295
+    "ppr": 2294
    },
    "adp": {
     "std": null,
@@ -51644,12 +51612,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2302
+     "sleeper": 2301
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2302
+    "ppr": 2301
    },
    "adp": {
     "std": null,
@@ -51706,12 +51674,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2305
+     "sleeper": 2304
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2305
+    "ppr": 2304
    },
    "adp": {
     "std": null,
@@ -51768,12 +51736,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2320
+     "sleeper": 2319
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2320
+    "ppr": 2319
    },
    "adp": {
     "std": null,
@@ -51830,12 +51798,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2324
+     "sleeper": 2323
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2324
+    "ppr": 2323
    },
    "adp": {
     "std": null,
@@ -51892,12 +51860,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2326
+     "sleeper": 2325
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2326
+    "ppr": 2325
    },
    "adp": {
     "std": null,
@@ -51954,12 +51922,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2336
+     "sleeper": 2335
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2336
+    "ppr": 2335
    },
    "adp": {
     "std": null,
@@ -52016,12 +51984,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2339
+     "sleeper": 2338
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2339
+    "ppr": 2338
    },
    "adp": {
     "std": null,
@@ -52080,12 +52048,12 @@
      "fantasypros": 466
     },
     "ppr": {
-     "sleeper": 2358
+     "sleeper": 2357
     }
    },
    "consensus": {
     "std": 466,
-    "ppr": 2358
+    "ppr": 2357
    },
    "adp": {
     "std": 466,
@@ -52142,12 +52110,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2360
+     "sleeper": 2359
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2360
+    "ppr": 2359
    },
    "adp": {
     "std": null,
@@ -52204,12 +52172,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2367
+     "sleeper": 2366
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2367
+    "ppr": 2366
    },
    "adp": {
     "std": null,
@@ -52266,12 +52234,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2383
+     "sleeper": 2382
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2383
+    "ppr": 2382
    },
    "adp": {
     "std": null,
@@ -52324,16 +52292,16 @@
    "depth": 4,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2392
+     "sleeper": 2391
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2392
+    "ppr": 2391
    },
    "adp": {
     "std": null,
@@ -52390,12 +52358,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2396
+     "sleeper": 2395
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2396
+    "ppr": 2395
    },
    "adp": {
     "std": null,
@@ -52452,12 +52420,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2400
+     "sleeper": 2399
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2400
+    "ppr": 2399
    },
    "adp": {
     "std": null,
@@ -52514,12 +52482,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2407
+     "sleeper": 2406
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2407
+    "ppr": 2406
    },
    "adp": {
     "std": null,
@@ -52576,12 +52544,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2410
+     "sleeper": 2409
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2410
+    "ppr": 2409
    },
    "adp": {
     "std": 322,
@@ -52638,12 +52606,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2417
+     "sleeper": 2416
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2417
+    "ppr": 2416
    },
    "adp": {
     "std": null,
@@ -52700,12 +52668,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2439
+     "sleeper": 2438
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2439
+    "ppr": 2438
    },
    "adp": {
     "std": null,
@@ -52762,12 +52730,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2454
+     "sleeper": 2453
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2454
+    "ppr": 2453
    },
    "adp": {
     "std": null,
@@ -52824,12 +52792,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2458
+     "sleeper": 2457
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2458
+    "ppr": 2457
    },
    "adp": {
     "std": null,
@@ -52886,12 +52854,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2462
+     "sleeper": 2461
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2462
+    "ppr": 2461
    },
    "adp": {
     "std": null,
@@ -52940,20 +52908,20 @@
    "name": "Amar Johnson",
    "team": "LAC",
    "pos": "RB",
-   "teamVerified": true,
-   "depth": 5,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2471
+     "sleeper": 2470
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2471
+    "ppr": 2470
    },
    "adp": {
     "std": null,
@@ -53010,12 +52978,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2483
+     "sleeper": 2482
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2483
+    "ppr": 2482
    },
    "adp": {
     "std": null,
@@ -53072,12 +53040,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2488
+     "sleeper": 2487
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2488
+    "ppr": 2487
    },
    "adp": {
     "std": null,
@@ -53134,12 +53102,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2490
+     "sleeper": 2489
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2490
+    "ppr": 2489
    },
    "adp": {
     "std": null,
@@ -53196,12 +53164,12 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2493
+     "sleeper": 2492
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2493
+    "ppr": 2492
    },
    "adp": {
     "std": null,
@@ -53258,16 +53226,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2500
+     "sleeper": 2499
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2500
+    "ppr": 2499
    },
    "adp": {
     "std": null,
-    "ppr": 2500
+    "ppr": 2499
    },
    "posRank": {
     "std": null,
@@ -53320,16 +53288,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2507
+     "sleeper": 2506
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2507
+    "ppr": 2506
    },
    "adp": {
     "std": null,
-    "ppr": 2507
+    "ppr": 2506
    },
    "posRank": {
     "std": null,
@@ -53382,16 +53350,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2510
+     "sleeper": 2509
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2510
+    "ppr": 2509
    },
    "adp": {
     "std": null,
-    "ppr": 2510
+    "ppr": 2509
    },
    "posRank": {
     "std": null,
@@ -53444,16 +53412,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2513
+     "sleeper": 2512
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2513
+    "ppr": 2512
    },
    "adp": {
     "std": null,
-    "ppr": 2513
+    "ppr": 2512
    },
    "posRank": {
     "std": null,
@@ -53506,16 +53474,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2514
+     "sleeper": 2513
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2514
+    "ppr": 2513
    },
    "adp": {
     "std": null,
-    "ppr": 2514
+    "ppr": 2513
    },
    "posRank": {
     "std": null,
@@ -53568,16 +53536,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2515
+     "sleeper": 2514
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2515
+    "ppr": 2514
    },
    "adp": {
     "std": null,
-    "ppr": 2515
+    "ppr": 2514
    },
    "posRank": {
     "std": null,
@@ -53632,16 +53600,16 @@
      "fantasypros": 465
     },
     "ppr": {
-     "sleeper": 2518
+     "sleeper": 2517
     }
    },
    "consensus": {
     "std": 465,
-    "ppr": 2518
+    "ppr": 2517
    },
    "adp": {
     "std": 465,
-    "ppr": 2518
+    "ppr": 2517
    },
    "posRank": {
     "std": 158,
@@ -53694,16 +53662,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2532
+     "sleeper": 2531
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2532
+    "ppr": 2531
    },
    "adp": {
     "std": null,
-    "ppr": 2532
+    "ppr": 2531
    },
    "posRank": {
     "std": null,
@@ -53756,16 +53724,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2538
+     "sleeper": 2537
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2538
+    "ppr": 2537
    },
    "adp": {
     "std": null,
-    "ppr": 2538
+    "ppr": 2537
    },
    "posRank": {
     "std": null,
@@ -53818,16 +53786,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2543
+     "sleeper": 2542
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2543
+    "ppr": 2542
    },
    "adp": {
     "std": null,
-    "ppr": 2543
+    "ppr": 2542
    },
    "posRank": {
     "std": null,
@@ -53880,16 +53848,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2545
+     "sleeper": 2544
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2545
+    "ppr": 2544
    },
    "adp": {
     "std": null,
-    "ppr": 2545
+    "ppr": 2544
    },
    "posRank": {
     "std": null,
@@ -53944,16 +53912,16 @@
      "fantasypros": 489
     },
     "ppr": {
-     "sleeper": 2557
+     "sleeper": 2556
     }
    },
    "consensus": {
     "std": 489,
-    "ppr": 2557
+    "ppr": 2556
    },
    "adp": {
     "std": 489,
-    "ppr": 2557
+    "ppr": 2556
    },
    "posRank": {
     "std": 168,
@@ -54006,16 +53974,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2561
+     "sleeper": 2560
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2561
+    "ppr": 2560
    },
    "adp": {
     "std": null,
-    "ppr": 2561
+    "ppr": 2560
    },
    "posRank": {
     "std": null,
@@ -54068,16 +54036,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2566
+     "sleeper": 2565
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2566
+    "ppr": 2565
    },
    "adp": {
     "std": null,
-    "ppr": 2566
+    "ppr": 2565
    },
    "posRank": {
     "std": null,
@@ -54130,16 +54098,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2567
+     "sleeper": 2566
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2567
+    "ppr": 2566
    },
    "adp": {
     "std": null,
-    "ppr": 2567
+    "ppr": 2566
    },
    "posRank": {
     "std": null,
@@ -54192,16 +54160,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2584
+     "sleeper": 2583
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2584
+    "ppr": 2583
    },
    "adp": {
     "std": null,
-    "ppr": 2584
+    "ppr": 2583
    },
    "posRank": {
     "std": null,
@@ -54254,16 +54222,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2585
+     "sleeper": 2584
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2585
+    "ppr": 2584
    },
    "adp": {
     "std": null,
-    "ppr": 2585
+    "ppr": 2584
    },
    "posRank": {
     "std": null,
@@ -54316,16 +54284,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2586
+     "sleeper": 2585
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2586
+    "ppr": 2585
    },
    "adp": {
     "std": null,
-    "ppr": 2586
+    "ppr": 2585
    },
    "posRank": {
     "std": null,
@@ -54378,16 +54346,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2597
+     "sleeper": 2596
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2597
+    "ppr": 2596
    },
    "adp": {
     "std": null,
-    "ppr": 2597
+    "ppr": 2596
    },
    "posRank": {
     "std": null,
@@ -54440,16 +54408,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2619
+     "sleeper": 2618
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2619
+    "ppr": 2618
    },
    "adp": {
     "std": null,
-    "ppr": 2619
+    "ppr": 2618
    },
    "posRank": {
     "std": null,
@@ -54502,16 +54470,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2626
+     "sleeper": 2625
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2626
+    "ppr": 2625
    },
    "adp": {
     "std": null,
-    "ppr": 2626
+    "ppr": 2625
    },
    "posRank": {
     "std": null,
@@ -54564,16 +54532,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2631
+     "sleeper": 2630
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2631
+    "ppr": 2630
    },
    "adp": {
     "std": null,
-    "ppr": 2631
+    "ppr": 2630
    },
    "posRank": {
     "std": null,
@@ -54626,16 +54594,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2635
+     "sleeper": 2634
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2635
+    "ppr": 2634
    },
    "adp": {
     "std": null,
-    "ppr": 2635
+    "ppr": 2634
    },
    "posRank": {
     "std": null,
@@ -54688,16 +54656,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2637
+     "sleeper": 2636
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2637
+    "ppr": 2636
    },
    "adp": {
     "std": null,
-    "ppr": 2637
+    "ppr": 2636
    },
    "posRank": {
     "std": null,
@@ -54750,16 +54718,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2641
+     "sleeper": 2640
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2641
+    "ppr": 2640
    },
    "adp": {
     "std": null,
-    "ppr": 2641
+    "ppr": 2640
    },
    "posRank": {
     "std": null,
@@ -54804,7 +54772,7 @@
    "name": "Justin Tucker",
    "team": "KC",
    "pos": "K",
-   "teamVerified": true,
+   "teamVerified": false,
    "depth": null,
    "bye": null,
    "tier": null,
@@ -54812,16 +54780,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2644
+     "sleeper": 2643
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2644
+    "ppr": 2643
    },
    "adp": {
     "std": null,
-    "ppr": 2644
+    "ppr": 2643
    },
    "posRank": {
     "std": null,
@@ -54867,23 +54835,23 @@
    "team": "SF",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 4,
+   "depth": 7,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2645
+     "sleeper": 2644
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2645
+    "ppr": 2644
    },
    "adp": {
     "std": null,
-    "ppr": 2645
+    "ppr": 2644
    },
    "posRank": {
     "std": null,
@@ -54936,16 +54904,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2653
+     "sleeper": 2652
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2653
+    "ppr": 2652
    },
    "adp": {
     "std": null,
-    "ppr": 2653
+    "ppr": 2652
    },
    "posRank": {
     "std": null,
@@ -54998,16 +54966,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2654
+     "sleeper": 2653
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2654
+    "ppr": 2653
    },
    "adp": {
     "std": null,
-    "ppr": 2654
+    "ppr": 2653
    },
    "posRank": {
     "std": null,
@@ -55060,16 +55028,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2659
+     "sleeper": 2658
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2659
+    "ppr": 2658
    },
    "adp": {
     "std": null,
-    "ppr": 2659
+    "ppr": 2658
    },
    "posRank": {
     "std": null,
@@ -55122,16 +55090,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2669
+     "sleeper": 2668
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2669
+    "ppr": 2668
    },
    "adp": {
     "std": null,
-    "ppr": 2669
+    "ppr": 2668
    },
    "posRank": {
     "std": null,
@@ -55184,16 +55152,16 @@
    "ranks": {
     "std": {},
     "ppr": {
-     "sleeper": 2694
+     "sleeper": 2693
     }
    },
    "consensus": {
     "std": null,
-    "ppr": 2694
+    "ppr": 2693
    },
    "adp": {
     "std": null,
-    "ppr": 2694
+    "ppr": 2693
    },
    "posRank": {
     "std": null,
