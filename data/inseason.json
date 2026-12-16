@@ -1,14 +1,14 @@
 {
  "season": 2026,
- "builtAt": "2026-12-15T09:54:22.140Z",
- "fetchedAt": "2026-12-15T09:54:22.141Z",
+ "builtAt": "2026-12-16T05:47:45.512Z",
+ "fetchedAt": "2026-12-16T05:47:45.512Z",
  "currentWeek": 14,
  "projectionWeek": 15,
  "matchStats": {
   "pool": 879,
-  "matched": 845,
-  "withStats": 647,
-  "matchPct": 96.1
+  "matched": 846,
+  "withStats": 649,
+  "matchPct": 96.2
  },
  "players": {
   "jahmyr gibbs|RB": {
@@ -2024,7 +2024,7 @@
    "projIsFallback": true,
    "posRankStd": 79,
    "posRankPpr": 73,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "hasStats": true
   },
   "alvin kamara|RB": {
@@ -4155,6 +4155,20 @@
    "injuryStatus": "Out",
    "hasStats": false
   },
+  "ben sauls|K": {
+   "playerId": "ben sauls|K",
+   "seasonPtsStd": 0,
+   "seasonPtsPpr": 0,
+   "prevWeekPtsStd": null,
+   "prevWeekPtsPpr": null,
+   "projPtsStd": 31,
+   "projPtsPpr": 31,
+   "projIsFallback": false,
+   "posRankStd": null,
+   "posRankPpr": null,
+   "injuryStatus": null,
+   "hasStats": true
+  },
   "erick all|TE": {
    "playerId": "erick all|TE",
    "seasonPtsStd": 5.6,
@@ -4474,6 +4488,20 @@
    "projIsFallback": true,
    "posRankStd": null,
    "posRankPpr": null,
+   "injuryStatus": null,
+   "hasStats": true
+  },
+  "theo wease|WR": {
+   "playerId": "theo wease|WR",
+   "seasonPtsStd": 3.7,
+   "seasonPtsPpr": 6.699999999999999,
+   "prevWeekPtsStd": null,
+   "prevWeekPtsPpr": null,
+   "projPtsStd": 4.9,
+   "projPtsPpr": 8.9,
+   "projIsFallback": false,
+   "posRankStd": 70,
+   "posRankPpr": 69,
    "injuryStatus": null,
    "hasStats": true
   },
@@ -5277,20 +5305,6 @@
   },
   "evan svoboda|TE": {
    "playerId": "evan svoboda|TE",
-   "seasonPtsStd": null,
-   "seasonPtsPpr": null,
-   "prevWeekPtsStd": null,
-   "prevWeekPtsPpr": null,
-   "projPtsStd": null,
-   "projPtsPpr": null,
-   "projIsFallback": false,
-   "posRankStd": null,
-   "posRankPpr": null,
-   "injuryStatus": null,
-   "hasStats": false
-  },
-  "ihmir smith marsette|WR": {
-   "playerId": "ihmir smith marsette|WR",
    "seasonPtsStd": null,
    "seasonPtsPpr": null,
    "prevWeekPtsStd": null,
@@ -6420,7 +6434,7 @@
    "projIsFallback": true,
    "posRankStd": 42,
    "posRankPpr": 37,
-   "injuryStatus": "Out",
+   "injuryStatus": "IR",
    "hasStats": true
   },
   "taquan mizzell|RB": {
@@ -10158,7 +10172,7 @@
    "projIsFallback": false,
    "posRankStd": 102,
    "posRankPpr": 91,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "hasStats": true
   },
   "cody white|WR": {
@@ -10256,7 +10270,7 @@
    "projIsFallback": true,
    "posRankStd": 23,
    "posRankPpr": 29,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "hasStats": true
   },
   "spencer rattler|QB": {
@@ -10396,7 +10410,7 @@
    "projIsFallback": true,
    "posRankStd": 52,
    "posRankPpr": 53,
-   "injuryStatus": "Out",
+   "injuryStatus": "IR",
    "hasStats": true
   },
   "tyren montgomery|WR": {
@@ -10704,7 +10718,7 @@
    "projIsFallback": false,
    "posRankStd": null,
    "posRankPpr": null,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "hasStats": false
   },
   "jackson meeks|TE": {
