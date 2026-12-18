@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "builtAt": "2026-12-17T17:50:17.142Z",
- "fetchedAt": "2026-12-17T17:50:16.868Z",
+ "builtAt": "2026-12-18T17:35:14.313Z",
+ "fetchedAt": "2026-12-18T17:35:13.910Z",
  "sources": [
   "fantasypros",
   "espn",
@@ -2123,7 +2123,7 @@
    "depth": 2,
    "bye": 11,
    "tier": 5,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 32,
@@ -3279,7 +3279,7 @@
    "depth": 1,
    "bye": 10,
    "tier": 6,
-   "injuryStatus": "Questionable",
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 57,
@@ -3823,7 +3823,7 @@
    "depth": 1,
    "bye": 8,
    "tier": 5,
-   "injuryStatus": "Questionable",
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 51,
@@ -4639,7 +4639,7 @@
    "depth": 1,
    "bye": 11,
    "tier": 7,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 79,
@@ -4707,7 +4707,7 @@
    "depth": 1,
    "bye": 7,
    "tier": 7,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 83,
@@ -4978,7 +4978,7 @@
    "depth": 1,
    "bye": 9,
    "tier": 7,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 74,
@@ -5517,8 +5517,8 @@
    "name": "Tucker Kraft",
    "team": "GB",
    "pos": "TE",
-   "teamVerified": true,
-   "depth": 4,
+   "teamVerified": false,
+   "depth": null,
    "bye": 11,
    "tier": 7,
    "injuryStatus": "IR",
@@ -5929,7 +5929,7 @@
    "depth": 1,
    "bye": 7,
    "tier": 7,
-   "injuryStatus": "Questionable",
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 70,
@@ -7084,7 +7084,7 @@
    "depth": 1,
    "bye": 5,
    "tier": 8,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 96,
@@ -7492,7 +7492,7 @@
    "depth": 1,
    "bye": 10,
    "tier": 8,
-   "injuryStatus": "Questionable",
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 112
@@ -7898,7 +7898,7 @@
    "depth": 3,
    "bye": 7,
    "tier": 8,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 106,
@@ -9288,7 +9288,7 @@
    "depth": 1,
    "bye": 11,
    "tier": 9,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 131,
@@ -9830,7 +9830,7 @@
    "depth": 3,
    "bye": 8,
    "tier": 9,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 143
@@ -10167,7 +10167,7 @@
    "depth": 3,
    "bye": 6,
    "tier": 9,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 138
@@ -12214,7 +12214,7 @@
    "depth": 2,
    "bye": 13,
    "tier": 9,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 158,
@@ -13515,7 +13515,7 @@
    "depth": 1,
    "bye": 6,
    "tier": 13,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 329
@@ -14213,7 +14213,7 @@
    "depth": 3,
    "bye": 7,
    "tier": 10,
-   "injuryStatus": "Questionable",
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 172
@@ -14802,7 +14802,7 @@
    "depth": 3,
    "bye": 11,
    "tier": 11,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 236
@@ -17112,7 +17112,7 @@
    "depth": null,
    "bye": 8,
    "tier": 11,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 249
@@ -21352,7 +21352,7 @@
    "depth": 3,
    "bye": 10,
    "tier": 15,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 484
@@ -21979,11 +21979,11 @@
     "recTd": null,
     "recTwoPt": null,
     "fumLost": null,
-    "fgm40_49": 1,
+    "fgm40_49": 2,
     "fgm50Plus": 5,
     "fgmiss40_49": 1,
     "fgmiss50Plus": 2,
-    "xpm": 2,
+    "xpm": 9,
     "xpmiss": null,
     "sacks": null,
     "interceptions": null,
@@ -21994,9 +21994,9 @@
     "stTd": null,
     "blkKick": null,
     "safety": null,
-    "ptsStd": 31,
-    "ptsPpr": 31,
-    "ptsHalfPpr": 31
+    "ptsStd": 42,
+    "ptsPpr": 42,
+    "ptsHalfPpr": 42
    }
   },
   {
@@ -25819,7 +25819,7 @@
    "depth": 2,
    "bye": 6,
    "tier": 12,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 274
@@ -26587,7 +26587,7 @@
    "depth": 3,
    "bye": 11,
    "tier": 13,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 347
@@ -27302,7 +27302,7 @@
    "depth": 2,
    "bye": 13,
    "tier": 12,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 299
@@ -29065,7 +29065,7 @@
    "depth": 2,
    "bye": null,
    "tier": 14,
-   "injuryStatus": "Questionable",
+   "injuryStatus": "Doubtful",
    "ranks": {
     "std": {
      "fantasypros": 406
@@ -35149,7 +35149,7 @@
    "depth": 4,
    "bye": 13,
    "tier": 14,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 413
@@ -35277,8 +35277,8 @@
    "name": "Tanner Arkin",
    "team": "GB",
    "pos": "TE",
-   "teamVerified": false,
-   "depth": null,
+   "teamVerified": true,
+   "depth": 3,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -36437,7 +36437,7 @@
    "depth": 1,
    "bye": 11,
    "tier": 13,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 324
@@ -38363,7 +38363,7 @@
    "depth": null,
    "bye": 11,
    "tier": 15,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 508
@@ -39582,7 +39582,7 @@
    "depth": 5,
    "bye": 8,
    "tier": 16,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {},
     "ppr": {
@@ -40666,8 +40666,8 @@
    "name": "Jaleel McLaughlin",
    "team": "LAC",
    "pos": "RB",
-   "teamVerified": true,
-   "depth": 4,
+   "teamVerified": false,
+   "depth": null,
    "bye": 10,
    "tier": 12,
    "injuryStatus": null,
@@ -42194,8 +42194,8 @@
    "name": "Harrison Bryant",
    "team": "IND",
    "pos": "TE",
-   "teamVerified": false,
-   "depth": null,
+   "teamVerified": true,
+   "depth": 5,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -44201,7 +44201,7 @@
    "depth": null,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {},
     "ppr": {
@@ -46818,7 +46818,7 @@
    "team": "LAC",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 5,
+   "depth": 6,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -47883,7 +47883,7 @@
    "depth": 3,
    "bye": null,
    "tier": null,
-   "injuryStatus": "Questionable",
+   "injuryStatus": "Out",
    "ranks": {
     "std": {},
     "ppr": {
@@ -48320,7 +48320,7 @@
    "depth": 4,
    "bye": null,
    "tier": null,
-   "injuryStatus": "Questionable",
+   "injuryStatus": "Out",
    "ranks": {
     "std": {},
     "ppr": {
@@ -49998,7 +49998,7 @@
    "depth": 3,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {},
     "ppr": {
@@ -50669,6 +50669,68 @@
     "ptsStd": null,
     "ptsPpr": null,
     "ptsHalfPpr": null
+   }
+  },
+  {
+   "id": "pierre strong|RB",
+   "name": "Pierre Strong Jr.",
+   "team": "PIT",
+   "pos": "RB",
+   "teamVerified": false,
+   "depth": null,
+   "bye": null,
+   "tier": null,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {},
+    "ppr": {
+     "sleeper": 2189
+    }
+   },
+   "consensus": {
+    "std": null,
+    "ppr": 2189
+   },
+   "adp": {
+    "std": null,
+    "ppr": 682
+   },
+   "posRank": {
+    "std": null,
+    "ppr": null
+   },
+   "rankStdDev": null,
+   "projections": {
+    "passYd": null,
+    "passTd": null,
+    "passInt": null,
+    "passTwoPt": null,
+    "rushYd": 41,
+    "rushTd": null,
+    "rushTwoPt": null,
+    "rec": 2,
+    "recYd": 14,
+    "recTd": null,
+    "recTwoPt": null,
+    "fumLost": null,
+    "fgm40_49": null,
+    "fgm50Plus": null,
+    "fgmiss40_49": null,
+    "fgmiss50Plus": null,
+    "xpm": null,
+    "xpmiss": null,
+    "sacks": null,
+    "interceptions": null,
+    "fumRec": null,
+    "defTd": null,
+    "defKrTd": null,
+    "defPrTd": null,
+    "stTd": null,
+    "blkKick": null,
+    "safety": null,
+    "ptsStd": 5.5,
+    "ptsPpr": 7.5,
+    "ptsHalfPpr": 6.5
    }
   },
   {
@@ -52292,7 +52354,7 @@
    "depth": 9,
    "bye": null,
    "tier": 15,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 466
@@ -52538,8 +52600,8 @@
    "name": "Travis Homer",
    "team": "PIT",
    "pos": "RB",
-   "teamVerified": true,
-   "depth": 5,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": "IR",
@@ -54530,7 +54592,7 @@
    "depth": 6,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {},
     "ppr": {
@@ -55022,7 +55084,7 @@
    "name": "Justin Tucker",
    "team": "KC",
    "pos": "K",
-   "teamVerified": false,
+   "teamVerified": true,
    "depth": null,
    "bye": null,
    "tier": null,
