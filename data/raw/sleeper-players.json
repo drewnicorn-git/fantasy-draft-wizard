@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetchedAt": "2026-12-21T20:57:27.654Z",
+ "fetchedAt": "2026-12-22T19:00:18.195Z",
  "data": {
   "players": [
    {
@@ -680,7 +680,7 @@
     "name": "Harrison Butker",
     "pos": "K",
     "team": "KC",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 9
    },
    {
@@ -1396,6 +1396,14 @@
     "yearsExp": 3
    },
    {
+    "id": "6149",
+    "name": "Darius Slayton",
+    "pos": "WR",
+    "team": "MIN",
+    "injuryStatus": null,
+    "yearsExp": 7
+   },
+   {
     "id": "6154",
     "name": "David Sills V",
     "pos": "WR",
@@ -1552,7 +1560,7 @@
     "name": "Joe Burrow",
     "pos": "QB",
     "team": "CIN",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 6
    },
    {
@@ -1888,7 +1896,7 @@
     "name": "Reggie Gilliam",
     "pos": "RB",
     "team": "NE",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 6
    },
    {
@@ -2048,7 +2056,7 @@
     "name": "Rashod Bateman",
     "pos": "WR",
     "team": "BAL",
-    "injuryStatus": null,
+    "injuryStatus": "NA",
     "yearsExp": 5
    },
    {
@@ -2288,6 +2296,14 @@
     "name": "Brock Wright",
     "pos": "TE",
     "team": "DET",
+    "injuryStatus": null,
+    "yearsExp": 5
+   },
+   {
+    "id": "7922",
+    "name": "Riley Patterson",
+    "pos": "K",
+    "team": "WAS",
     "injuryStatus": null,
     "yearsExp": 5
    },
@@ -2940,14 +2956,6 @@
     "yearsExp": 4
    },
    {
-    "id": "8500",
-    "name": "John FitzPatrick",
-    "pos": "TE",
-    "team": "KC",
-    "injuryStatus": null,
-    "yearsExp": 4
-   },
-   {
     "id": "8523",
     "name": "Nick Muse",
     "pos": "TE",
@@ -3232,7 +3240,7 @@
     "name": "DeMario Douglas",
     "pos": "WR",
     "team": "NE",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 3
    },
    {
@@ -3240,7 +3248,7 @@
     "name": "Tank Dell",
     "pos": "WR",
     "team": "HOU",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 3
    },
    {
@@ -3408,7 +3416,7 @@
     "name": "Xavier Hutchinson",
     "pos": "WR",
     "team": "HOU",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 3
    },
    {
@@ -3441,14 +3449,6 @@
     "pos": "WR",
     "team": "GB",
     "injuryStatus": "IR",
-    "yearsExp": 3
-   },
-   {
-    "id": "10223",
-    "name": "Eric Gray",
-    "pos": "RB",
-    "team": "IND",
-    "injuryStatus": null,
     "yearsExp": 3
    },
    {
@@ -3760,7 +3760,7 @@
     "name": "Tommy DeVito",
     "pos": "QB",
     "team": "NE",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 3
    },
    {
@@ -6408,7 +6408,7 @@
     "name": "Eli Stowers",
     "pos": "TE",
     "team": "PHI",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 0
    },
    {
@@ -6504,7 +6504,7 @@
     "name": "Garrett Nussmeier",
     "pos": "QB",
     "team": "KC",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 0
    },
    {
@@ -7100,6 +7100,14 @@
     "yearsExp": 0
    },
    {
+    "id": "13962",
+    "name": "Cameron Dorner",
+    "pos": "WR",
+    "team": "TEN",
+    "injuryStatus": null,
+    "yearsExp": 0
+   },
+   {
     "id": "13963",
     "name": "Nick DeGennaro",
     "pos": "WR",
@@ -7120,7 +7128,7 @@
     "name": "Drew Stevens",
     "pos": "K",
     "team": "WAS",
-    "injuryStatus": "Out",
+    "injuryStatus": "IR",
     "yearsExp": 0
    },
    {
