@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetchedAt": "2026-12-23T18:52:35.223Z",
+ "fetchedAt": "2026-12-24T18:33:30.746Z",
  "data": {
   "players": [
    {
@@ -73,6 +73,12 @@
     "team": "ARI",
     "pos": "TE",
     "depth": 1
+   },
+   {
+    "name": "Lake McRee",
+    "team": "ARI",
+    "pos": "TE",
+    "depth": 4
    },
    {
     "name": "Kedon Slovis",
@@ -596,12 +602,6 @@
     "depth": 2
    },
    {
-    "name": "Zavier Scott",
-    "team": "CHI",
-    "pos": "RB",
-    "depth": 5
-   },
-   {
     "name": "D'Andre Swift",
     "team": "CHI",
     "pos": "RB",
@@ -770,7 +770,7 @@
     "name": "Malachi Corley",
     "team": "CLE",
     "pos": "WR",
-    "depth": 4
+    "depth": 6
    },
    {
     "name": "Harold Fannin Jr.",
@@ -842,7 +842,7 @@
     "name": "Tylan Wallace",
     "team": "CLE",
     "pos": "WR",
-    "depth": 6
+    "depth": 4
    },
    {
     "name": "Blake Whiteheart",
@@ -866,12 +866,6 @@
     "team": "DAL",
     "pos": "WR",
     "depth": 6
-   },
-   {
-    "name": "Jake Ferguson",
-    "team": "DAL",
-    "pos": "TE",
-    "depth": 4
    },
    {
     "name": "Ryan Flournoy",
@@ -942,11 +936,6 @@
     "team": "DAL",
     "pos": "WR",
     "depth": 4
-   },
-   {
-    "name": "Marquez Valdes-Scantling",
-    "team": "DAL",
-    "pos": "WR"
    },
    {
     "name": "Javonte Williams",
@@ -1075,11 +1064,6 @@
     "team": "DEN",
     "pos": "DST",
     "depth": 1
-   },
-   {
-    "name": "DeAndre Carter",
-    "team": "DET",
-    "pos": "WR"
    },
    {
     "name": "Tyler Conklin",
@@ -2342,6 +2326,11 @@
     "depth": 1
    },
    {
+    "name": "Jack Westover",
+    "team": "NE",
+    "pos": "TE"
+   },
+   {
     "name": "Kyle Williams",
     "team": "NE",
     "pos": "WR",
@@ -2702,16 +2691,10 @@
     "depth": 1
    },
    {
-    "name": "Saquon Barkley",
-    "team": "PHI",
-    "pos": "RB",
-    "depth": 1
-   },
-   {
     "name": "Tank Bigsby",
     "team": "PHI",
     "pos": "RB",
-    "depth": 3
+    "depth": 1
    },
    {
     "name": "Grant Calcaterra",
@@ -2734,7 +2717,8 @@
    {
     "name": "AJ Dillon",
     "team": "PHI",
-    "pos": "RB"
+    "pos": "RB",
+    "depth": 3
    },
    {
     "name": "Zach Ertz",
@@ -2759,12 +2743,6 @@
     "team": "PHI",
     "pos": "QB",
     "depth": 1
-   },
-   {
-    "name": "Joe Milton III",
-    "team": "PHI",
-    "pos": "QB",
-    "depth": 4
    },
    {
     "name": "Elijah Moore",
@@ -3184,12 +3162,6 @@
     "depth": 1
    },
    {
-    "name": "Kameron Johnson",
-    "team": "TB",
-    "pos": "WR",
-    "depth": 6
-   },
-   {
     "name": "Tez Johnson",
     "team": "TB",
     "pos": "WR",
@@ -3218,6 +3190,12 @@
     "team": "TB",
     "pos": "TE",
     "depth": 1
+   },
+   {
+    "name": "Craig Reynolds",
+    "team": "TB",
+    "pos": "RB",
+    "depth": 4
    },
    {
     "name": "Bauer Sharp",
