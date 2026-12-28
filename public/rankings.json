@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "builtAt": "2026-12-27T17:55:48.211Z",
- "fetchedAt": "2026-12-27T17:55:47.810Z",
+ "builtAt": "2026-12-28T22:13:43.840Z",
+ "fetchedAt": "2026-12-28T22:13:43.508Z",
  "sources": [
   "fantasypros",
   "espn",
@@ -562,7 +562,7 @@
    "depth": 1,
    "bye": 14,
    "tier": 2,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 9,
@@ -2055,7 +2055,7 @@
    "depth": 1,
    "bye": 13,
    "tier": 4,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 52,
@@ -3072,7 +3072,7 @@
    "team": "NE",
    "pos": "QB",
    "teamVerified": true,
-   "depth": 3,
+   "depth": 1,
    "bye": 11,
    "tier": 5,
    "injuryStatus": "Out",
@@ -3344,7 +3344,7 @@
    "team": "TB",
    "pos": "RB",
    "teamVerified": true,
-   "depth": 5,
+   "depth": 4,
    "bye": 10,
    "tier": 6,
    "injuryStatus": "Out",
@@ -5315,7 +5315,7 @@
    "team": "PIT",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 3,
+   "depth": 4,
    "bye": 9,
    "tier": 7,
    "injuryStatus": null,
@@ -5453,7 +5453,7 @@
    "depth": 3,
    "bye": 7,
    "tier": 7,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 73,
@@ -5926,7 +5926,7 @@
    "team": "TB",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 5,
+   "depth": 3,
    "bye": 10,
    "tier": 7,
    "injuryStatus": null,
@@ -7081,7 +7081,7 @@
    "team": "MIN",
    "pos": "RB",
    "teamVerified": true,
-   "depth": 2,
+   "depth": 1,
    "bye": 6,
    "tier": 8,
    "injuryStatus": null,
@@ -8031,7 +8031,7 @@
    "team": "MIN",
    "pos": "RB",
    "teamVerified": true,
-   "depth": 1,
+   "depth": 2,
    "bye": 6,
    "tier": 8,
    "injuryStatus": null,
@@ -8976,39 +8976,6 @@
     "ptsPpr": 149,
     "ptsHalfPpr": 137
    }
-  },
-  {
-   "id": "jauan jennings|WR",
-   "name": "Jauan Jennings",
-   "team": "MIN",
-   "pos": "WR",
-   "teamVerified": false,
-   "depth": null,
-   "bye": 6,
-   "tier": 9,
-   "injuryStatus": null,
-   "ranks": {
-    "std": {
-     "fantasypros": 152
-    },
-    "ppr": {
-     "fantasypros": 148
-    }
-   },
-   "consensus": {
-    "std": 152,
-    "ppr": 148
-   },
-   "adp": {
-    "std": 152,
-    "ppr": 148
-   },
-   "posRank": {
-    "std": 56,
-    "ppr": 56
-   },
-   "rankStdDev": 29.71,
-   "projections": null
   },
   {
    "id": "tyjae spears|RB",
@@ -10092,6 +10059,40 @@
    }
   },
   {
+   "id": "jauan jennings|WR",
+   "name": "Jauan Jennings",
+   "team": "WAS",
+   "pos": "WR",
+   "teamVerified": false,
+   "depth": null,
+   "bye": 7,
+   "tier": 9,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {
+     "fantasypros": 152
+    },
+    "ppr": {
+     "fantasypros": 148,
+     "ffc": 184
+    }
+   },
+   "consensus": {
+    "std": 152,
+    "ppr": 166
+   },
+   "adp": {
+    "std": 152,
+    "ppr": 161.5
+   },
+   "posRank": {
+    "std": 56,
+    "ppr": 56
+   },
+   "rankStdDev": 29.71,
+   "projections": null
+  },
+  {
    "id": "juwan johnson|TE",
    "name": "Juwan Johnson",
    "team": "NO",
@@ -10298,7 +10299,7 @@
    "team": "TB",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 3,
+   "depth": 5,
    "bye": 10,
    "tier": 9,
    "injuryStatus": null,
@@ -10369,7 +10370,7 @@
    "depth": 2,
    "bye": 11,
    "tier": 9,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 162
@@ -10672,7 +10673,7 @@
    "depth": 2,
    "bye": 13,
    "tier": 11,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 203,
@@ -11273,7 +11274,7 @@
    "depth": 1,
    "bye": 6,
    "tier": 8,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 132
@@ -12480,7 +12481,7 @@
    "depth": null,
    "bye": 5,
    "tier": 11,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 241
@@ -16714,7 +16715,7 @@
    "team": "MIA",
    "pos": "RB",
    "teamVerified": true,
-   "depth": 2,
+   "depth": 3,
    "bye": 6,
    "tier": 11,
    "injuryStatus": null,
@@ -17566,7 +17567,7 @@
    "team": "MIA",
    "pos": "RB",
    "teamVerified": true,
-   "depth": 3,
+   "depth": 2,
    "bye": 7,
    "tier": 11,
    "injuryStatus": null,
@@ -19239,7 +19240,7 @@
    "depth": 1,
    "bye": 11,
    "tier": 11,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 246
@@ -20255,7 +20256,7 @@
    "team": "MIA",
    "pos": "RB",
    "teamVerified": true,
-   "depth": 4,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": "Out",
@@ -25512,7 +25513,7 @@
    "depth": 3,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {},
     "ppr": {
@@ -26848,7 +26849,7 @@
    "depth": 1,
    "bye": 13,
    "tier": 11,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 235
@@ -32012,7 +32013,7 @@
    "team": "NYJ",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 6,
+   "depth": 7,
    "bye": null,
    "tier": null,
    "injuryStatus": "Out",
@@ -32608,7 +32609,7 @@
    "team": "NYJ",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 7,
+   "depth": 6,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -32701,7 +32702,7 @@
    "team": "PHI",
    "pos": "TE",
    "teamVerified": true,
-   "depth": 3,
+   "depth": 4,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -34895,7 +34896,7 @@
    "depth": 2,
    "bye": 11,
    "tier": 15,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 439
@@ -37598,7 +37599,7 @@
    "team": "PIT",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 4,
+   "depth": 3,
    "bye": 9,
    "tier": 16,
    "injuryStatus": null,
@@ -37667,7 +37668,7 @@
    "depth": 2,
    "bye": 14,
    "tier": 15,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 498
@@ -40091,7 +40092,7 @@
    "team": "WAS",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 7,
+   "depth": 4,
    "bye": 7,
    "tier": 15,
    "injuryStatus": null,
@@ -40156,7 +40157,7 @@
    "team": "MIA",
    "pos": "TE",
    "teamVerified": true,
-   "depth": 3,
+   "depth": null,
    "bye": 10,
    "tier": 14,
    "injuryStatus": null,
@@ -40677,7 +40678,7 @@
    "depth": 6,
    "bye": 13,
    "tier": 14,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 357
@@ -41308,7 +41309,7 @@
    "team": "PHI",
    "pos": "TE",
    "teamVerified": true,
-   "depth": 5,
+   "depth": 3,
    "bye": null,
    "tier": 14,
    "injuryStatus": null,
@@ -42767,7 +42768,7 @@
    "team": "NE",
    "pos": "QB",
    "teamVerified": true,
-   "depth": 1,
+   "depth": 2,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -46009,7 +46010,7 @@
    "team": "PIT",
    "pos": "QB",
    "teamVerified": true,
-   "depth": 2,
+   "depth": 1,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -46447,7 +46448,7 @@
    "team": "WAS",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 4,
+   "depth": 7,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -47449,7 +47450,7 @@
    "depth": 4,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {},
     "ppr": {
@@ -49009,7 +49010,7 @@
    "depth": 3,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {},
     "ppr": {
@@ -49939,7 +49940,7 @@
    "depth": 3,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {},
     "ppr": {
@@ -51238,7 +51239,7 @@
    "team": "PHI",
    "pos": "TE",
    "teamVerified": true,
-   "depth": 4,
+   "depth": 5,
    "bye": null,
    "tier": null,
    "injuryStatus": "Out",
@@ -55212,7 +55213,7 @@
    "team": "PIT",
    "pos": "QB",
    "teamVerified": true,
-   "depth": 1,
+   "depth": 2,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
