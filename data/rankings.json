@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "builtAt": "2026-12-28T22:13:43.840Z",
- "fetchedAt": "2026-12-28T22:13:43.508Z",
+ "builtAt": "2026-12-29T19:47:53.270Z",
+ "fetchedAt": "2026-12-29T19:47:52.848Z",
  "sources": [
   "fantasypros",
   "espn",
@@ -18,7 +18,7 @@
    "depth": 1,
    "bye": 6,
    "tier": 1,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 1,
@@ -426,7 +426,7 @@
    "depth": 1,
    "bye": 6,
    "tier": 2,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 6,
@@ -8102,7 +8102,7 @@
    "depth": 2,
    "bye": 5,
    "tier": 8,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 117,
@@ -10059,40 +10059,6 @@
    }
   },
   {
-   "id": "jauan jennings|WR",
-   "name": "Jauan Jennings",
-   "team": "WAS",
-   "pos": "WR",
-   "teamVerified": false,
-   "depth": null,
-   "bye": 7,
-   "tier": 9,
-   "injuryStatus": null,
-   "ranks": {
-    "std": {
-     "fantasypros": 152
-    },
-    "ppr": {
-     "fantasypros": 148,
-     "ffc": 184
-    }
-   },
-   "consensus": {
-    "std": 152,
-    "ppr": 166
-   },
-   "adp": {
-    "std": 152,
-    "ppr": 161.5
-   },
-   "posRank": {
-    "std": 56,
-    "ppr": 56
-   },
-   "rankStdDev": 29.71,
-   "projections": null
-  },
-  {
    "id": "juwan johnson|TE",
    "name": "Juwan Johnson",
    "team": "NO",
@@ -10168,7 +10134,7 @@
    "depth": 3,
    "bye": 6,
    "tier": 9,
-   "injuryStatus": "Questionable",
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 138
@@ -11068,8 +11034,8 @@
    "name": "Daniel Jones",
    "team": "ATL",
    "pos": "QB",
-   "teamVerified": true,
-   "depth": 1,
+   "teamVerified": false,
+   "depth": null,
    "bye": 11,
    "tier": 9,
    "injuryStatus": null,
@@ -11266,15 +11232,81 @@
    }
   },
   {
+   "id": "jauan jennings|WR",
+   "name": "Jauan Jennings",
+   "team": "WAS",
+   "pos": "WR",
+   "teamVerified": false,
+   "depth": null,
+   "bye": 7,
+   "tier": 9,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {
+     "fantasypros": 152
+    },
+    "ppr": {
+     "fantasypros": 148,
+     "sleeper": 213,
+     "ffc": 184
+    }
+   },
+   "consensus": {
+    "std": 152,
+    "ppr": 182
+   },
+   "adp": {
+    "std": 123.2,
+    "ppr": 212.8
+   },
+   "posRank": {
+    "std": 56,
+    "ppr": 56
+   },
+   "rankStdDev": 29.71,
+   "projections": {
+    "passYd": null,
+    "passTd": null,
+    "passInt": null,
+    "passTwoPt": null,
+    "rushYd": null,
+    "rushTd": null,
+    "rushTwoPt": null,
+    "rec": 39,
+    "recYd": 487,
+    "recTd": 3,
+    "recTwoPt": null,
+    "fumLost": null,
+    "fgm40_49": null,
+    "fgm50Plus": null,
+    "fgmiss40_49": null,
+    "fgmiss50Plus": null,
+    "xpm": null,
+    "xpmiss": null,
+    "sacks": null,
+    "interceptions": null,
+    "fumRec": null,
+    "defTd": null,
+    "defKrTd": null,
+    "defPrTd": null,
+    "stTd": null,
+    "blkKick": null,
+    "safety": null,
+    "ptsStd": 66.7,
+    "ptsPpr": 105.7,
+    "ptsHalfPpr": 86.2
+   }
+  },
+  {
    "id": "malik willis|QB",
    "name": "Malik Willis",
    "team": "MIA",
    "pos": "QB",
    "teamVerified": true,
-   "depth": 1,
+   "depth": 3,
    "bye": 6,
    "tier": 8,
-   "injuryStatus": "Questionable",
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 132
@@ -14014,7 +14046,7 @@
    "team": "BAL",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 7,
+   "depth": 5,
    "bye": 13,
    "tier": 11,
    "injuryStatus": "NA",
@@ -15500,7 +15532,7 @@
    "depth": 3,
    "bye": 6,
    "tier": 10,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 197
@@ -18943,7 +18975,7 @@
    "depth": 1,
    "bye": 6,
    "tier": 13,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 326
@@ -20255,11 +20287,11 @@
    "name": "Carlos Washington Jr.",
    "team": "MIA",
    "pos": "RB",
-   "teamVerified": true,
+   "teamVerified": false,
    "depth": null,
    "bye": null,
    "tier": null,
-   "injuryStatus": "Out",
+   "injuryStatus": null,
    "ranks": {
     "std": {},
     "ppr": {
@@ -21711,7 +21743,7 @@
    "team": "TEN",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 7,
+   "depth": 5,
    "bye": 9,
    "tier": 11,
    "injuryStatus": "IR",
@@ -22068,7 +22100,7 @@
    "name": "Ben Sauls",
    "team": "NYG",
    "pos": "K",
-   "teamVerified": false,
+   "teamVerified": true,
    "depth": null,
    "bye": 8,
    "tier": 14,
@@ -22331,7 +22363,7 @@
    "depth": null,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {},
     "ppr": {
@@ -24282,7 +24314,7 @@
    "team": "MIA",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 6,
+   "depth": 5,
    "bye": null,
    "tier": null,
    "injuryStatus": "Out",
@@ -25886,7 +25918,7 @@
    "depth": 2,
    "bye": 6,
    "tier": 12,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 274
@@ -26267,8 +26299,8 @@
    "name": "Cedrick Wilson Jr.",
    "team": "DET",
    "pos": "WR",
-   "teamVerified": false,
-   "depth": null,
+   "teamVerified": true,
+   "depth": 6,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -31100,8 +31132,8 @@
    "name": "Nick DeGennaro",
    "team": "WAS",
    "pos": "WR",
-   "teamVerified": true,
-   "depth": 9,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -31350,11 +31382,11 @@
   },
   {
    "id": "phillip dorsett|WR",
-   "name": "Phillip Dorsett II",
+   "name": "Phillip Dorsett",
    "team": "ARI",
    "pos": "WR",
-   "teamVerified": true,
-   "depth": 6,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -32325,8 +32357,8 @@
    "name": "Antwane Wells Jr.",
    "team": "ATL",
    "pos": "WR",
-   "teamVerified": true,
-   "depth": 6,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -32515,7 +32547,7 @@
    "team": "MIA",
    "pos": "QB",
    "teamVerified": true,
-   "depth": 2,
+   "depth": 1,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -36183,7 +36215,7 @@
    "team": "WAS",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 6,
+   "depth": 9,
    "bye": 7,
    "tier": 14,
    "injuryStatus": "IR",
@@ -37023,7 +37055,7 @@
    "depth": 4,
    "bye": 8,
    "tier": 16,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {},
     "ppr": {
@@ -37665,7 +37697,7 @@
    "team": "DAL",
    "pos": "TE",
    "teamVerified": true,
-   "depth": 2,
+   "depth": 4,
    "bye": 14,
    "tier": 15,
    "injuryStatus": "Out",
@@ -37792,8 +37824,8 @@
    "name": "David Moore",
    "team": "CAR",
    "pos": "WR",
-   "teamVerified": true,
-   "depth": 6,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -40156,7 +40188,7 @@
    "name": "Justin Joly",
    "team": "MIA",
    "pos": "TE",
-   "teamVerified": true,
+   "teamVerified": false,
    "depth": null,
    "bye": 10,
    "tier": 14,
@@ -42261,8 +42293,8 @@
    "name": "Zamir White",
    "team": "NO",
    "pos": "RB",
-   "teamVerified": true,
-   "depth": 4,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -42948,6 +42980,68 @@
     "ptsStd": 12.5,
     "ptsPpr": 12.5,
     "ptsHalfPpr": 12.5
+   }
+  },
+  {
+   "id": "zach davidson|TE",
+   "name": "Zach Davidson",
+   "team": "BUF",
+   "pos": "TE",
+   "teamVerified": true,
+   "depth": 5,
+   "bye": null,
+   "tier": null,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {},
+    "ppr": {
+     "sleeper": 1598
+    }
+   },
+   "consensus": {
+    "std": null,
+    "ppr": 1598
+   },
+   "adp": {
+    "std": null,
+    "ppr": 635.3
+   },
+   "posRank": {
+    "std": null,
+    "ppr": null
+   },
+   "rankStdDev": null,
+   "projections": {
+    "passYd": null,
+    "passTd": null,
+    "passInt": null,
+    "passTwoPt": null,
+    "rushYd": null,
+    "rushTd": null,
+    "rushTwoPt": null,
+    "rec": null,
+    "recYd": null,
+    "recTd": null,
+    "recTwoPt": null,
+    "fumLost": null,
+    "fgm40_49": null,
+    "fgm50Plus": null,
+    "fgmiss40_49": null,
+    "fgmiss50Plus": null,
+    "xpm": null,
+    "xpmiss": null,
+    "sacks": null,
+    "interceptions": null,
+    "fumRec": null,
+    "defTd": null,
+    "defKrTd": null,
+    "defPrTd": null,
+    "stTd": null,
+    "blkKick": null,
+    "safety": null,
+    "ptsStd": null,
+    "ptsPpr": null,
+    "ptsHalfPpr": null
    }
   },
   {
@@ -44699,8 +44793,8 @@
    "name": "Gage Larvadain",
    "team": "BAL",
    "pos": "WR",
-   "teamVerified": true,
-   "depth": 6,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -46448,7 +46542,7 @@
    "team": "WAS",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 7,
+   "depth": 6,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -46823,7 +46917,7 @@
    "team": "LAC",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 6,
+   "depth": 5,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -47628,6 +47722,68 @@
     "ptsStd": 2.6,
     "ptsPpr": 4.6,
     "ptsHalfPpr": 3.6
+   }
+  },
+  {
+   "id": "octavian smith|WR",
+   "name": "Octavian Smith Jr.",
+   "team": "BAL",
+   "pos": "WR",
+   "teamVerified": false,
+   "depth": null,
+   "bye": null,
+   "tier": null,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {},
+    "ppr": {
+     "sleeper": 1932
+    }
+   },
+   "consensus": {
+    "std": null,
+    "ppr": 1932
+   },
+   "adp": {
+    "std": null,
+    "ppr": 663
+   },
+   "posRank": {
+    "std": null,
+    "ppr": null
+   },
+   "rankStdDev": null,
+   "projections": {
+    "passYd": null,
+    "passTd": null,
+    "passInt": null,
+    "passTwoPt": null,
+    "rushYd": null,
+    "rushTd": null,
+    "rushTwoPt": null,
+    "rec": null,
+    "recYd": null,
+    "recTd": null,
+    "recTwoPt": null,
+    "fumLost": null,
+    "fgm40_49": null,
+    "fgm50Plus": null,
+    "fgmiss40_49": null,
+    "fgmiss50Plus": null,
+    "xpm": null,
+    "xpmiss": null,
+    "sacks": null,
+    "interceptions": null,
+    "fumRec": null,
+    "defTd": null,
+    "defKrTd": null,
+    "defPrTd": null,
+    "stTd": null,
+    "blkKick": null,
+    "safety": null,
+    "ptsStd": null,
+    "ptsPpr": null,
+    "ptsHalfPpr": null
    }
   },
   {
@@ -48820,8 +48976,8 @@
    "name": "Lucky Jackson",
    "team": "DET",
    "pos": "WR",
-   "teamVerified": false,
-   "depth": null,
+   "teamVerified": true,
+   "depth": 8,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -48944,8 +49100,8 @@
    "name": "Tyren Montgomery",
    "team": "TEN",
    "pos": "WR",
-   "teamVerified": true,
-   "depth": 8,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -50122,8 +50278,8 @@
    "name": "Tre Watson",
    "team": "MIA",
    "pos": "TE",
-   "teamVerified": false,
-   "depth": null,
+   "teamVerified": true,
+   "depth": 3,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -51300,8 +51456,8 @@
    "name": "AJ Henning",
    "team": "MIA",
    "pos": "WR",
-   "teamVerified": true,
-   "depth": 7,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -51486,8 +51642,8 @@
    "name": "Kendall Milton",
    "team": "CIN",
    "pos": "RB",
-   "teamVerified": true,
-   "depth": 4,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -51920,8 +52076,8 @@
    "name": "Kalel Mullings",
    "team": "TEN",
    "pos": "RB",
-   "teamVerified": true,
-   "depth": 4,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -52107,7 +52263,7 @@
    "team": "ARI",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 7,
+   "depth": 5,
    "bye": null,
    "tier": null,
    "injuryStatus": "IR",
