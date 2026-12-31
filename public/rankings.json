@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "builtAt": "2026-12-30T23:31:20.359Z",
- "fetchedAt": "2026-12-30T23:31:19.945Z",
+ "builtAt": "2026-12-31T19:41:59.364Z",
+ "fetchedAt": "2026-12-31T19:41:59.030Z",
  "sources": [
   "fantasypros",
   "espn",
@@ -8714,7 +8714,7 @@
    "depth": 1,
    "bye": 8,
    "tier": 9,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 130,
@@ -17178,7 +17178,7 @@
    "depth": null,
    "bye": 8,
    "tier": 11,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 249
@@ -17404,7 +17404,7 @@
    "depth": 2,
    "bye": 11,
    "tier": 10,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 173
@@ -17868,7 +17868,7 @@
    "depth": 3,
    "bye": 8,
    "tier": 10,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 206
@@ -20280,6 +20280,68 @@
     "ptsStd": 19.8,
     "ptsPpr": 33.8,
     "ptsHalfPpr": 26.8
+   }
+  },
+  {
+   "id": "carlos washington|RB",
+   "name": "Carlos Washington Jr.",
+   "team": "MIA",
+   "pos": "RB",
+   "teamVerified": false,
+   "depth": null,
+   "bye": null,
+   "tier": null,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {},
+    "ppr": {
+     "sleeper": 413
+    }
+   },
+   "consensus": {
+    "std": null,
+    "ppr": 413
+   },
+   "adp": {
+    "std": null,
+    "ppr": 270
+   },
+   "posRank": {
+    "std": null,
+    "ppr": null
+   },
+   "rankStdDev": null,
+   "projections": {
+    "passYd": null,
+    "passTd": null,
+    "passInt": null,
+    "passTwoPt": null,
+    "rushYd": null,
+    "rushTd": null,
+    "rushTwoPt": null,
+    "rec": null,
+    "recYd": null,
+    "recTd": null,
+    "recTwoPt": null,
+    "fumLost": null,
+    "fgm40_49": null,
+    "fgm50Plus": null,
+    "fgmiss40_49": null,
+    "fgmiss50Plus": null,
+    "xpm": null,
+    "xpmiss": null,
+    "sacks": null,
+    "interceptions": null,
+    "fumRec": null,
+    "defTd": null,
+    "defKrTd": null,
+    "defPrTd": null,
+    "stTd": null,
+    "blkKick": null,
+    "safety": null,
+    "ptsStd": null,
+    "ptsPpr": null,
+    "ptsHalfPpr": null
    }
   },
   {
@@ -23770,68 +23832,6 @@
    }
   },
   {
-   "id": "malik heath|WR",
-   "name": "Malik Heath",
-   "team": "WAS",
-   "pos": "WR",
-   "teamVerified": false,
-   "depth": null,
-   "bye": null,
-   "tier": null,
-   "injuryStatus": null,
-   "ranks": {
-    "std": {},
-    "ppr": {
-     "sleeper": 750
-    }
-   },
-   "consensus": {
-    "std": null,
-    "ppr": 750
-   },
-   "adp": {
-    "std": null,
-    "ppr": 419
-   },
-   "posRank": {
-    "std": null,
-    "ppr": null
-   },
-   "rankStdDev": null,
-   "projections": {
-    "passYd": null,
-    "passTd": null,
-    "passInt": null,
-    "passTwoPt": null,
-    "rushYd": null,
-    "rushTd": null,
-    "rushTwoPt": null,
-    "rec": null,
-    "recYd": null,
-    "recTd": null,
-    "recTwoPt": null,
-    "fumLost": null,
-    "fgm40_49": null,
-    "fgm50Plus": null,
-    "fgmiss40_49": null,
-    "fgmiss50Plus": null,
-    "xpm": null,
-    "xpmiss": null,
-    "sacks": null,
-    "interceptions": null,
-    "fumRec": null,
-    "defTd": null,
-    "defKrTd": null,
-    "defPrTd": null,
-    "stTd": null,
-    "blkKick": null,
-    "safety": null,
-    "ptsStd": null,
-    "ptsPpr": null,
-    "ptsHalfPpr": null
-   }
-  },
-  {
    "id": "hunter luepke|RB",
    "name": "Hunter Luepke",
    "team": "DAL",
@@ -25791,7 +25791,7 @@
    "team": "TEN",
    "pos": "TE",
    "teamVerified": true,
-   "depth": 4,
+   "depth": 3,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -33119,7 +33119,7 @@
    "depth": 3,
    "bye": 7,
    "tier": 13,
-   "injuryStatus": "Questionable",
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 349
@@ -40251,7 +40251,7 @@
    "team": "TEN",
    "pos": "TE",
    "teamVerified": true,
-   "depth": 3,
+   "depth": 4,
    "bye": 10,
    "tier": 14,
    "injuryStatus": null,
@@ -46974,68 +46974,6 @@
    }
   },
   {
-   "id": "michael badgley|K",
-   "name": "Michael Badgley",
-   "team": "PIT",
-   "pos": "K",
-   "teamVerified": false,
-   "depth": null,
-   "bye": null,
-   "tier": null,
-   "injuryStatus": null,
-   "ranks": {
-    "std": {},
-    "ppr": {
-     "sleeper": 1892
-    }
-   },
-   "consensus": {
-    "std": null,
-    "ppr": 1892
-   },
-   "adp": {
-    "std": null,
-    "ppr": 660.1
-   },
-   "posRank": {
-    "std": null,
-    "ppr": null
-   },
-   "rankStdDev": null,
-   "projections": {
-    "passYd": null,
-    "passTd": null,
-    "passInt": null,
-    "passTwoPt": null,
-    "rushYd": null,
-    "rushTd": null,
-    "rushTwoPt": null,
-    "rec": null,
-    "recYd": null,
-    "recTd": null,
-    "recTwoPt": null,
-    "fumLost": null,
-    "fgm40_49": 8,
-    "fgm50Plus": 1,
-    "fgmiss40_49": 2,
-    "fgmiss50Plus": 1,
-    "xpm": 37,
-    "xpmiss": 1,
-    "sacks": null,
-    "interceptions": null,
-    "fumRec": null,
-    "defTd": null,
-    "defKrTd": null,
-    "defPrTd": null,
-    "stTd": null,
-    "blkKick": null,
-    "safety": null,
-    "ptsStd": 73,
-    "ptsPpr": 73,
-    "ptsHalfPpr": 73
-   }
-  },
-  {
    "id": "keandre lambert smith|WR",
    "name": "KeAndre Lambert-Smith",
    "team": "LAC",
@@ -49902,6 +49840,68 @@
    }
   },
   {
+   "id": "jacob de jesus|WR",
+   "name": "Jacob De Jesus",
+   "team": "SEA",
+   "pos": "WR",
+   "teamVerified": false,
+   "depth": null,
+   "bye": null,
+   "tier": null,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {},
+    "ppr": {
+     "sleeper": 2063
+    }
+   },
+   "consensus": {
+    "std": null,
+    "ppr": 2063
+   },
+   "adp": {
+    "std": null,
+    "ppr": 671.9
+   },
+   "posRank": {
+    "std": null,
+    "ppr": null
+   },
+   "rankStdDev": null,
+   "projections": {
+    "passYd": null,
+    "passTd": null,
+    "passInt": null,
+    "passTwoPt": null,
+    "rushYd": null,
+    "rushTd": null,
+    "rushTwoPt": null,
+    "rec": null,
+    "recYd": null,
+    "recTd": null,
+    "recTwoPt": null,
+    "fumLost": null,
+    "fgm40_49": null,
+    "fgm50Plus": null,
+    "fgmiss40_49": null,
+    "fgmiss50Plus": null,
+    "xpm": null,
+    "xpmiss": null,
+    "sacks": null,
+    "interceptions": null,
+    "fumRec": null,
+    "defTd": null,
+    "defKrTd": null,
+    "defPrTd": null,
+    "stTd": null,
+    "blkKick": null,
+    "safety": null,
+    "ptsStd": null,
+    "ptsPpr": null,
+    "ptsHalfPpr": null
+   }
+  },
+  {
    "id": "brayden willis|TE",
    "name": "Brayden Willis",
    "team": "SF",
@@ -51598,68 +51598,6 @@
    "adp": {
     "std": null,
     "ppr": 686.6
-   },
-   "posRank": {
-    "std": null,
-    "ppr": null
-   },
-   "rankStdDev": null,
-   "projections": {
-    "passYd": null,
-    "passTd": null,
-    "passInt": null,
-    "passTwoPt": null,
-    "rushYd": null,
-    "rushTd": null,
-    "rushTwoPt": null,
-    "rec": null,
-    "recYd": null,
-    "recTd": null,
-    "recTwoPt": null,
-    "fumLost": null,
-    "fgm40_49": null,
-    "fgm50Plus": null,
-    "fgmiss40_49": null,
-    "fgmiss50Plus": null,
-    "xpm": null,
-    "xpmiss": null,
-    "sacks": null,
-    "interceptions": null,
-    "fumRec": null,
-    "defTd": null,
-    "defKrTd": null,
-    "defPrTd": null,
-    "stTd": null,
-    "blkKick": null,
-    "safety": null,
-    "ptsStd": null,
-    "ptsPpr": null,
-    "ptsHalfPpr": null
-   }
-  },
-  {
-   "id": "ian wheeler|RB",
-   "name": "Ian Wheeler",
-   "team": "LAC",
-   "pos": "RB",
-   "teamVerified": false,
-   "depth": null,
-   "bye": null,
-   "tier": null,
-   "injuryStatus": null,
-   "ranks": {
-    "std": {},
-    "ppr": {
-     "sleeper": 2264
-    }
-   },
-   "consensus": {
-    "std": null,
-    "ppr": 2264
-   },
-   "adp": {
-    "std": null,
-    "ppr": 687.3
    },
    "posRank": {
     "std": null,
@@ -54811,7 +54749,7 @@
    "team": "MIN",
    "pos": "QB",
    "teamVerified": true,
-   "depth": 3,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,

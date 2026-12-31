@@ -1,13 +1,13 @@
 {
  "season": 2026,
- "builtAt": "2026-12-30T23:31:24.600Z",
- "fetchedAt": "2026-12-30T23:31:24.600Z",
+ "builtAt": "2026-12-31T19:42:03.455Z",
+ "fetchedAt": "2026-12-31T19:42:03.455Z",
  "currentWeek": 16,
  "projectionWeek": 17,
  "matchStats": {
-  "pool": 886,
-  "matched": 852,
-  "withStats": 655,
+  "pool": 885,
+  "matched": 851,
+  "withStats": 653,
   "matchPct": 96.2
  },
  "players": {
@@ -1814,7 +1814,7 @@
    "projIsFallback": true,
    "posRankStd": 28,
    "posRankPpr": 27,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "hasStats": true
   },
   "HOU|DST": {
@@ -3550,7 +3550,7 @@
    "projIsFallback": false,
    "posRankStd": null,
    "posRankPpr": null,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "hasStats": true
   },
   "al riles|WR": {
@@ -3592,7 +3592,7 @@
    "projIsFallback": true,
    "posRankStd": 17,
    "posRankPpr": 16,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "hasStats": true
   },
   "kendre miller|RB": {
@@ -3690,7 +3690,7 @@
    "projIsFallback": true,
    "posRankStd": 18,
    "posRankPpr": 20,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "hasStats": true
   },
   "jelani woods|TE": {
@@ -4225,6 +4225,20 @@
    "injuryStatus": null,
    "hasStats": true
   },
+  "carlos washington|RB": {
+   "playerId": "carlos washington|RB",
+   "seasonPtsStd": 1.5,
+   "seasonPtsPpr": 3.5,
+   "prevWeekPtsStd": null,
+   "prevWeekPtsPpr": null,
+   "projPtsStd": 0.09375,
+   "projPtsPpr": 0.21875,
+   "projIsFallback": true,
+   "posRankStd": 65,
+   "posRankPpr": 61,
+   "injuryStatus": null,
+   "hasStats": true
+  },
   "ty chandler|RB": {
    "playerId": "ty chandler|RB",
    "seasonPtsStd": null,
@@ -4238,20 +4252,6 @@
    "posRankPpr": null,
    "injuryStatus": "IR",
    "hasStats": false
-  },
-  "mitch tinsley|WR": {
-   "playerId": "mitch tinsley|WR",
-   "seasonPtsStd": 6.400000000000001,
-   "seasonPtsPpr": 12.4,
-   "prevWeekPtsStd": 0.4,
-   "prevWeekPtsPpr": 1.4,
-   "projPtsStd": 0.4000000000000001,
-   "projPtsPpr": 0.775,
-   "projIsFallback": true,
-   "posRankStd": 100,
-   "posRankPpr": 100,
-   "injuryStatus": null,
-   "hasStats": true
   },
   "NYJ|DST": {
    "playerId": "NYJ|DST",
@@ -6966,7 +6966,7 @@
    "projIsFallback": false,
    "posRankStd": 29,
    "posRankPpr": 33,
-   "injuryStatus": "Questionable",
+   "injuryStatus": "Out",
    "hasStats": true
   },
   "brandon mcmanus|K": {
@@ -9013,20 +9013,6 @@
    "injuryStatus": null,
    "hasStats": true
   },
-  "brandon johnson|WR": {
-   "playerId": "brandon johnson|WR",
-   "seasonPtsStd": 0.9,
-   "seasonPtsPpr": 1.9,
-   "prevWeekPtsStd": null,
-   "prevWeekPtsPpr": null,
-   "projPtsStd": 0.05625,
-   "projPtsPpr": 0.11875,
-   "projIsFallback": true,
-   "posRankStd": 77,
-   "posRankPpr": 77,
-   "injuryStatus": null,
-   "hasStats": true
-  },
   "frank gore|RB": {
    "playerId": "frank gore|RB",
    "seasonPtsStd": 0.3,
@@ -10105,20 +10091,6 @@
    "injuryStatus": null,
    "hasStats": true
   },
-  "trebor pena|WR": {
-   "playerId": "trebor pena|WR",
-   "seasonPtsStd": 0,
-   "seasonPtsPpr": 0,
-   "prevWeekPtsStd": null,
-   "prevWeekPtsPpr": null,
-   "projPtsStd": 3.6,
-   "projPtsPpr": 6.6,
-   "projIsFallback": false,
-   "posRankStd": null,
-   "posRankPpr": null,
-   "injuryStatus": null,
-   "hasStats": true
-  },
   "jp richardson|WR": {
    "playerId": "jp richardson|WR",
    "seasonPtsStd": null,
@@ -10625,6 +10597,20 @@
   },
   "al jay henderson|RB": {
    "playerId": "al jay henderson|RB",
+   "seasonPtsStd": null,
+   "seasonPtsPpr": null,
+   "prevWeekPtsStd": null,
+   "prevWeekPtsPpr": null,
+   "projPtsStd": null,
+   "projPtsPpr": null,
+   "projIsFallback": false,
+   "posRankStd": null,
+   "posRankPpr": null,
+   "injuryStatus": null,
+   "hasStats": false
+  },
+  "jacob de jesus|WR": {
+   "playerId": "jacob de jesus|WR",
    "seasonPtsStd": null,
    "seasonPtsPpr": null,
    "prevWeekPtsStd": null,
